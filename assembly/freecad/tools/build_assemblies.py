@@ -179,7 +179,11 @@ def build(name, key, label, only, zup, data, opened):
     doc.recompute()
     doc.save()
     opened[out] = doc
-    bb = asm.Shape.BoundBox if hasattr(asm, "Shape") and not asm.Shape.isNull() else None
+    bb = asm.Shape.BoundBox
+    hidden = ("App::Origin", "App::Line", "App::Plane", "App::Point")
+    vis = {o.Name: o.TypeId not in hidden and not o.Name.startswith("GroundedJoint")
+           for o in doc.Objects}
+    fcutil.write_gui_document(out, vis, bb)
     print(f"{name:24s} {len(comps):3d} components  bbox {bb}")
 
 
