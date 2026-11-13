@@ -3,8 +3,8 @@
 Hardware repository for the IEEE GRSS PocketQube built at the [NanoSat Lab (UPC)](https://nanosatlab.upc.edu/).
 
 It holds the complete electrical and mechanical design of the satellite: KiCad projects for every
-PCB in the stack, the SolidWorks/STEP assembly of the full spacecraft, the deployment mechanisms,
-and the ground/mechanical support equipment used to integrate and test it.
+PCB in the stack, the FreeCAD assembly of the full spacecraft (built from the KiCad STEP exports),
+the deployment mechanisms, and the ground/mechanical support equipment used to integrate and test it.
 
 This repository contains **design data only** — there is nothing to build or run. Flight and
 ground software live elsewhere, as does the PL3 payload hardware
@@ -27,7 +27,7 @@ ground software live elsewhere, as does the PL3 payload hardware
 | `pq_ymag_board/` | +Y magnetorquer board |
 | `pq_botnotsobot/` | Deployment-switch / slider board |
 | `pq_egse/` | EGSE — electrical ground support equipment breakout |
-| `assembly/` | SolidWorks + STEP mechanical assembly of the whole satellite |
+| `assembly/` | Mechanical assembly of the whole satellite (FreeCAD, in `assembly/freecad/`) |
 | `Vitrina_PQ/` | Display case (acrylic showcase) for the engineering model |
 
 Each KiCad project directory typically contains the `.kicad_sch` / `.kicad_pcb` / `.kicad_pro`
@@ -110,29 +110,36 @@ Fabrication Gerbers and drill files are checked in under `pq_egse/manufacturing/
 
 ## Mechanical assembly
 
-`assembly/` is the SolidWorks model of the integrated spacecraft. The top-level assemblies are:
+The integrated spacecraft is a **FreeCAD 1.1** (Assembly workbench) model in `assembly/freecad/`,
+migrated from the former SolidWorks assembly. Its top-level assemblies are:
 
-- `ieee_grss_pocketqube.SLDASM` — the full satellite.
-- `ieee_grss_pocketqube_beta antena.SLDASM` — variant with the deployed antenna configuration.
+- `PocketQube.FCStd` — the full satellite.
+- `PocketQube_BetaAntenna.FCStd` — the beta-antenna variant.
 
-Supporting content is organised by subsystem — `eps/`, `adcs/`, `obc&comms/`, `payloads/`,
-`structure/`, `lateral/`, `bottom/`, `slider/` — and each PCB folder carries the board as both a
-`.step` and a `.SLDPRT`, together with the Edge_Cuts and silkscreen DXF/SVG exports used to keep
-the mechanical model in sync with the electrical design.
+Every PCB in it is linked from `assembly/freecad/boards/`, which is generated from the STEP each KiCad
+project exports, so the 3D model follows the electrical design: re-export the board and reopen the
+assembly. Structure, fasteners, battery and deployment hardware are parametric FreeCAD parts in
+`assembly/freecad/parts/`. Lateral panels, PL1 and PL3 are sub-assemblies. See
+[`assembly/freecad/README.md`](assembly/freecad/README.md) for the update workflow and the known
+approximations.
 
-Of note:
+The rest of `assembly/` is organised by subsystem (`eps/`, `adcs/`, `obc&comms/`, `payloads/`,
+`structure/`, `lateral/`, `bottom/`, `slider/`) and holds the Edge_Cuts/silkscreen DXF/SVG exports of
+each board. Some parts are still SolidWorks only, because they are not part of the FreeCAD assembly yet:
 
-- **`assembly/lateral/antena-deployment/`** — the COMMS tape-spring antenna and its burn-wire
-  release: turret, pivot, spring, clip and the resistor that cuts the restraint.
-- **`assembly/Lband_Deployment_Mechanism/`** — deployment mechanism for the L-band payload
-  antenna (`Lband3d_2res_v7.2.SLDASM`), with its own board and antenna sub-assemblies and a
-  `STEP_files/` export set.
-- **`assembly/payloads/pl3/`** — RFI-5G payload structure (antenna, supports, SMP interface).
-  Mechanical only — the PL3 electrical design lives in its own repository,
-  [nanosatlab/pocat-rfi-5g](https://github.com/nanosatlab/pocat-rfi-5g).
-- **`assembly/MGSE_Assembly/`** — Mechanical Ground Support Equipment: the jigs and supports used
-  to hold the satellite during integration.
-- **`assembly/structure/`** — chassis parts plus the screw, nut and spacer library (M2/M3 ISO).
+- **`assembly/Lband_Deployment_Mechanism/`** — deployment mechanism for the L-band payload antenna
+  (`Lband3d_2res_v7.2.SLDASM`, with a `STEP_files/` export set).
+- **`assembly/MGSE_Assembly/`** — Mechanical Ground Support Equipment: the jigs and supports used to
+  hold the satellite during integration.
+- **`assembly/lateral/antena-deployment/Antenna_comms.SLDPRT`** — the COMMS tape antenna, kept as the
+  reference for its folded shape, which the FreeCAD model does not reproduce yet.
+- A few alternative parts not used by the assembly (`structure/Battery Case.SLDPRT`, spare screws
+  and spacers, `payloads/pl3/RFI-5G_Support.SLDPRT`, `lateral/antenna/`).
+- `Vitrina_PQ/` (at the repository root) — the acrylic display case.
+
+The PL3 (RFI-5G) electrical design lives in its own repository,
+[nanosatlab/pocat-rfi-5g](https://github.com/nanosatlab/pocat-rfi-5g); the STEPs exported from it are
+committed under `assembly/payloads/pl3/`.
 
 ---
 
@@ -140,13 +147,20 @@ Of note:
 
 **Tools.** KiCad 7 or newer is required; the EPS and ADCS H-Bridge projects have been saved with a
 more recent file format (`20260206`) than the rest of the stack, so opening them in an older KiCad
-will fail. Mechanical files are SolidWorks, with STEP exports provided for anyone without it.
+will fail. The mechanical assembly needs FreeCAD 1.0 or newer (built with 1.1).
 
 **Exports are checked in on purpose.** STEP files, Edge_Cuts/silkscreen DXFs and `production/`
 netlists are tracked so that mechanical integration and manufacturing can proceed without
-re-running KiCad. If you change a board outline or a connector position, re-export the STEP and
-DXF and commit them in the same change — otherwise the mechanical assembly silently drifts out of
-date.
+re-running KiCad. If you change a board outline, a connector position or a component, refresh the
+assembly in the same change — otherwise it silently drifts out of date:
+
+```sh
+export KICAD_NSL_DIR=/path/to/nanosatlab/kicad-lib    # NanoSat Lab library (3D models)
+assembly/freecad/tools/export_steps.sh <board>        # KiCad -> <project>/<board>.step
+assembly/freecad/tools/fc.sh update_boards.py <board> # STEP  -> assembly/freecad/boards/<board>.FCStd
+```
+
+and commit both the `.step` and the `.FCStd`.
 
 **What is ignored.** `.gitignore` excludes KiCad backups, autosaves, lock files, netlists, and
 generated BOM `.csv`/`.xml`. Note that it also ignores `production/` and `*-backups/` directories
@@ -155,5 +169,6 @@ remain tracked.
 
 **Branching.** Work happens on per-subsystem branches (`eps_updated`, `adcs_hbridge_revision`,
 `Lateral_and_bottom_connectors`, …) which are merged into `main` once the revision passes review.
-Binary CAD files do not merge — coordinate before two people edit the same board.
+Binary CAD files (KiCad boards' generated STEPs, `.FCStd`) do not merge — coordinate before two
+people edit the same board or assembly.
 

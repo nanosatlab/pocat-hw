@@ -1,7 +1,9 @@
 # FreeCAD assembly
 
 FreeCAD model of the integrated PocketQube. It replaces the SolidWorks assemblies
-`ieee_grss_pocketqube.SLDASM` and `ieee_grss_pocketqube_beta antena.SLDASM`.
+`ieee_grss_pocketqube.SLDASM` and `ieee_grss_pocketqube_beta antena.SLDASM`. Those files and the
+parts converted from them were removed; get them back from git history if needed, e.g.
+`git checkout f2960b7 -- assembly/`.
 Every PCB comes from its KiCad STEP export, so the 3D model follows the electrical
 design: re-export, re-import, reopen.
 
