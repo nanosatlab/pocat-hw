@@ -39,7 +39,10 @@ assembly/freecad/tools/fc.sh update_boards.py eps        # STEP  -> boards/eps.F
 ```
 
 Leave the names off to do every board. Then reopen the assembly (or use
-*File → Reload*); the links pick up the new board. Commit the regenerated `.step`
+*File → Reload*); the links pick up the new board. The Report view will then show
+`Time stamp changed on link ...` for each link to a changed file. That's
+informational: FreeCAD has already loaded the new version. Save the assemblies
+(*File → Save all*) to clear it. Commit the regenerated `.step`
 next to the KiCad project together with `boards/<name>.FCStd`.
 
 - `export_steps.sh` exports the last *saved* `.kicad_pcb`, so save in KiCad first.
