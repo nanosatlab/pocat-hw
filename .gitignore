@@ -38,3 +38,7 @@ production/
 
 # Zip archives (production exports, etc.)
 *.zip
+
+# FreeCAD backups
+*.FCBak
+*.FCStd1

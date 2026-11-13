@@ -1,0 +1,870 @@
+{
+ "_doc": "Component placements extracted from the SolidWorks assemblies by sldasm_placements.py. SolidWorks frame (Y up), row-vector convention: p_asm = p_part @ R + t_mm. build_assemblies.py converts them to FreeCAD placements.",
+ "assemblies": {
+  "main": {
+   "source": "ieee_grss_pocketqube.SLDASM (config PQ1)",
+   "components": [
+    {
+     "instance": "Support_Bot-1",
+     "model": "Support_Bot",
+     "config": "Predeterminado",
+     "R": [[1.0, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0]],
+     "t_mm": [-23.0, 0.0, 23.0]
+    },
+    {
+     "instance": "socket head cap screw_iso(ISO 4762 M3 x 30 - 18N)-1",
+     "model": "socket head cap screw_iso(ISO 4762 M3 x 30 - 18N)",
+     "config": "Predeterminado",
+     "R": [[0.0, -1.0, 0.0], [-0.998071549038, 0.0, -0.062074012276], [0.062074012276, 0.0, -0.998071549038]],
+     "t_mm": [-16.5, 52.666, -16.5]
+    },
+    {
+     "instance": "PQ-STRUCTURE-M3_Spacer_Round-1",
+     "model": "PQ-STRUCTURE-M3_Spacer_Round",
+     "config": "4.6",
+     "R": [[1.0, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0]],
+     "t_mm": [-16.5, 24.3, -16.5]
+    },
+    {
+     "instance": "PQ-STRUCTURE-M3_Spacer_Round-2",
+     "model": "PQ-STRUCTURE-M3_Spacer_Round",
+     "config": "4.6",
+     "R": [[0.352123751942, 0.0, 0.93595345147], [0.0, 1.0, 0.0], [-0.93595345147, 0.0, 0.352123751942]],
+     "t_mm": [-16.5, 30.522, -16.5]
+    },
+    {
+     "instance": "PQ-STRUCTURE-M3_Spacer_Round-3",
+     "model": "PQ-STRUCTURE-M3_Spacer_Round",
+     "config": "4.6",
+     "R": [[1.0, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0]],
+     "t_mm": [-16.5, 36.744, -16.5]
+    },
+    {
+     "instance": "PQ_Screw_ISO-14580-2",
+     "model": "PQ_Screw_ISO-14580",
+     "config": "ISO 14580 - M2 x 20",
+     "R": [[-1.0, 0.0, 0.0], [0.0, -1.0, 0.0], [0.0, 0.0, 1.0]],
+     "t_mm": [10.0, 16.4, 21.0]
+    },
+    {
+     "instance": "PQ_Screw_ISO-14580-1",
+     "model": "PQ_Screw_ISO-14580",
+     "config": "ISO 14580 - M2 x 20",
+     "R": [[-1.0, 0.0, 0.0], [0.0, -1.0, 0.0], [0.0, 0.0, 1.0]],
+     "t_mm": [-10.0, 16.4, 21.0]
+    },
+    {
+     "instance": "BN 20146 3233654 hexalobular socket head cap screw M2x5-1",
+     "model": "BN 20146 3233654 hexalobular socket head cap screw M2x5",
+     "config": "Predeterminado",
+     "R": [[0.0, -1.0, 0.0], [1.0, 0.0, 0.0], [0.0, 0.0, 1.0]],
+     "t_mm": [18.0, 18.0, -10.0]
+    },
+    {
+     "instance": "PQ_Screw_ISO-14580-3",
+     "model": "PQ_Screw_ISO-14580",
+     "config": "ISO 14580 - M2 x 6",
+     "R": [[1.0, 0.0, -0.0], [0.0, -1.0, 0.0], [-0.0, 0.0, -1.0]],
+     "t_mm": [-21.0, 2.4, 7.0]
+    },
+    {
+     "instance": "Battery-1",
+     "model": "Battery",
+     "config": "Predeterminado",
+     "R": [[1.0, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0]],
+     "t_mm": [-0.0, 3.0, -0.8]
+    },
+    {
+     "instance": "pq_eps-1",
+     "model": "pq_eps",
+     "config": "Default",
+     "R": [[1.0, 0.0, -0.0], [-0.0, 0.0, -1.0], [0.0, 1.0, 0.0]],
+     "t_mm": [-101.688, 28.922, -57.973]
+    },
+    {
+     "instance": "pq-adcs-1",
+     "model": "pq-adcs",
+     "config": "Default",
+     "R": [[1.0, 0.0, -0.0], [-0.0, 0.0, -1.0], [0.0, 1.0, 0.0]],
+     "t_mm": [-150.0, 22.7, -95.0]
+    },
+    {
+     "instance": "PQ_MagYBoard-1",
+     "model": "PQ_MagYBoard",
+     "config": "Default",
+     "R": [[1.0, 0.0, 0.0], [0.0, 0.0, -1.0], [0.0, 1.0, 0.0]],
+     "t_mm": [-101.748, 16.0, -60.746]
+    },
+    {
+     "instance": "pq_obc_comms-1",
+     "model": "pq_obc_comms",
+     "config": "Default",
+     "R": [[1.0, 0.0, -0.0], [-0.0, 0.0, -1.0], [0.0, 1.0, 0.0]],
+     "t_mm": [-150.0, 35.144, -95.0]
+    },
+    {
+     "instance": "pl1-1",
+     "model": "pl1",
+     "config": "Default",
+     "R": [[1.0, 0.0, -0.0], [-0.0, 0.0, -1.0], [0.0, 1.0, 0.0]],
+     "t_mm": [38.066075, 24.379276, -1.692375]
+    },
+    {
+     "instance": "pq-slider-1",
+     "model": "pq-slider",
+     "config": "Default",
+     "R": [[0.0, 0.0, 1.0], [1.0, 0.0, -0.0], [0.0, 1.0, 0.0]],
+     "t_mm": [62.274, -1.6, -102.55]
+    },
+    {
+     "instance": "pq-bottom-1",
+     "model": "pq-bottom",
+     "config": "Default",
+     "R": [[0.0, 0.0, 1.0], [1.0, 0.0, -0.0], [0.0, 1.0, 0.0]],
+     "t_mm": [57.0, -3.6, -102.0]
+    },
+    {
+     "instance": "socket head cap screw_iso(ISO 4762 M3 x 30 - 18N)-2",
+     "model": "socket head cap screw_iso(ISO 4762 M3 x 30 - 18N)",
+     "config": "Predeterminado",
+     "R": [[0.0, -1.0, 0.0], [-0.998071549038, 0.0, -0.062074012276], [0.062074012276, 0.0, -0.998071549038]],
+     "t_mm": [16.5, 52.666, -16.5]
+    },
+    {
+     "instance": "socket head cap screw_iso(ISO 4762 M3 x 30 - 18N)-3",
+     "model": "socket head cap screw_iso(ISO 4762 M3 x 30 - 18N)",
+     "config": "Predeterminado",
+     "R": [[0.0, -1.0, 0.0], [-0.998071549038, 0.0, -0.062074012276], [0.062074012276, 0.0, -0.998071549038]],
+     "t_mm": [16.5, 52.666, 16.5]
+    },
+    {
+     "instance": "socket head cap screw_iso(ISO 4762 M3 x 30 - 18N)-4",
+     "model": "socket head cap screw_iso(ISO 4762 M3 x 30 - 18N)",
+     "config": "Predeterminado",
+     "R": [[0.0, -1.0, 0.0], [-0.998071549038, 0.0, -0.062074012276], [0.062074012276, 0.0, -0.998071549038]],
+     "t_mm": [-16.5, 52.666, 16.5]
+    },
+    {
+     "instance": "pq-lateral-assembly-1",
+     "model": "pq-lateral-assembly",
+     "config": "Default",
+     "R": [[-1.0, -0.0, -0.0], [-0.0, 1.0, 0.0], [0.0, 0.0, -1.0]],
+     "t_mm": [100.0, 90.0, 25.0]
+    },
+    {
+     "instance": "pq-lateral-assembly-2",
+     "model": "pq-lateral-assembly",
+     "config": "antenna",
+     "R": [[0.0, -0.0, 1.0], [0.0, 1.0, -0.0], [-1.0, 0.0, 0.0]],
+     "t_mm": [25.0, 90.0, -100.0]
+    },
+    {
+     "instance": "pq-lateral-assembly-3",
+     "model": "pq-lateral-assembly",
+     "config": "no_resistor",
+     "R": [[1.0, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0]],
+     "t_mm": [-100.0, 90.0, -25.0]
+    },
+    {
+     "instance": "pq-lateral-assembly-4",
+     "model": "pq-lateral-assembly",
+     "config": "no_resistor",
+     "R": [[-0.0, -0.0, -1.0], [-0.0, 1.0, 0.0], [1.0, 0.0, -0.0]],
+     "t_mm": [-25.0, 90.0, 100.0]
+    },
+    {
+     "instance": "PQ-STRUCTURE-M3_Spacer_Round-8",
+     "model": "PQ-STRUCTURE-M3_Spacer_Round",
+     "config": "4.6",
+     "R": [[1.0, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0]],
+     "t_mm": [16.5, 36.744, -16.5]
+    },
+    {
+     "instance": "PQ-STRUCTURE-M3_Spacer_Round-9",
+     "model": "PQ-STRUCTURE-M3_Spacer_Round",
+     "config": "4.6",
+     "R": [[1.0, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0]],
+     "t_mm": [16.5, 36.744, 16.5]
+    },
+    {
+     "instance": "PQ-STRUCTURE-M3_Spacer_Round-10",
+     "model": "PQ-STRUCTURE-M3_Spacer_Round",
+     "config": "4.6",
+     "R": [[1.0, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0]],
+     "t_mm": [-16.5, 36.744, 16.5]
+    },
+    {
+     "instance": "PQ-STRUCTURE-M3_Spacer_Round-11",
+     "model": "PQ-STRUCTURE-M3_Spacer_Round",
+     "config": "4.6",
+     "R": [[0.352123751942, 0.0, 0.93595345147], [0.0, 1.0, 0.0], [-0.93595345147, 0.0, 0.352123751942]],
+     "t_mm": [16.5, 30.522, -16.5]
+    },
+    {
+     "instance": "PQ-STRUCTURE-M3_Spacer_Round-12",
+     "model": "PQ-STRUCTURE-M3_Spacer_Round",
+     "config": "4.6",
+     "R": [[0.352123751942, 0.0, 0.93595345147], [0.0, 1.0, 0.0], [-0.93595345147, 0.0, 0.352123751942]],
+     "t_mm": [16.5, 30.522, 16.5]
+    },
+    {
+     "instance": "PQ-STRUCTURE-M3_Spacer_Round-13",
+     "model": "PQ-STRUCTURE-M3_Spacer_Round",
+     "config": "4.6",
+     "R": [[0.352123751942, 0.0, 0.93595345147], [0.0, 1.0, 0.0], [-0.93595345147, 0.0, 0.352123751942]],
+     "t_mm": [-16.5, 30.522, 16.5]
+    },
+    {
+     "instance": "PQ-STRUCTURE-M3_Spacer_Round-14",
+     "model": "PQ-STRUCTURE-M3_Spacer_Round",
+     "config": "4.6",
+     "R": [[1.0, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0]],
+     "t_mm": [16.5, 24.3, -16.5]
+    },
+    {
+     "instance": "PQ-STRUCTURE-M3_Spacer_Round-15",
+     "model": "PQ-STRUCTURE-M3_Spacer_Round",
+     "config": "4.6",
+     "R": [[1.0, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0]],
+     "t_mm": [16.5, 24.3, 16.5]
+    },
+    {
+     "instance": "PQ-STRUCTURE-M3_Spacer_Round-16",
+     "model": "PQ-STRUCTURE-M3_Spacer_Round",
+     "config": "4.6",
+     "R": [[1.0, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0]],
+     "t_mm": [-16.5, 24.3, 16.5]
+    },
+    {
+     "instance": "BN 20146 3233654 hexalobular socket head cap screw M2x5-2",
+     "model": "BN 20146 3233654 hexalobular socket head cap screw M2x5",
+     "config": "Predeterminado",
+     "R": [[0.0, -1.0, 0.0], [1.0, 0.0, 0.0], [0.0, 0.0, 1.0]],
+     "t_mm": [-18.0, 18.0, -10.0]
+    },
+    {
+     "instance": "BN 20146 3233654 hexalobular socket head cap screw M2x5-3",
+     "model": "BN 20146 3233654 hexalobular socket head cap screw M2x5",
+     "config": "Predeterminado",
+     "R": [[0.0, -1.0, 0.0], [1.0, 0.0, 0.0], [0.0, 0.0, 1.0]],
+     "t_mm": [-18.0, 18.0, 10.0]
+    },
+    {
+     "instance": "BN 20146 3233654 hexalobular socket head cap screw M2x5-4",
+     "model": "BN 20146 3233654 hexalobular socket head cap screw M2x5",
+     "config": "Predeterminado",
+     "R": [[0.0, -1.0, 0.0], [1.0, 0.0, 0.0], [0.0, 0.0, 1.0]],
+     "t_mm": [18.0, 18.0, 10.0]
+    },
+    {
+     "instance": "PQ_Screw_ISO-14580-8",
+     "model": "PQ_Screw_ISO-14580",
+     "config": "ISO 14580 - M2 x 6",
+     "R": [[1.0, 0.0, -0.0], [0.0, -1.0, 0.0], [-0.0, 0.0, -1.0]],
+     "t_mm": [-21.0, 2.4, -7.0]
+    },
+    {
+     "instance": "PQ_Screw_ISO-14580-9",
+     "model": "PQ_Screw_ISO-14580",
+     "config": "ISO 14580 - M2 x 6",
+     "R": [[1.0, 0.0, -0.0], [0.0, -1.0, 0.0], [-0.0, 0.0, -1.0]],
+     "t_mm": [21.0, 2.4, -7.0]
+    },
+    {
+     "instance": "PQ_Screw_ISO-14580-10",
+     "model": "PQ_Screw_ISO-14580",
+     "config": "ISO 14580 - M2 x 6",
+     "R": [[1.0, 0.0, -0.0], [0.0, -1.0, 0.0], [-0.0, 0.0, -1.0]],
+     "t_mm": [21.0, 2.4, 7.0]
+    },
+    {
+     "instance": "pl3-1",
+     "model": "pl3",
+     "config": "Default",
+     "R": [[1.0, 0.0, -0.0], [0.0, -1.0, -0.0], [-0.0, 0.0, -1.0]],
+     "t_mm": [31.111734, 49.103665, 14.608262]
+    }
+   ]
+  },
+  "beta": {
+   "source": "ieee_grss_pocketqube_beta antena.SLDASM (config PQ3_stowed)",
+   "components": [
+    {
+     "instance": "Support_Bot-1",
+     "model": "Support_Bot",
+     "config": "Predeterminado",
+     "R": [[1.0, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0]],
+     "t_mm": [-23.0, 0.0, 23.0]
+    },
+    {
+     "instance": "PQ-STRUCTURE-M3_Spacer_Round-1",
+     "model": "PQ-STRUCTURE-M3_Spacer_Round",
+     "config": "4.6",
+     "R": [[1.0, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0]],
+     "t_mm": [-16.5, 24.3, -16.5]
+    },
+    {
+     "instance": "PQ-STRUCTURE-M3_Spacer_Round-2",
+     "model": "PQ-STRUCTURE-M3_Spacer_Round",
+     "config": "4.6",
+     "R": [[0.352123751942, 0.0, 0.93595345147], [0.0, 1.0, 0.0], [-0.93595345147, 0.0, 0.352123751942]],
+     "t_mm": [-16.5, 30.522, -16.5]
+    },
+    {
+     "instance": "PQ-STRUCTURE-M3_Spacer_Round-3",
+     "model": "PQ-STRUCTURE-M3_Spacer_Round",
+     "config": "4.6",
+     "R": [[1.0, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0]],
+     "t_mm": [-16.5, 36.744, -16.5]
+    },
+    {
+     "instance": "PQ_Screw_ISO-14580-2",
+     "model": "PQ_Screw_ISO-14580",
+     "config": "ISO 14580 - M2 x 20",
+     "R": [[-1.0, 0.0, 0.0], [0.0, -1.0, 0.0], [0.0, 0.0, 1.0]],
+     "t_mm": [10.0, 16.4, 21.0]
+    },
+    {
+     "instance": "PQ_Screw_ISO-14580-1",
+     "model": "PQ_Screw_ISO-14580",
+     "config": "ISO 14580 - M2 x 20",
+     "R": [[-1.0, 0.0, 0.0], [0.0, -1.0, 0.0], [0.0, 0.0, 1.0]],
+     "t_mm": [-10.0, 16.4, 21.0]
+    },
+    {
+     "instance": "BN 20146 3233654 hexalobular socket head cap screw M2x5-1",
+     "model": "BN 20146 3233654 hexalobular socket head cap screw M2x5",
+     "config": "Predeterminado",
+     "R": [[0.0, -1.0, 0.0], [1.0, 0.0, 0.0], [0.0, 0.0, 1.0]],
+     "t_mm": [18.0, 18.0, -10.0]
+    },
+    {
+     "instance": "PQ_Screw_ISO-14580-3",
+     "model": "PQ_Screw_ISO-14580",
+     "config": "ISO 14580 - M2 x 6",
+     "R": [[1.0, 0.0, -0.0], [0.0, -1.0, 0.0], [-0.0, 0.0, -1.0]],
+     "t_mm": [-21.0, 2.4, 7.0]
+    },
+    {
+     "instance": "Battery-1",
+     "model": "Battery",
+     "config": "Predeterminado",
+     "R": [[1.0, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0]],
+     "t_mm": [-0.0, 3.0, -0.970367]
+    },
+    {
+     "instance": "pq_eps-1",
+     "model": "pq_eps",
+     "config": "Default",
+     "R": [[1.0, 0.0, -0.0], [-0.0, 0.0, -1.0], [0.0, 1.0, 0.0]],
+     "t_mm": [-101.688, 28.922, -57.973]
+    },
+    {
+     "instance": "pq-adcs-1",
+     "model": "pq-adcs",
+     "config": "Default",
+     "R": [[1.0, 0.0, -0.0], [-0.0, 0.0, -1.0], [0.0, 1.0, 0.0]],
+     "t_mm": [-150.0, 22.7, -95.0]
+    },
+    {
+     "instance": "PQ_MagYBoard-1",
+     "model": "PQ_MagYBoard",
+     "config": "Default",
+     "R": [[1.0, 0.0, 0.0], [0.0, 0.0, -1.0], [0.0, 1.0, 0.0]],
+     "t_mm": [-101.748, 16.0, -60.746]
+    },
+    {
+     "instance": "pq_obc_comms-1",
+     "model": "pq_obc_comms",
+     "config": "Default",
+     "R": [[1.0, 0.0, -0.0], [-0.0, 0.0, -1.0], [0.0, 1.0, 0.0]],
+     "t_mm": [-150.0, 35.144, -95.0]
+    },
+    {
+     "instance": "pl1-1",
+     "model": "pl1",
+     "config": "Default",
+     "R": [[1.0, 0.0, -0.0], [-0.0, 0.0, -1.0], [0.0, 1.0, 0.0]],
+     "t_mm": [38.066075, 24.379276, -1.692375]
+    },
+    {
+     "instance": "pq-slider-1",
+     "model": "pq-slider",
+     "config": "Default",
+     "R": [[0.0, 0.0, 1.0], [1.0, 0.0, -0.0], [0.0, 1.0, 0.0]],
+     "t_mm": [62.274, -1.6, -102.55]
+    },
+    {
+     "instance": "pq-bottom-1",
+     "model": "pq-bottom",
+     "config": "Default",
+     "R": [[0.0, 0.0, 1.0], [1.0, 0.0, -0.0], [0.0, 1.0, 0.0]],
+     "t_mm": [57.0, -3.6, -102.0]
+    },
+    {
+     "instance": "pq-lateral-assembly-1",
+     "model": "pq-lateral-assembly",
+     "config": "no_resistor",
+     "R": [[-1.0, 0.0, 0.0], [0.0, 1.0, 0.0], [-0.0, 0.0, -1.0]],
+     "t_mm": [100.0, 90.0, 25.0]
+    },
+    {
+     "instance": "pq-lateral-assembly-2",
+     "model": "pq-lateral-assembly",
+     "config": "antenna_stowed",
+     "R": [[0.0, 0.0, 1.0], [0.0, 1.0, -0.0], [-1.0, 0.0, 0.0]],
+     "t_mm": [25.0, 90.0, -100.0]
+    },
+    {
+     "instance": "pq-lateral-assembly-3",
+     "model": "pq-lateral-assembly",
+     "config": "no_resistor",
+     "R": [[1.0, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0]],
+     "t_mm": [-100.0, 90.0, -25.0]
+    },
+    {
+     "instance": "pq-lateral-assembly-4",
+     "model": "pq-lateral-assembly",
+     "config": "Default",
+     "R": [[-0.0, 0.0, -1.0], [-0.0, 1.0, 0.0], [1.0, 0.0, -0.0]],
+     "t_mm": [-25.0, 90.0, 100.0]
+    },
+    {
+     "instance": "PQ-STRUCTURE-M3_Spacer_Round-8",
+     "model": "PQ-STRUCTURE-M3_Spacer_Round",
+     "config": "4.6",
+     "R": [[1.0, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0]],
+     "t_mm": [16.5, 36.744, -16.5]
+    },
+    {
+     "instance": "PQ-STRUCTURE-M3_Spacer_Round-9",
+     "model": "PQ-STRUCTURE-M3_Spacer_Round",
+     "config": "4.6",
+     "R": [[1.0, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0]],
+     "t_mm": [16.5, 36.744, 16.5]
+    },
+    {
+     "instance": "PQ-STRUCTURE-M3_Spacer_Round-10",
+     "model": "PQ-STRUCTURE-M3_Spacer_Round",
+     "config": "4.6",
+     "R": [[1.0, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0]],
+     "t_mm": [-16.5, 36.744, 16.5]
+    },
+    {
+     "instance": "PQ-STRUCTURE-M3_Spacer_Round-11",
+     "model": "PQ-STRUCTURE-M3_Spacer_Round",
+     "config": "4.6",
+     "R": [[0.352123751942, 0.0, 0.93595345147], [0.0, 1.0, 0.0], [-0.93595345147, 0.0, 0.352123751942]],
+     "t_mm": [16.5, 30.522, -16.5]
+    },
+    {
+     "instance": "PQ-STRUCTURE-M3_Spacer_Round-12",
+     "model": "PQ-STRUCTURE-M3_Spacer_Round",
+     "config": "4.6",
+     "R": [[0.352123751942, 0.0, 0.93595345147], [0.0, 1.0, 0.0], [-0.93595345147, 0.0, 0.352123751942]],
+     "t_mm": [16.5, 30.522, 16.5]
+    },
+    {
+     "instance": "PQ-STRUCTURE-M3_Spacer_Round-13",
+     "model": "PQ-STRUCTURE-M3_Spacer_Round",
+     "config": "4.6",
+     "R": [[0.352123751942, 0.0, 0.93595345147], [0.0, 1.0, 0.0], [-0.93595345147, 0.0, 0.352123751942]],
+     "t_mm": [-16.5, 30.522, 16.5]
+    },
+    {
+     "instance": "PQ-STRUCTURE-M3_Spacer_Round-14",
+     "model": "PQ-STRUCTURE-M3_Spacer_Round",
+     "config": "4.6",
+     "R": [[1.0, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0]],
+     "t_mm": [16.5, 24.3, -16.5]
+    },
+    {
+     "instance": "PQ-STRUCTURE-M3_Spacer_Round-15",
+     "model": "PQ-STRUCTURE-M3_Spacer_Round",
+     "config": "4.6",
+     "R": [[1.0, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0]],
+     "t_mm": [16.5, 24.3, 16.5]
+    },
+    {
+     "instance": "PQ-STRUCTURE-M3_Spacer_Round-16",
+     "model": "PQ-STRUCTURE-M3_Spacer_Round",
+     "config": "4.6",
+     "R": [[1.0, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0]],
+     "t_mm": [-16.5, 24.3, 16.5]
+    },
+    {
+     "instance": "BN 20146 3233654 hexalobular socket head cap screw M2x5-2",
+     "model": "BN 20146 3233654 hexalobular socket head cap screw M2x5",
+     "config": "Predeterminado",
+     "R": [[0.0, -1.0, 0.0], [1.0, 0.0, 0.0], [0.0, 0.0, 1.0]],
+     "t_mm": [-18.0, 18.0, -10.0]
+    },
+    {
+     "instance": "BN 20146 3233654 hexalobular socket head cap screw M2x5-3",
+     "model": "BN 20146 3233654 hexalobular socket head cap screw M2x5",
+     "config": "Predeterminado",
+     "R": [[0.0, -1.0, 0.0], [1.0, 0.0, 0.0], [0.0, 0.0, 1.0]],
+     "t_mm": [-18.0, 18.0, 10.0]
+    },
+    {
+     "instance": "BN 20146 3233654 hexalobular socket head cap screw M2x5-4",
+     "model": "BN 20146 3233654 hexalobular socket head cap screw M2x5",
+     "config": "Predeterminado",
+     "R": [[0.0, -1.0, 0.0], [1.0, 0.0, 0.0], [0.0, 0.0, 1.0]],
+     "t_mm": [18.0, 18.0, 10.0]
+    },
+    {
+     "instance": "PQ_Screw_ISO-14580-8",
+     "model": "PQ_Screw_ISO-14580",
+     "config": "ISO 14580 - M2 x 6",
+     "R": [[1.0, 0.0, -0.0], [0.0, -1.0, 0.0], [-0.0, 0.0, -1.0]],
+     "t_mm": [-21.0, 2.4, -7.0]
+    },
+    {
+     "instance": "PQ_Screw_ISO-14580-9",
+     "model": "PQ_Screw_ISO-14580",
+     "config": "ISO 14580 - M2 x 6",
+     "R": [[1.0, 0.0, -0.0], [0.0, -1.0, 0.0], [-0.0, 0.0, -1.0]],
+     "t_mm": [21.0, 2.4, -7.0]
+    },
+    {
+     "instance": "PQ_Screw_ISO-14580-10",
+     "model": "PQ_Screw_ISO-14580",
+     "config": "ISO 14580 - M2 x 6",
+     "R": [[1.0, 0.0, -0.0], [0.0, -1.0, 0.0], [-0.0, 0.0, -1.0]],
+     "t_mm": [21.0, 2.4, 7.0]
+    },
+    {
+     "instance": "pl3-1",
+     "model": "pl3",
+     "config": "Default",
+     "R": [[1.0, 0.0, -0.0], [0.0, -1.0, -0.0], [-0.0, 0.0, -1.0]],
+     "t_mm": [31.111734, 49.103665, 14.608262]
+    },
+    {
+     "instance": "Solar_Cell_Azur-2",
+     "model": "Solar_Cell_Azur",
+     "config": "PQ_Complete",
+     "R": [[-2.1856e-08, 0.0, -1.0], [1.0, 0.0, -2.1856e-08], [0.0, -1.0, -0.0]],
+     "t_mm": [-73.04388, -3.606262, 19.220479]
+    },
+    {
+     "instance": "PivoTurret Deployment-2",
+     "model": "PivoTurret Deployment",
+     "config": "Predeterminado",
+     "R": [[0.0, 1.0, 0.0], [-1.0, 0.0, 0.0], [0.0, -0.0, 1.0]],
+     "t_mm": [-23.6284, 10.0, 19.7]
+    }
+   ]
+  },
+  "lateral": {
+   "source": "lateral/pq-lateral-assembly.SLDASM",
+   "components": [
+    {
+     "instance": "PQ_Lat_Board-1",
+     "model": "PQ_Lat_Board",
+     "config": "resistor",
+     "R": [[1.0, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0]],
+     "t_mm": [0.0, 0.0, 0.0]
+    },
+    {
+     "instance": "BN 20146 3233654 hexalobular socket head cap screw M2x5-1",
+     "model": "BN 20146 3233654 hexalobular socket head cap screw M2x5",
+     "config": "Predeterminado",
+     "R": [[0.0, 0.0, 1.0], [-0.390048938231, 0.920794127797, 0.0], [-0.920794127797, -0.390048938231, 0.0]],
+     "t_mm": [119.0, -46.0, 0.0]
+    },
+    {
+     "instance": "BN 20146 3233654 hexalobular socket head cap screw M2x5-6",
+     "model": "BN 20146 3233654 hexalobular socket head cap screw M2x5",
+     "config": "Predeterminado",
+     "R": [[0.0, 0.0, 1.0], [-0.390048938231, 0.920794127797, 0.0], [-0.920794127797, -0.390048938231, 0.0]],
+     "t_mm": [81.05, -46.05, -0.063013]
+    },
+    {
+     "instance": "BN 20146 3233654 hexalobular socket head cap screw M2x5-7",
+     "model": "BN 20146 3233654 hexalobular socket head cap screw M2x5",
+     "config": "Predeterminado",
+     "R": [[0.0, 0.0, 1.0], [-0.390048938231, 0.920794127797, 0.0], [-0.920794127797, -0.390048938231, 0.0]],
+     "t_mm": [79.0, -84.0, -0.063013]
+    },
+    {
+     "instance": "BN 20146 3233654 hexalobular socket head cap screw M2x5-8",
+     "model": "BN 20146 3233654 hexalobular socket head cap screw M2x5",
+     "config": "Predeterminado",
+     "R": [[0.0, 0.0, 1.0], [-0.390048938231, 0.920794127797, 0.0], [-0.920794127797, -0.390048938231, 0.0]],
+     "t_mm": [121.0, -87.0, -0.063013]
+    },
+    {
+     "instance": "BN 20146 3233654 hexalobular socket head cap screw M2x5-9",
+     "model": "BN 20146 3233654 hexalobular socket head cap screw M2x5",
+     "config": "Predeterminado",
+     "R": [[0.0, 0.0, 1.0], [-0.390048938231, 0.920794127797, 0.0], [-0.920794127797, -0.390048938231, 0.0]],
+     "t_mm": [78.5052, -78.0, -0.063013]
+    },
+    {
+     "instance": "Solar_Cell_Azur-1",
+     "model": "Solar_Cell_Azur",
+     "config": "PQ_Complete",
+     "R": [[-4.3711e-08, 1.0, 0.0], [1.0, 4.3711e-08, 0.0], [0.0, -0.0, -1.0]],
+     "t_mm": [27.807006, -91.782992, -0.045013]
+    },
+    {
+     "instance": "hex thin nut chamfered gradeab_iso-1",
+     "model": "hex thin nut chamfered gradeab_iso",
+     "config": "ISO - 4035 - M1.6 - N",
+     "R": [[-0.798635510046, -0.601815023153, 0.0], [0.601815023153, -0.798635510046, -0.0], [0.0, 0.0, 1.0]],
+     "t_mm": [104.674212, -78.305666, 52.1]
+    },
+    {
+     "instance": "BN 20146 3233654 hexalobular socket head cap screw M2x5-10",
+     "model": "BN 20146 3233654 hexalobular socket head cap screw M2x5",
+     "config": "M2x4mm",
+     "R": [[0.0, 0.0, 1.0], [-0.601815023153, 0.798635510046, 0.0], [-0.798635510046, -0.601815023153, 0.0]],
+     "t_mm": [78.5052, -66.0224, 0.0]
+    },
+    {
+     "instance": "BN 20146 3233654 hexalobular socket head cap screw M2x5-11",
+     "model": "BN 20146 3233654 hexalobular socket head cap screw M2x5",
+     "config": "Predeterminado",
+     "R": [[0.0, 0.0, 1.0], [-0.390048938231, 0.920794127797, 0.0], [-0.920794127797, -0.390048938231, 0.0]],
+     "t_mm": [119.0, -46.0, -0.063013]
+    },
+    {
+     "instance": "SMT Deployment-1",
+     "model": "SMT Deployment",
+     "config": "Predeterminado",
+     "R": [[-1.0, -0.0, -0.0], [-0.0, 1.0, 0.0], [0.0, 0.0, -1.0]],
+     "t_mm": [81.0, -79.022987, -0.0]
+    },
+    {
+     "instance": "SMT Deployment-2",
+     "model": "SMT Deployment",
+     "config": "Predeterminado",
+     "R": [[-1.0, -0.0, -0.0], [-0.0, 1.0, 0.0], [0.0, 0.0, -1.0]],
+     "t_mm": [79.5, -50.992987, -0.0]
+    },
+    {
+     "instance": "Screw M2x5 Deployment-1",
+     "model": "Screw M2x5 Deployment",
+     "config": "91290A100",
+     "R": [[-0.245118812346, -0.969493046821, -0.0], [-0.969493046821, 0.245118812346, -0.0], [0.0, -0.0, -1.0]],
+     "t_mm": [79.5, -50.992987, -1.755674]
+    },
+    {
+     "instance": "Jumper Deployment-1",
+     "model": "Jumper Deployment",
+     "config": "Predeterminado",
+     "R": [[1.0, -0.0, 0.0], [0.0, -0.0, -1.0], [0.0, 1.0, -0.0]],
+     "t_mm": [79.5, -67.48, 0.0]
+    },
+    {
+     "instance": "Jumper Deployment-2",
+     "model": "Jumper Deployment",
+     "config": "Predeterminado",
+     "R": [[1.0, 0.0, -0.0], [-0.0, 0.0, -1.0], [-0.0, 1.0, 0.0]],
+     "t_mm": [79.5, -74.73, -0.0]
+    },
+    {
+     "instance": "Resistencia Deployment-2",
+     "model": "Resistencia Deployment",
+     "config": "Predeterminado",
+     "R": [[1.0, 0.0, 0.0], [0.0, -0.0, -1.0], [0.0, 1.0, -0.0]],
+     "t_mm": [79.46, -72.828195, -1.5]
+    },
+    {
+     "instance": "Resistencia Deployment-3",
+     "model": "Resistencia Deployment",
+     "config": "Predeterminado",
+     "R": [[1.0, -0.0, -0.0], [0.0, -0.0, -1.0], [0.0, 1.0, -0.0]],
+     "t_mm": [79.46, -75.839841, -1.5]
+    },
+    {
+     "instance": "Muelle Deployment-1",
+     "model": "Muelle Deployment",
+     "config": "5108N98",
+     "R": [[0.014973728597, 0.999881609068, 0.00354334581], [-0.999866812831, 0.014950310966, 0.006545594069], [0.006491845008, -0.003640885831, 0.999972299566]],
+     "t_mm": [79.464335, -55.618307, -2.252095]
+    },
+    {
+     "instance": "Antenna_comms-3",
+     "model": "Antenna_comms",
+     "config": "Stowed",
+     "R": [[0.999934548387, -0.011441107554, -0.0], [0.011441107554, 0.999934548387, -0.0], [0.0, -0.0, 1.0]],
+     "t_mm": [100.45088, -80.25123, -0.2]
+    },
+    {
+     "instance": "Clip Deployment-1",
+     "model": "Clip Deployment",
+     "config": "Predeterminado",
+     "R": [[0.999934548387, -0.011441107554, 0.0], [-0.0, 0.0, 1.0], [-0.011441107554, -0.999934548387, -0.0]],
+     "t_mm": [107.675799, -78.34097, 53.35]
+    },
+    {
+     "instance": "Screw Low M2x4 Deployment-1",
+     "model": "Screw Low M2x4 Deployment",
+     "config": "92855A836",
+     "R": [[1.0, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0]],
+     "t_mm": [104.669817, -78.299805, 53.275]
+    },
+    {
+     "instance": "Shoulder Screw Deployment-1",
+     "model": "Shoulder Screw Deployment",
+     "config": "Predeterminado",
+     "R": [[-1.0, -0.0, -0.0], [-0.0, 1.0, 0.0], [0.0, 0.0, -1.0]],
+     "t_mm": [79.5, -50.992987, -2.101002]
+    },
+    {
+     "instance": "Turret Deployment-2",
+     "model": "Turret Deployment",
+     "config": "Predeterminado",
+     "R": [[-0.0, -1.0, -0.0], [-0.0, 0.0, -1.0], [1.0, -0.0, -0.0]],
+     "t_mm": [79.526386, -49.992267, 2.0]
+    },
+    {
+     "instance": "JumperTHT Deployment-2",
+     "model": "JumperTHT Deployment",
+     "config": "Predeterminado",
+     "R": [[-0.999964451236, -0.008431860108, 0.0], [-0.0, 0.0, -1.0], [0.008431860108, -0.999964451236, -0.0]],
+     "t_mm": [79.508848, -68.040304, 2.0]
+    }
+   ]
+  },
+  "pl1": {
+   "source": "payloads/pl1/pl1.SLDASM",
+   "components": [
+    {
+     "instance": "pq-pl1-1",
+     "model": "pq-pl1",
+     "config": "Default",
+     "R": [[1.0, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0]],
+     "t_mm": [-138.066075, 48.307625, 16.986724]
+    },
+    {
+     "instance": "Support_Top-1",
+     "model": "Support_Top",
+     "config": "Predeterminado",
+     "R": [[1.0, -0.0, 0.0], [0.0, 0.0, -1.0], [0.0, 1.0, 0.0]],
+     "t_mm": [-38.066075, -1.692375, 23.686724]
+    },
+    {
+     "instance": "PQ-STRUCTURE-M3_Spacer_Round-1",
+     "model": "PQ-STRUCTURE-M3_Spacer_Round",
+     "config": "2.1",
+     "R": [[1.0, 0.0, 0.0], [0.0, 0.0, 1.0], [0.0, -1.0, 0.0]],
+     "t_mm": [-54.566075, 14.807625, 18.586724]
+    },
+    {
+     "instance": "PQ-STRUCTURE-M3_Spacer_Round-5",
+     "model": "PQ-STRUCTURE-M3_Spacer_Round",
+     "config": "2.1",
+     "R": [[1.0, 0.0, 0.0], [0.0, 0.0, 1.0], [0.0, -1.0, 0.0]],
+     "t_mm": [-21.566075, 14.807625, 18.586724]
+    },
+    {
+     "instance": "PQ-STRUCTURE-M3_Spacer_Round-6",
+     "model": "PQ-STRUCTURE-M3_Spacer_Round",
+     "config": "2.1",
+     "R": [[1.0, 0.0, 0.0], [0.0, 0.0, 1.0], [0.0, -1.0, 0.0]],
+     "t_mm": [-54.566075, -18.192375, 18.586724]
+    },
+    {
+     "instance": "PQ-STRUCTURE-M3_Spacer_Round-7",
+     "model": "PQ-STRUCTURE-M3_Spacer_Round",
+     "config": "2.1",
+     "R": [[1.0, 0.0, 0.0], [0.0, 0.0, 1.0], [0.0, -1.0, 0.0]],
+     "t_mm": [-21.566075, -18.192375, 18.586724]
+    },
+    {
+     "instance": "pq-pl1-top-2",
+     "model": "pq-pl1-top",
+     "config": "Default",
+     "R": [[1.0, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0]],
+     "t_mm": [-63.066075, -26.692375, 23.686724]
+    }
+   ]
+  },
+  "pl3": {
+   "source": "payloads/pl3/pl3.SLDASM",
+   "components": [
+    {
+     "instance": "RFI-5G_Support_v2-1",
+     "model": "RFI-5G_Support_v2",
+     "config": "Default",
+     "R": [[1.0, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0]],
+     "t_mm": [-31.111734, 1.037665, 14.608262]
+    },
+    {
+     "instance": "RFI-5G_RF_Top-1",
+     "model": "RFI-5G_RF_Top",
+     "config": "Default",
+     "R": [[1.0, 0.0, 0.0], [-0.0, 0.0, 1.0], [0.0, -1.0, 0.0]],
+     "t_mm": [-51.111734, -2.712335, -5.391738]
+    },
+    {
+     "instance": "RFI-5G_SupportFR4-1",
+     "model": "RFI-5G_SupportFR4",
+     "config": "Default",
+     "R": [[1.0, 0.0, 0.0], [-0.0, 0.0, 1.0], [0.0, -1.0, 0.0]],
+     "t_mm": [-51.111734, -3.012335, -5.391738]
+    },
+    {
+     "instance": "RFI-5G_RF_Antenna-1",
+     "model": "RFI-5G_RF_Antenna",
+     "config": "Default",
+     "R": [[1.0, 0.0, -0.0], [0.0, 0.0, 1.0], [0.0, -1.0, 0.0]],
+     "t_mm": [-51.111734, -4.012335, -5.391738]
+    },
+    {
+     "instance": "SMP-FS2A-860-1",
+     "model": "SMP-FS2A-860",
+     "config": "Short_V",
+     "R": [[-0.0, -1.0, 0.0], [0.76857731888, 0.0, 0.63975691079], [-0.63975691079, 0.0, 0.76857731888]],
+     "t_mm": [-20.711734, 5.997665, 24.408262]
+    },
+    {
+     "instance": "RFI-5G_RF_Bottom-1",
+     "model": "RFI-5G_RF_Bottom",
+     "config": "Default",
+     "R": [[1.0, 0.0, -0.0], [0.0, 0.0, 1.0], [0.0, -1.0, 0.0]],
+     "t_mm": [-51.111734, 6.737665, -5.391738]
+    },
+    {
+     "instance": "RFI-5G_Interface-1",
+     "model": "RFI-5G_Interface",
+     "config": "Default",
+     "R": [[1.0, 0.0, 0.0], [0.0, 0.0, 1.0], [0.0, -1.0, 0.0]],
+     "t_mm": [-51.111737, 7.737665, -5.391741]
+    },
+    {
+     "instance": "screw_iso_7380-m3x8-12_9-1",
+     "model": "screw_iso_7380-m3x8-12_9",
+     "config": "Default",
+     "R": [[-1.0, 0.0, -0.0], [0.0, -0.0, -1.0], [-0.0, -1.0, -0.0]],
+     "t_mm": [-47.611734, -4.312335, -1.891738]
+    },
+    {
+     "instance": "screw_iso_7380-m3x8-12_9-2",
+     "model": "screw_iso_7380-m3x8-12_9",
+     "config": "Default",
+     "R": [[-1.0, 0.0, -0.0], [0.0, -0.0, -1.0], [-0.0, -1.0, -0.0]],
+     "t_mm": [-47.611734, -4.369001, 31.108262]
+    },
+    {
+     "instance": "screw_iso_7380-m3x8-12_9-3",
+     "model": "screw_iso_7380-m3x8-12_9",
+     "config": "Default",
+     "R": [[-1.0, 0.0, -0.0], [0.0, -0.0, -1.0], [-0.0, -1.0, -0.0]],
+     "t_mm": [-14.611734, -4.369001, 31.108262]
+    },
+    {
+     "instance": "screw_iso_7380-m3x8-12_9-4",
+     "model": "screw_iso_7380-m3x8-12_9",
+     "config": "Default",
+     "R": [[-1.0, 0.0, -0.0], [0.0, -0.0, -1.0], [-0.0, -1.0, -0.0]],
+     "t_mm": [-14.611734, -4.369001, -1.891738]
+    }
+   ]
+  }
+ }
+}
