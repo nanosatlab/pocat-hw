@@ -220,15 +220,22 @@ def shoulder_screw(b):
 
 
 def jumper(b):
-    # bbox x ±3.43, y 0..2.54, z ±1.27. 2-pin jumper body.
-    return b.box("Jumper_Deployment", -3.43, 0, -1.27, 6.86, 2.54, 2.54), BLACK
+    # Harwin S1731-46R SMT jumper/test clip: bbox x ±3.43, y 0..2.54, z ±1.27.
+    # Tinned strap (t=0.25) with two solder feet and a flat pick-up top.
+    t, w = 0.25, 2.54
+    top = b.box("PickUpTop", -1.6, 1.6, -w / 2, 3.2, 0.94, w)
+    walls = [b.box(f"Wall{i}", x, 0, -w / 2, t, 2.54, w) for i, x in enumerate([-1.85, 1.6])]
+    feet = [b.box(f"Foot{i}", x, 0, -w / 2, 1.58, t, w) for i, x in enumerate([-3.43, 1.85])]
+    return b.fuse("Jumper_Deployment", [top] + walls + feet), (200, 200, 205)
 
 
 def resistor(b):
-    # bbox x ±3.406, y -1.5..1.27, z ±1.27. Axial burn resistor, axis X.
-    body = b.cyl("Body", 1.27, 6.81, (-3.406, 0, 0), (1, 0, 0))
-    leads = [b.cyl(f"Lead{i}", 0.25, 1.5, (x, -1.5, 0), (0, 1, 0)) for i, x in enumerate([-2.9, 2.9])]
-    return b.fuse("Resistor_Deployment", [body] + leads), (200, 170, 120)
+    # Ohmite WHA5R0FET burn resistor: bbox x ±3.406, y -1.5..1.27, z ±1.27.
+    # Dark cylindrical body along X with leads bent down at both ends.
+    body = b.cyl("Body", 1.27, 6.0, (-3.0, 0, 0), (1, 0, 0))
+    stubs = [b.cyl(f"Stub{i}", 0.25, 0.41, (x, 0, 0), (1, 0, 0)) for i, x in enumerate([-3.406, 3.0])]
+    legs = [b.cyl(f"Leg{i}", 0.25, 1.5, (x, -1.5, 0), (0, 1, 0)) for i, x in enumerate([-3.156, 3.156])]
+    return b.fuse("Resistor_Deployment", [body] + stubs + legs), (60, 60, 65)
 
 
 def jumper_tht(b):
