@@ -1,0 +1,9 @@
+#!/bin/sh
+# Optional git hook: warn when a commit would leave a FreeCAD board out of date
+# with its KiCad project (see check_boards.py). It never blocks the commit.
+# Install it once, from the repository root:
+#   ln -s ../../assembly/freecad/tools/pre-commit .git/hooks/pre-commit
+if git diff --cached --name-only | grep -qE '\.(kicad_pcb|step|FCStd)$'; then
+  python3 "$(git rev-parse --show-toplevel)/assembly/freecad/tools/check_boards.py" --staged --warn
+fi
+exit 0

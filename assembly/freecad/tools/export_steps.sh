@@ -1,44 +1,45 @@
 #!/usr/bin/env bash
-# Re-export every board STEP used by the FreeCAD assembly straight from KiCad.
-# Each STEP lands next to its .kicad_pcb (the repo convention); afterwards run
-# tools/update_boards.py to refresh assembly/freecad/boards/*.FCStd.
+# Export the board STEPs used by the FreeCAD assembly straight from KiCad.
+# Normally run through sync_boards.sh, which also refreshes the FreeCAD boards.
+#
+# Each STEP lands next to its .kicad_pcb (the repo convention) and is placed
+# relative to the board's datum: the grid origin, which must sit on the board
+# outline's bottom-left corner (checked first, see check_boards.py). The
+# fingerprint of the .kicad_pcb goes into the STEP header, so check_boards.py
+# can tell when the STEP is out of date.
 #
 # Usage: assembly/freecad/tools/export_steps.sh [board ...]   (default: all)
 #
 # 3D models
 #   KICAD_NSL_DIR   NanoSat Lab kicad-lib checkout (required for NSL parts).
 #   RFI5G_DIR       nanosatlab/pocat-rfi-5g checkout. The PL3 boards live there,
-#                   so their STEPs are exported into assembly/payloads/pl3/ and
-#                   committed here. Skipped (with a note) when unset.
+#                   so their STEPs are exported (in KiCad page coordinates) into
+#                   assembly/payloads/pl3/ and committed here. Skipped (with a
+#                   note) when unset.
 #   KICAD_3D_DIR    KiCad stock 3D library (default /usr/share/kicad/3dmodels).
 #                   If it is not installed, the models the boards reference are
 #                   downloaded once from gitlab.com/kicad/libraries/kicad-packages3D
 #                   into $POCAT_3D_CACHE (default ~/.cache/pocat-hw/3dmodels).
+#   ALLOW_MISSING_MODELS=1
+#                   Don't fail when a board in this repo has components without
+#                   a 3D model (it usually means a library path is wrong).
 set -euo pipefail
-REPO="$(cd "$(dirname "$0")/../../.." && pwd)"
+here="$(cd "$(dirname "$0")" && pwd)"
+REPO="$(cd "$here/../../.." && pwd)"
 CACHE="${POCAT_3D_CACHE:-$HOME/.cache/pocat-hw/3dmodels}"
 KICAD_3D_DIR="${KICAD_3D_DIR:-/usr/share/kicad/3dmodels}"
 PKG3D_URL="https://gitlab.com/kicad/libraries/kicad-packages3D/-/raw/master"
+check() { python3 "$here/check_boards.py" "$@"; }
 
-# name -> KiCad board (relative to repo root). Keep in sync with update_boards.py.
-declare -A BOARDS=(
-  [eps]=pq_eps/PQ_EPS/PQ_EPS.kicad_pcb
-  [adcs]=pq_adcs/PQ_ADCS_HBridge/PQ_ADCS.kicad_pcb
-  [ymag]=pq_ymag_board/PQ_MAGY/PQ_MagYBoard/PQ_MagYBoard.kicad_pcb
-  [obc_comms]=pq_obc_comms/pq_obc_comms/pq_obc_comms.kicad_pcb
-  [pl1]=pq_pl1/PQ_PL1/PQ_PL1.kicad_pcb
-  [topboard]=pq_topboard/PQ1_TopBoard/PQ1_TopBoard.kicad_pcb
-  [botnotsobot]=pq_botnotsobot/PQ_Botnotsobot/PQ_Botnotsobot.kicad_pcb
-  [botboard]=pq_botboard/PQ_BotBoard/PQ_BotBoard.kicad_pcb
-  [latboard]=pq_latboard/PQ_Lat_Board/PQ_Lat_Board.kicad_pcb
-)
-# PL3 boards: name -> board inside $RFI5G_DIR (output: assembly/payloads/pl3/<name>.step)
-declare -A EXTERNAL=(
-  [RFI-5G_Interface]=HW/payload/RFI-5G_Interface/low_freq_board.kicad_pcb
-  [RFI-5G_SupportFR4]=HW/payload/RFI-5G_SupportFR4/RFI-5G_SupportFR4/RFI-5G_SupportFR4.kicad_pcb
-  [RFI-5G_RF_Top]=HW/payload/RFI-5G_RF_Top/RFI-5G_RF_Top_v3.2/RFI-5G_RF_Top.kicad_pcb
-  [RFI-5G_RF_Bottom]=HW/payload/RFI-5G_RF_Bottom/RFI-5G_RF_Bottom/RFI-5G_RF_Bottom.kicad_pcb
-)
+# The board lists live in kicad_board.py:
+#   BOARDS    name -> KiCad board, relative to the repo root
+#   EXTERNAL  name -> PL3 board inside $RFI5G_DIR (output: assembly/payloads/pl3/<name>.step)
+declare -A BOARDS=() EXTERNAL=()
+while read -r kind n p; do
+  if [ "$kind" = repo ]; then BOARDS[$n]=$p; else EXTERNAL[$n]=$p; fi
+done < <(python3 -c "import sys; sys.path.insert(0, sys.argv[1]); import kicad_board as kb
+for n, p in kb.BOARDS.items(): print('repo', n, p)
+for n, (p, _) in kb.EXTERNAL.items(): print('external', n, p)" "$here")
 
 names=("$@")
 if [ ${#names[@]} -eq 0 ]; then
@@ -46,14 +47,22 @@ if [ ${#names[@]} -eq 0 ]; then
   if [ -n "${RFI5G_DIR:-}" ]; then names+=("${!EXTERNAL[@]}")
   else echo "note: RFI5G_DIR not set - PL3 boards not re-exported" >&2; fi
 fi
-pcbs=(); outs=()
+pcbs=(); outs=(); ours=()
 for n in "${names[@]}"; do
   if [ -n "${BOARDS[$n]:-}" ]; then
-    pcbs+=("$REPO/${BOARDS[$n]}"); outs+=("$REPO/${BOARDS[$n]%.kicad_pcb}.step")
+    pcbs+=("$REPO/${BOARDS[$n]}"); outs+=("$REPO/${BOARDS[$n]%.kicad_pcb}.step"); ours+=("$n")
   elif [ -n "${EXTERNAL[$n]:-}" ]; then
     pcbs+=("${RFI5G_DIR:?set RFI5G_DIR for $n}/${EXTERNAL[$n]}"); outs+=("$REPO/assembly/payloads/pl3/$n.step")
   else echo "unknown board $n" >&2; exit 2; fi
 done
+
+# --- the datum must be right before anything is exported ---
+if [ ${#ours[@]} -gt 0 ] && ! check --datum "${ours[@]}"; then
+  echo "Set the grid origin on the outline's bottom-left corner in KiCad, save, and rerun." >&2
+  exit 1
+fi
+declare -A FP=()
+for n in "${ours[@]}"; do FP[$n]=$(check --fingerprint "$n"); done
 
 # --- stock KiCad models: use the installed library, else fetch what is used ---
 if [ -d "$KICAD_3D_DIR" ]; then
@@ -83,15 +92,32 @@ for d in "$KICAD_NSL_DIR"/*/; do ln -sfn "${d%/}" "$nsl/$(basename "$d")"; done
 defs=(-D "KICAD_NSL_DIR=$nsl")
 for v in 6 7 8 9 10; do defs+=(-D "KICAD${v}_3DMODEL_DIR=$stock"); done
 
+# kicad-cli writes through a fixed temporary name in the output folder, so two
+# exports into one folder can swap their results: give each its own folder.
+work="$(mktemp -d)"; trap 'rm -rf "$work"' EXIT
 pids=()
 for i in "${!names[@]}"; do
   n="${names[$i]}"; pcb="${pcbs[$i]}"; out="${outs[$i]}"; log="${TMPDIR:-/tmp}/export_step_$n.log"
   if compgen -G "$(dirname "$pcb")/*.lck" >/dev/null; then
     echo "WARNING: $n is open in KiCad - exporting the last *saved* file" >&2
   fi
-  ( kicad-cli pcb export step --force --subst-models "${defs[@]}" \
-      -o "$out" "$pcb" > "$log" 2>&1 || { echo "FAIL $n (see $log)"; exit 1; }
+  ( d="$work/$n"; mkdir -p "$d"; step="$d/$(basename "$out")"
+    origin=(); [ -n "${FP[$n]:-}" ] && origin=(--grid-origin)
+    kicad-cli pcb export step --force --subst-models "${origin[@]}" "${defs[@]}" \
+      -o "$step" "$pcb" > "$log" 2>&1 || { echo "FAIL $n: kicad-cli failed (see $log)"; exit 1; }
+    stem="$(basename "${pcb%.kicad_pcb}")"
+    grep -qF "PRODUCT('${stem}_PCB'" "$step" \
+      || { echo "FAIL $n: the exported STEP does not contain the board ${stem}_PCB"; exit 1; }
     miss=$(grep -c "Could not add 3D model" "$log" || true)
+    if [ -n "${FP[$n]:-}" ]; then
+      if [ "$miss" -gt 0 ] && [ "${ALLOW_MISSING_MODELS:-0}" != 1 ]; then
+        echo "FAIL $n: $miss components without 3D model (see $log; ALLOW_MISSING_MODELS=1 to accept):"
+        grep "Could not add 3D model" "$log" | sed 's/^/       /' | head -20
+        exit 1
+      fi
+      check --stamp-step "$step" "${FP[$n]}"
+    fi
+    mv -f "$step" "$out.tmp" && mv -f "$out.tmp" "$out"
     [ "$miss" -gt 0 ] && echo "ok   $n ($miss components without 3D model, see $log)" || echo "ok   $n" ) &
   pids+=($!)
 done
