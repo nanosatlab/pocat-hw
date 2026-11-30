@@ -128,7 +128,7 @@
 		)
 		(capping no)
 		(filling no)
-		(grid_origin 81.688 77.978)
+		(grid_origin 81.688 77.973)
 		(pcbplotparams
 			(layerselection 0x00000000_00000000_55555555_5755f5ff)
 			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
