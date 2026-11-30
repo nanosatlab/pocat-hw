@@ -9,7 +9,15 @@ other entry (including GuiDocument.xml with visibility and camera) is copied byt
 for byte, and the assembly's own LastModifiedDate is left alone so the
 assemblies that link to it don't report a change either.
 
+A rigid sub-assembly (Assembly::AssemblyLink) holds one link per component of the
+assembly file it shows, each carrying its own copy of that component's Placement.
+FreeCAD only refreshes those copies when the AssemblyLink is recomputed, not when
+the file is opened, so after a link is moved in Lateral.FCStd or PL1.FCStd
+without FreeCAD, PocketQube.FCStd keeps showing the old position. --sync-mirrors
+copies each source Placement into its mirror, which is what that recompute does.
+
     assembly_links.py --refresh-stamps [board ...]   (default: every board)
+    assembly_links.py --sync-mirrors
 """
 import glob
 import os
@@ -78,7 +86,71 @@ def refresh_stamps(names):
             print(f"refreshed link stamps in {os.path.basename(asm)}")
 
 
+_OBJECT = re.compile(r'(<Object name="([^"]+)"[^>]*>)(.*?)(</Object>)', re.S)
+# An App::Link stores its position twice: Placement, and LinkPlacement, which is
+# the one FreeCAD draws it with. Both are copied.
+_PLACEMENTS = {name: re.compile(r'(<Property name="%s" type="App::PropertyPlacement"[^>]*>\s*)'
+                                r'(<PropertyPlacement [^>]*/>)' % name)
+               for name in ("Placement", "LinkPlacement")}
+_XLINK = re.compile(r'<Property name="LinkedObject" type="App::PropertyXLink"[^>]*>\s*'
+                    r'<XLink file="([^"/]+\.FCStd)" stamp="[^"]*" name="([^"]+)"/>')
+
+
+def objects(xml):
+    """name -> body of each object in the ObjectData section."""
+    data = xml[xml.index("<ObjectData"):]
+    return {m.group(2): m.group(3) for m in _OBJECT.finditer(data)}
+
+
+def mirrors(xml):
+    """Names of the links inside rigid AssemblyLinks, the copies FreeCAD keeps in sync."""
+    names = set()
+    for body in objects(xml).values():
+        if not re.search(r'<Property name="Rigid" type="App::PropertyBool"[^>]*>\s*<Bool value="true"', body):
+            continue
+        group = re.search(r'<Property name="Group" type="App::PropertyLinkList">(.*?)</Property>', body, re.S)
+        names.update(re.findall(r'<Link value="([^"]+)"/>', group.group(1)))
+    return names
+
+
+def sync_mirrors():
+    sources = {}
+
+    def source_body(path, name):
+        if path not in sources:
+            sources[path] = objects(read_xml(path))
+        return sources[path][name]
+
+    for asm in assemblies():
+        names = mirrors(read_xml(asm))
+        moved = []
+
+        def edit_object(m):
+            name, body = m.group(2), m.group(3)
+            link = _XLINK.search(body) if name in names else None
+            if not link:
+                return m.group(0)
+            src = source_body(os.path.join(FCDIR, link.group(1)), link.group(2))
+            body2 = body
+            for prop in _PLACEMENTS.values():
+                new = prop.search(src).group(2)
+                body2 = prop.sub(lambda p: p.group(1) + new, body2, count=1)
+            if body2 != body:
+                moved.append(f"{name} ({link.group(1)}:{link.group(2)})")
+            return m.group(1) + body2 + m.group(4)
+
+        def edit(xml):
+            start = xml.index("<ObjectData")
+            return xml[:start] + _OBJECT.sub(edit_object, xml[start:])
+
+        if rewrite(asm, edit):
+            print(f"{os.path.basename(asm)}: synced {', '.join(moved)}")
+
+
 def main(argv):
+    if argv == ["--sync-mirrors"]:
+        sync_mirrors()
+        return 0
     if argv[:1] != ["--refresh-stamps"]:
         print(__doc__, file=sys.stderr)
         return 2

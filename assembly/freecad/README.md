@@ -128,6 +128,19 @@ FreeCAD prints this when a linked file was saved after the assembly that links t
 It is informational: the new version is already loaded. `sync_boards.sh` refreshes
 the stamps for boards; otherwise *File → Save all* clears it.
 
+### Sub-assemblies show old positions
+
+A sub-assembly (`Lateral_3`, `PL1_1`, … in `PocketQube.FCStd`) keeps its own copy
+of each component's position in `Lateral.FCStd`, `PL1.FCStd`, …, and FreeCAD only
+refreshes those copies when it recomputes the sub-assembly. Edits made in FreeCAD
+take care of this. If a script moves a component in a sub-assembly file, run
+
+```sh
+assembly/freecad/tools/assembly_links.py --sync-mirrors
+```
+
+which copies the positions across without opening FreeCAD.
+
 ## Mechanical parts
 
 The SolidWorks part geometry could not be converted: it is stored as Parasolid,
