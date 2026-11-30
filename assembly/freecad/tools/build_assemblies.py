@@ -76,7 +76,9 @@ SOURCES = {
     ("pl3", None): ("asm", "PL3"),
     # lateral panel configurations -> three FreeCAD variants
     ("pq-lateral-assembly", "no_resistor"): ("asm", "Lateral"),
-    ("pq-lateral-assembly", "Default"): ("asm", "Lateral_Deploy"),
+    # The satellite has one deployment panel (side 2, "antenna" / "antenna_stowed");
+    # the panel left in "Default" (with the burn-wire hardware) is a plain one.
+    ("pq-lateral-assembly", "Default"): ("asm", "Lateral"),
     # "antenna" is the deployed state; the deployed tape is not modelled (see README)
     ("pq-lateral-assembly", "antenna"): ("asm", "Lateral_Deploy"),
     ("pq-lateral-assembly", "antenna_stowed"): ("asm", "Lateral_Antenna"),

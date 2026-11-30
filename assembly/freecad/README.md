@@ -14,10 +14,10 @@ Built and tested with **FreeCAD 1.1** (Assembly workbench) and **KiCad 10**.
 
 | File | Contents |
 |---|---|
-| `PocketQube.FCStd` | Full satellite (SolidWorks config `PQ1`) |
-| `PocketQube_BetaAntenna.FCStd` | Beta-antenna variant (SolidWorks config `PQ3_stowed`): bottom solar cell, no M3 stack screws |
+| `PocketQube.FCStd` | Full satellite (SolidWorks config `PQ1`): three plain lateral panels and the deployment panel on side 2 |
+| `PocketQube_BetaAntenna.FCStd` | Beta-antenna variant (SolidWorks config `PQ3_stowed`): bottom solar cell, no M3 stack screws, antenna stowed on side 2 |
 | `Lateral.FCStd` | Lateral panel: board, solar cell, 4 screws (SW config `no_resistor`) |
-| `Lateral_Deploy.FCStd` | + COMMS antenna burn-wire release hardware (SW `Default` / `antenna`) |
+| `Lateral_Deploy.FCStd` | + COMMS antenna burn-wire release hardware (SW `Default` / `antenna`). Only one panel has it: SolidWorks also left a second side in `Default`, which is a plain `Lateral` here |
 | `Lateral_Antenna.FCStd` | + antenna retention clip, screw and nut (SW `antenna_stowed`) |
 | `PL1.FCStd`, `PL3.FCStd` | Payload sub-assemblies |
 | `boards/*.FCStd` | One per PCB, imported from the KiCad STEP (generated, do not edit) |
