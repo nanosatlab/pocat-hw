@@ -117,8 +117,9 @@ migrated from the former SolidWorks assembly. Its top-level assemblies are:
 - `PocketQube_BetaAntenna.FCStd` — the beta-antenna variant.
 
 Every PCB in it is linked from `assembly/freecad/boards/`, which is generated from the STEP each KiCad
-project exports, so the 3D model follows the electrical design: re-export the board and reopen the
-assembly. Structure, fasteners, battery and deployment hardware are parametric FreeCAD parts in
+project exports, so the 3D model follows the electrical design. Each board's 0,0 is the bottom-left
+corner of its outline, marked in KiCad by the board's grid origin (don't move it).
+Structure, fasteners, battery and deployment hardware are parametric FreeCAD parts in
 `assembly/freecad/parts/`. Lateral panels, PL1 and PL3 are sub-assemblies. See
 [`assembly/freecad/README.md`](assembly/freecad/README.md) for the update workflow and the known
 approximations.
@@ -152,15 +153,17 @@ will fail. The mechanical assembly needs FreeCAD 1.0 or newer (built with 1.1).
 **Exports are checked in on purpose.** STEP files, Edge_Cuts/silkscreen DXFs and `production/`
 netlists are tracked so that mechanical integration and manufacturing can proceed without
 re-running KiCad. If you change a board outline, a connector position or a component, refresh the
-assembly in the same change — otherwise it silently drifts out of date:
+assembly in the same change:
 
 ```sh
 export KICAD_NSL_DIR=/path/to/nanosatlab/kicad-lib    # NanoSat Lab library (3D models)
-assembly/freecad/tools/export_steps.sh <board>        # KiCad -> <project>/<board>.step
-assembly/freecad/tools/fc.sh update_boards.py <board> # STEP  -> assembly/freecad/boards/<board>.FCStd
+assembly/freecad/tools/sync_boards.sh <board>         # KiCad -> .step -> assembly/freecad/boards/<board>.FCStd
+assembly/freecad/tools/check_boards.py                # which boards are out of date?
 ```
 
-and commit both the `.step` and the `.FCStd`.
+and commit the `.kicad_pcb`, `.step` and `.FCStd` files together. An optional git hook
+(`assembly/freecad/tools/pre-commit`) warns when a commit would leave a board out of date. See
+[`assembly/freecad/README.md`](assembly/freecad/README.md#boards-and-kicad).
 
 **What is ignored.** `.gitignore` excludes KiCad backups, autosaves, lock files, netlists, and
 generated BOM `.csv`/`.xml`. Note that it also ignores `production/` and `*-backups/` directories

@@ -4,8 +4,9 @@ FreeCAD model of the integrated PocketQube. It replaces the SolidWorks assemblie
 `ieee_grss_pocketqube.SLDASM` and `ieee_grss_pocketqube_beta antena.SLDASM`. Those files and the
 parts converted from them were removed; get them back from git history if needed, e.g.
 `git checkout f2960b7 -- assembly/`.
-Every PCB comes from its KiCad STEP export, so the 3D model follows the electrical
-design: re-export, re-import, reopen.
+Every PCB comes from its KiCad project through one command (`tools/sync_boards.sh`),
+so the 3D model follows the electrical design, and `tools/check_boards.py` tells you
+when a board has fallen behind.
 
 Built and tested with **FreeCAD 1.1** (Assembly workbench) and **KiCad 10**.
 
@@ -28,39 +29,104 @@ are rigid `AssemblyLink`s), so a part file is the single source for every place 
 is used. Each component is held by a **Grounded** joint. To mate parts properly,
 delete a component's grounded joint and add real joints.
 
-## Updating a board after a KiCad change
+## Boards and KiCad
+
+KiCad is the source of truth for every PCB. Nothing in `tools/` writes to a
+`.kicad_pcb`; changes go from KiCad to FreeCAD automatically and from FreeCAD to
+KiCad by hand.
+
+**The datum.** Each board's 0,0 is the **bottom-left corner of its outline**,
+marked in KiCad by the board's **grid origin**. In `boards/<name>.FCStd` that corner
+is at 0,0, the board's bottom face is at z = 0, x points right and y points up as
+seen in KiCad. Where the board sits on the KiCad page doesn't matter: moving the
+whole layout together with its grid origin changes nothing in FreeCAD.
+
+> **Don't move the grid origin** of a board in this repository. If it is off the
+> corner (by more than 0.01 mm), `sync_boards.sh` refuses to export that board and
+> `check_boards.py` reports it, so a misplaced origin can't shift the board in the
+> assembly unnoticed. To put it back, use KiCad's *Set Grid Origin* tool on that
+> corner; the message gives its coordinates.
+
+### KiCad → FreeCAD
+
+Save in KiCad, then:
 
 ```sh
 export KICAD_NSL_DIR=~/path/to/nanosatlab/kicad-lib      # NanoSat Lab library checkout
-export RFI5G_DIR=~/path/to/nanosatlab/pocat-rfi-5g       # only needed for PL3 boards
-
-assembly/freecad/tools/export_steps.sh eps               # KiCad -> pq_eps/PQ_EPS/PQ_EPS.step
-assembly/freecad/tools/fc.sh update_boards.py eps        # STEP  -> boards/eps.FCStd
+assembly/freecad/tools/sync_boards.sh eps                # or no names: every board
 ```
 
-Leave the names off to do every board. Then reopen the assembly (or use
-*File → Reload*); the links pick up the new board. The Report view will then show
-`Time stamp changed on link ...` for each link to a changed file. That's
-informational: FreeCAD has already loaded the new version. Save the assemblies
-(*File → Save all*) to clear it. Commit the regenerated `.step`
-next to the KiCad project together with `boards/<name>.FCStd`.
+It checks the datum, exports `pq_eps/PQ_EPS/PQ_EPS.step` from the saved
+`.kicad_pcb`, imports it into `boards/eps.FCStd`, refreshes the link time stamps in
+the assemblies, and checks the result. Any failure stops it. Close the assemblies
+in FreeCAD first, or *File → Reload* them afterwards. Then commit together the
+`.kicad_pcb`, the `.step`, `boards/<name>.FCStd` and the assembly files it touched.
 
-- `export_steps.sh` exports the last *saved* `.kicad_pcb`, so save in KiCad first.
-- If KiCad's stock 3D library isn't installed (`/usr/share/kicad/3dmodels`), the
-  script downloads only the models the boards use into
-  `~/.cache/pocat-hw/3dmodels`.
-- It also maps the boards' misspelt `miscelaneous-nsl` path onto the library's
+- If KiCad's stock 3D library isn't installed (`/usr/share/kicad/3dmodels`), only
+  the models the boards use are downloaded, into `~/.cache/pocat-hw/3dmodels`.
+- The boards' misspelt `miscelaneous-nsl` path is mapped onto the library's
   `miscellaneous-nsl`.
-- It prints a count of components left without a 3D model.
+- A component without a 3D model is an error (it usually means `KICAD_NSL_DIR` is
+  wrong); set `ALLOW_MISSING_MODELS=1` to accept it. Models hidden in KiCad are
+  not exported: the two D2FLA switches on `pq_botnotsobot` are hidden, which is
+  why they don't appear in the assembly.
+- Each STEP records the fingerprint of the `.kicad_pcb` it came from in its header
+  (`FILE_DESCRIPTION`), and the board file copies it (`SourcePCB`, `Datum`,
+  `SourceFingerprint` on the `Board` object).
 
-Boards stay in KiCad page coordinates, which is how the SolidWorks model placed
-them. If you **move a board on the KiCad page** (or change its origin), its
-position in the assembly shifts by the same amount. Correct it either with the
-`offset` in `tools/update_boards.py` or by moving the link in FreeCAD.
+The underlying steps are `tools/export_steps.sh` (KiCad → STEP, also what to run for
+the STEP alone) and `tools/fc.sh update_boards.py` (STEP → `boards/*.FCStd`).
 
-Adding a new board: add it to `BOARDS` in both `export_steps.sh` and
-`update_boards.py`, run both, then use *Assembly → Insert component* on
-`boards/<name>.FCStd` → `Board`.
+### Is everything in sync?
+
+```sh
+assembly/freecad/tools/check_boards.py
+```
+
+lists every board as `ok` or says what needs attention: a misplaced grid origin, or a
+STEP / FreeCAD board that is out of date with its `.kicad_pcb`. Only changes that
+alter the 3D model count: the outline, the stackup, footprint positions and sides,
+3D models and drilled pads. Routing, zones, silkscreen, net names and reference
+designators don't. It doesn't see changes inside the 3D model library files.
+
+Optionally, install the git hook once, from the repository root:
+
+```sh
+ln -s ../../assembly/freecad/tools/pre-commit .git/hooks/pre-commit
+```
+
+It runs the same check on what is staged and prints a warning when a commit would
+leave a board out of date. It never blocks the commit.
+
+### FreeCAD → KiCad (by hand)
+
+Set KiCad up once: *Preferences → PCB Editor → Origins & Axes*: **Display origin:
+Grid origin** and **Y axis: Increases up**. KiCad's coordinates are then exactly the
+ones in `boards/<name>.FCStd`.
+
+To move a part or change the outline after a fit check in FreeCAD, measure the
+position in the board's own file (`boards/<name>.FCStd`, not the assembly, whose
+coordinates are the satellite's), type it into the footprint properties or the
+outline in KiCad, save, and run `sync_boards.sh`.
+
+### Adding a new board
+
+Add it to `BOARDS` in `tools/kicad_board.py`, put its grid origin on the outline's
+bottom-left corner, run `tools/sync_boards.sh <name>`, then use
+*Assembly → Insert component* on `boards/<name>.FCStd` → `Board`.
+
+### PL3 boards
+
+The PL3 boards are designed in `nanosatlab/pocat-rfi-5g`. They are exported (with
+`RFI5G_DIR` pointing at a checkout, or by naming them) in KiCad page coordinates to
+`assembly/payloads/pl3/`, and moved into place by the offsets in `EXTERNAL` in
+`tools/kicad_board.py`. `check_boards.py` doesn't cover them.
+
+### "Time stamp changed on link" in the Report view
+
+FreeCAD prints this when a linked file was saved after the assembly that links to it.
+It is informational: the new version is already loaded. `sync_boards.sh` refreshes
+the stamps for boards; otherwise *File → Save all* clears it.
 
 ## Mechanical parts
 
@@ -95,4 +161,7 @@ are rotated to Z-up. As a check, each generated (sub-)assembly's bounding box
 matches the one SolidWorks recorded to within about 0.5 mm.
 
 `build_assemblies.py` was a one-shot migration. Now that the assemblies are edited
-in FreeCAD, running it with `--force` would discard those edits.
+in FreeCAD, running it with `--force` would discard those edits. It would also
+misplace the boards: `placements.json` places them in the KiCad page-coordinate frame
+they had then, and on 2026-11-30 the board links were shifted by each board's grid
+origin when the boards moved to their datum frame.
