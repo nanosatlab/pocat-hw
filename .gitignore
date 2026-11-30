@@ -42,3 +42,6 @@ production/
 # FreeCAD backups
 *.FCBak
 *.FCStd1
+
+# Python bytecode
+__pycache__/
