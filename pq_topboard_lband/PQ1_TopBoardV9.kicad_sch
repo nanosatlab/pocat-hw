@@ -4,7 +4,177 @@
 	(generator_version "10.0")
 	(uuid "2a06ad87-2d68-48f6-bb5c-ce6c81687ed9")
 	(paper "A4")
+	(title_block
+		(title "Top board, L-band version schematic")
+		(date "2026-12-23")
+		(rev "2026-12")
+		(company "NanoSat Lab UPC")
+	)
 	(lib_symbols
+		(symbol "-nsl_power:BD2232G"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "BD2232G_1_0"
+				(rectangle
+					(start 8.89 5.08)
+					(end -8.89 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -11.43 2.54 0)
+					(length 2.54)
+					(name "IN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -11.43 0 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -11.43 -2.54 0)
+					(length 2.54)
+					(name "EN/EN#"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 11.43 -2.54 180)
+					(length 2.54)
+					(name "OC#"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 11.43 2.54 180)
+					(length 2.54)
+					(name "OUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "BBL-101-G-E:BBL-101-G-E"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -33,7 +203,7 @@
 					(justify left top)
 				)
 			)
-			(property "Footprint" "BBL-101-Y-X"
+			(property "Footprint" "Custom:BBL-101-Y-X"
 				(at 16.51 -94.92 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1823,7 +1993,7 @@
 					(justify left top)
 				)
 			)
-			(property "Footprint" "RESAD1524W60L508D254"
+			(property "Footprint" "Custom:RESAD1524W60L508D254"
 				(at 13.97 -96.19 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2339,6 +2509,206 @@
 			(embedded_fonts no)
 		)
 	)
+	(wire
+		(pts
+			(xy 189.23 121.92) (xy 185.42 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c89e47d3-699b-4532-948b-284b10649c6b")
+	)
+	(wire
+		(pts
+			(xy 189.23 124.46) (xy 187.96 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e6dc4c4-ceab-465b-854f-5fbb4c47f616")
+	)
+	(wire
+		(pts
+			(xy 189.23 127) (xy 187.96 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6be5e69b-161a-4dae-ad35-08365d4ea4ed")
+	)
+	(wire
+		(pts
+			(xy 187.96 127) (xy 185.42 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "81bc06ea-c721-40e4-a1e2-a91c721c3dea")
+	)
+	(wire
+		(pts
+			(xy 187.96 127) (xy 187.96 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20299c9d-f5fa-4154-ab2b-95c141507f54")
+	)
+	(wire
+		(pts
+			(xy 212.09 121.92) (xy 214.63 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "21246e1e-55aa-4e8c-b980-6a55f3d76e5d")
+	)
+	(junction
+		(at 187.96 127)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e7a28337-d733-471d-a2fb-fe4441fe9496")
+	)
+	(no_connect
+		(at 212.09 127)
+		(uuid "94959ff4-61a2-48a7-ad98-9acaba23480a")
+	)
+	(global_label "3V3_PERM"
+		(shape input)
+		(at 185.42 121.92 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ee2db630-a37d-464b-8009-d3340e68fe7f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 170.62 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "STM32_PA15"
+		(shape input)
+		(at 185.42 127 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "de013d18-f462-4785-a60d-cd2970267a4a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 170.62 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "BURN_LBAND"
+		(shape input)
+		(at 214.63 121.92 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "922aa8ff-a144-494c-8417-fb292550dcb2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 229.43 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "3V3_PERM"
+		(shape input)
+		(at 218.44 132.08 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6e391724-0375-4ae9-93f7-d958d9e5c137")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 233.24 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(text "Thermal knife switch"
+		(exclude_from_sim no)
+		(at 169.037 105.918 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2f48ce2b-330c-4b8b-8f9a-36254f9fdc83")
+	)
+	(text "PA15 (JTDI) is pulled up inside the STM32 at every reset.\nR3 keeps the switch off until the software drives the pin.\nDo not remove R3 or raise its value."
+		(exclude_from_sim no)
+		(at 169.037 113.03 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "bd1eb319-63d1-4a79-9ee9-84878e17b2f8")
+	)
+	(rectangle
+		(start 167.64 102.87)
+		(end 231.14 146.05)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "fffc7693-3b98-45ff-bccf-74b8fc27f6ac")
+	)
 	(rectangle
 		(start 39.37 96.52)
 		(end 165.1 146.05)
@@ -2416,6 +2786,39 @@
 			(justify left bottom)
 		)
 		(uuid "f5784510-854e-46ed-9662-d04e94893e84")
+	)
+	(text "Fit R1 only: 5 ohm draws 0.65 A from 3.3 V.\nR2 is a spare position. Both together would\ndraw 1.3 A."
+		(exclude_from_sim no)
+		(at 41.275 83.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "93f399fb-8cf7-4308-9c30-ae9fa0c7aafd")
+	)
+	(text "TCN75A addresses in the satellite.\nFit only the three resistors of each line:\n0x48  lateral board 1: GA0, GA1, GA2\n0x49  lateral board 2: VA0, GA1, GA2\n0x4A  lateral board 3: GA0, VA1, GA2\n0x4B  lateral board with antenna: VA0, VA1, GA2\n0x4C  top board: GA0, GA1, VA2\n0x4D  bottom board: VA0, GA1, VA2"
+		(exclude_from_sim no)
+		(at 233.68 50.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "c2de8b1f-8c05-4208-88f0-2966228fe980")
+	)
+	(text "Address 0x4C:\nGA0, GA1, VA2"
+		(exclude_from_sim no)
+		(at 99.695 81.915 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "bd639a6b-a71e-490e-b5c3-35afb67c3e08")
 	)
 	(junction
 		(at 101.6 68.58)
@@ -3173,7 +3576,7 @@
 			)
 		)
 	)
-	(global_label "STM32_PA15"
+	(global_label "BURN_LBAND"
 		(shape input)
 		(at 58.42 74.93 180)
 		(fields_autoplaced yes)
@@ -3221,7 +3624,7 @@
 			)
 		)
 	)
-	(global_label "STM32_PA15"
+	(global_label "BURN_LBAND"
 		(shape input)
 		(at 58.42 60.96 180)
 		(fields_autoplaced yes)
@@ -3394,7 +3797,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "BOM_SUPPLIER PART" "71-CRCW0805J-5K"
+		(property "BOM_SUPPLIER PART" ""
 			(at 125.73 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -3454,7 +3857,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "BOM_MANUFACTURER PART" "CRCW08055K00JNTA"
+		(property "BOM_MANUFACTURER PART" "CRCW08050000Z0EA"
 			(at 125.73 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -3478,7 +3881,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "BOM_LINK" "https://www.mouser.es/ProductDetail/Vishay-Dale/CRCW08055K00JNTA?qs=%2Fha2pyFadui6t5gBae62ocFJ46SNue422n5luvT1xmc7fnXInubqKA%3D%3D"
+		(property "BOM_LINK" ""
 			(at 125.73 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -3501,7 +3904,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number 1" "CRCW08055K00JNTA"
+		(property "Manufacturer Part Number 1" "CRCW08050000Z0EA"
 			(at 125.73 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -3523,7 +3926,7 @@
 				)
 			)
 		)
-		(property "Supplier Part Number 1" "71-CRCW0805J-5K"
+		(property "Supplier Part Number 1" ""
 			(at 125.73 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -3703,7 +4106,7 @@
 				)
 			)
 		)
-		(property "Footprint" "RESAD1524W60L508D254"
+		(property "Footprint" "Custom:RESAD1524W60L508D254"
 			(at 72.39 157.15 0)
 			(hide yes)
 			(show_name no)
@@ -4646,7 +5049,7 @@
 				)
 			)
 		)
-		(property "Footprint" "BBL-101-Y-X"
+		(property "Footprint" "Custom:BBL-101-Y-X"
 			(at 73.66 205.41 0)
 			(hide yes)
 			(show_name no)
@@ -4820,6 +5223,28 @@
 				)
 			)
 		)
+		(property "Manufacturer 1" "Keystone Electronics"
+			(at 194.31 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number 1" "5015"
+			(at 194.31 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7473d178-7c16-4081-ab8c-3468faffd7fa")
 		)
@@ -4909,7 +5334,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "BOM_SUPPLIER PART" "71-CRCW0805J-5K"
+		(property "BOM_SUPPLIER PART" ""
 			(at 147.32 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -4969,7 +5394,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "BOM_MANUFACTURER PART" "CRCW08055K00JNTA"
+		(property "BOM_MANUFACTURER PART" "CRCW08050000Z0EA"
 			(at 147.32 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -4993,7 +5418,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "BOM_LINK" "https://www.mouser.es/ProductDetail/Vishay-Dale/CRCW08055K00JNTA?qs=%2Fha2pyFadui6t5gBae62ocFJ46SNue422n5luvT1xmc7fnXInubqKA%3D%3D"
+		(property "BOM_LINK" ""
 			(at 147.32 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -5016,7 +5441,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number 1" "CRCW08055K00JNTA"
+		(property "Manufacturer Part Number 1" "CRCW08050000Z0EA"
 			(at 147.32 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -5038,7 +5463,7 @@
 				)
 			)
 		)
-		(property "Supplier Part Number 1" "71-CRCW0805J-5K"
+		(property "Supplier Part Number 1" ""
 			(at 147.32 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -5230,7 +5655,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "67f53eaf-b449-4ede-a5a8-aaf723ff1096")
 		(property "Reference" "VA0"
 			(at 150.495 58.039 90)
@@ -5298,7 +5723,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "BOM_SUPPLIER PART" "71-CRCW0805J-5K"
+		(property "BOM_SUPPLIER PART" ""
 			(at 147.32 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -5358,7 +5783,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "BOM_MANUFACTURER PART" "CRCW08055K00JNTA"
+		(property "BOM_MANUFACTURER PART" "CRCW08050000Z0EA"
 			(at 147.32 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -5382,7 +5807,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "BOM_LINK" "https://www.mouser.es/ProductDetail/Vishay-Dale/CRCW08055K00JNTA?qs=%2Fha2pyFadui6t5gBae62ocFJ46SNue422n5luvT1xmc7fnXInubqKA%3D%3D"
+		(property "BOM_LINK" ""
 			(at 147.32 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -5405,7 +5830,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number 1" "CRCW08055K00JNTA"
+		(property "Manufacturer Part Number 1" "CRCW08050000Z0EA"
 			(at 147.32 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -5427,7 +5852,7 @@
 				)
 			)
 		)
-		(property "Supplier Part Number 1" "71-CRCW0805J-5K"
+		(property "Supplier Part Number 1" ""
 			(at 147.32 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -5465,7 +5890,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7265a9bb-7437-4126-8e6b-d68a42771fd2")
-		(property "Reference" "J4.1"
+		(property "Reference" "J4.4"
 			(at 142.24 118.11 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5485,7 +5910,7 @@
 				)
 			)
 		)
-		(property "Footprint" "BBL-101-Y-X"
+		(property "Footprint" "Custom:BBL-101-Y-X"
 			(at 135.89 205.41 0)
 			(hide yes)
 			(show_name no)
@@ -5586,7 +6011,7 @@
 		(instances
 			(project "PQ1_TopBoardV9"
 				(path "/2a06ad87-2d68-48f6-bb5c-ce6c81687ed9"
-					(reference "J4.1")
+					(reference "J4.4")
 					(unit 1)
 				)
 			)
@@ -5604,7 +6029,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7c5785fe-2d90-4eae-9141-671661dccb81")
-		(property "Reference" "J1.2"
+		(property "Reference" "J1.10"
 			(at 49.53 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5624,7 +6049,7 @@
 				)
 			)
 		)
-		(property "Footprint" "BBL-101-Y-X"
+		(property "Footprint" "Custom:BBL-101-Y-X"
 			(at 43.18 219.38 0)
 			(hide yes)
 			(show_name no)
@@ -5725,7 +6150,7 @@
 		(instances
 			(project "PQ1_TopBoardV9"
 				(path "/2a06ad87-2d68-48f6-bb5c-ce6c81687ed9"
-					(reference "J1.2")
+					(reference "J1.10")
 					(unit 1)
 				)
 			)
@@ -5819,7 +6244,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number 1" "GRM188R72A104KA35J"
+		(property "Manufacturer Part Number 1" "GRM188R61A105KA61D"
 			(at 134.62 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -5830,7 +6255,7 @@
 				)
 			)
 		)
-		(property "Supplier Part Number 1" "81-GRM188R72A104KA5J"
+		(property "Supplier Part Number 1" "81-GRM39R105K10"
 			(at 134.62 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -6188,7 +6613,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9fe96075-af4e-4ed7-8d1e-7cfd27290b70")
-		(property "Reference" "J1.1"
+		(property "Reference" "J1.7"
 			(at 49.53 118.11 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6208,7 +6633,7 @@
 				)
 			)
 		)
-		(property "Footprint" "BBL-101-Y-X"
+		(property "Footprint" "Custom:BBL-101-Y-X"
 			(at 43.18 205.41 0)
 			(hide yes)
 			(show_name no)
@@ -6309,7 +6734,7 @@
 		(instances
 			(project "PQ1_TopBoardV9"
 				(path "/2a06ad87-2d68-48f6-bb5c-ce6c81687ed9"
-					(reference "J1.1")
+					(reference "J1.7")
 					(unit 1)
 				)
 			)
@@ -6850,7 +7275,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c496ac6d-2017-4ced-96c0-81da91c556e7")
-		(property "Reference" "J4.2"
+		(property "Reference" "J4.10"
 			(at 140.97 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6870,7 +7295,7 @@
 				)
 			)
 		)
-		(property "Footprint" "BBL-101-Y-X"
+		(property "Footprint" "Custom:BBL-101-Y-X"
 			(at 134.62 219.38 0)
 			(hide yes)
 			(show_name no)
@@ -6971,7 +7396,7 @@
 		(instances
 			(project "PQ1_TopBoardV9"
 				(path "/2a06ad87-2d68-48f6-bb5c-ce6c81687ed9"
-					(reference "J4.2")
+					(reference "J4.10")
 					(unit 1)
 				)
 			)
@@ -7132,7 +7557,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "BOM_SUPPLIER PART" "71-CRCW0805J-5K"
+		(property "BOM_SUPPLIER PART" ""
 			(at 134.62 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -7192,7 +7617,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "BOM_MANUFACTURER PART" "CRCW08055K00JNTA"
+		(property "BOM_MANUFACTURER PART" "CRCW08050000Z0EA"
 			(at 134.62 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -7216,7 +7641,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "BOM_LINK" "https://www.mouser.es/ProductDetail/Vishay-Dale/CRCW08055K00JNTA?qs=%2Fha2pyFadui6t5gBae62ocFJ46SNue422n5luvT1xmc7fnXInubqKA%3D%3D"
+		(property "BOM_LINK" ""
 			(at 134.62 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -7239,7 +7664,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number 1" "CRCW08055K00JNTA"
+		(property "Manufacturer Part Number 1" "CRCW08050000Z0EA"
 			(at 134.62 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -7261,7 +7686,7 @@
 				)
 			)
 		)
-		(property "Supplier Part Number 1" "71-CRCW0805J-5K"
+		(property "Supplier Part Number 1" ""
 			(at 134.62 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -7309,7 +7734,7 @@
 				)
 			)
 		)
-		(property "Value" "TCN75AVUA713"
+		(property "Value" "TCN75AVOA713"
 			(at 116.205 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7384,7 +7809,7 @@
 				)
 			)
 		)
-		(property "Supplier Part Number 1" " 579-TCN75AVOA"
+		(property "Supplier Part Number 1" "579-TCN75AVOA"
 			(at 106.68 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -7670,7 +8095,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "d4130d4e-b33b-4190-8372-d50951c02f5e")
 		(property "Reference" "VA1"
 			(at 150.749 63.246 90)
@@ -7738,7 +8163,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "BOM_SUPPLIER PART" "71-CRCW0805J-5K"
+		(property "BOM_SUPPLIER PART" ""
 			(at 147.32 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -7798,7 +8223,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "BOM_MANUFACTURER PART" "CRCW08055K00JNTA"
+		(property "BOM_MANUFACTURER PART" "CRCW08050000Z0EA"
 			(at 147.32 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -7822,7 +8247,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "BOM_LINK" "https://www.mouser.es/ProductDetail/Vishay-Dale/CRCW08055K00JNTA?qs=%2Fha2pyFadui6t5gBae62ocFJ46SNue422n5luvT1xmc7fnXInubqKA%3D%3D"
+		(property "BOM_LINK" ""
 			(at 147.32 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -7845,7 +8270,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number 1" "CRCW08055K00JNTA"
+		(property "Manufacturer Part Number 1" "CRCW08050000Z0EA"
 			(at 147.32 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -7867,7 +8292,7 @@
 				)
 			)
 		)
-		(property "Supplier Part Number 1" "71-CRCW0805J-5K"
+		(property "Supplier Part Number 1" ""
 			(at 147.32 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -7982,7 +8407,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "f6ab7bf9-1445-4500-aeb1-ea0a7865f448")
 		(property "Reference" "R2"
@@ -8005,7 +8430,7 @@
 				)
 			)
 		)
-		(property "Footprint" "RESAD1524W60L508D254"
+		(property "Footprint" "Custom:RESAD1524W60L508D254"
 			(at 72.39 171.12 0)
 			(hide yes)
 			(show_name no)
@@ -8124,7 +8549,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "ff1204ea-a69b-4235-9a5e-ab32f850e7fb")
 		(property "Reference" "GA2"
 			(at 142.875 81.28 0)
@@ -8192,7 +8617,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "BOM_SUPPLIER PART" "71-CRCW0805J-5K"
+		(property "BOM_SUPPLIER PART" ""
 			(at 140.97 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -8252,7 +8677,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "BOM_MANUFACTURER PART" "CRCW08055K00JNTA"
+		(property "BOM_MANUFACTURER PART" "CRCW08050000Z0EA"
 			(at 140.97 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -8276,7 +8701,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "BOM_LINK" "https://www.mouser.es/ProductDetail/Vishay-Dale/CRCW08055K00JNTA?qs=%2Fha2pyFadui6t5gBae62ocFJ46SNue422n5luvT1xmc7fnXInubqKA%3D%3D"
+		(property "BOM_LINK" ""
 			(at 140.97 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -8299,7 +8724,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number 1" "CRCW08055K00JNTA"
+		(property "Manufacturer Part Number 1" "CRCW08050000Z0EA"
 			(at 140.97 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -8321,7 +8746,7 @@
 				)
 			)
 		)
-		(property "Supplier Part Number 1" "71-CRCW0805J-5K"
+		(property "Supplier Part Number 1" ""
 			(at 140.97 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -8342,6 +8767,819 @@
 			(project "PQ1_TopBoardV9"
 				(path "/2a06ad87-2d68-48f6-bb5c-ce6c81687ed9"
 					(reference "GA2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "-nsl_power:BD2232G")
+		(at 200.66 124.46 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "25a96761-b050-4842-8c34-88730ba08cbd")
+		(property "Reference" "U1"
+			(at 200.66 115.57 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "BD2232G-GTR"
+			(at 200.66 118.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+			(at 200.66 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 200.66 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 200.66 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier 1" "Mouser"
+			(at 200.66 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer 1" "ROHM Semiconductor"
+			(at 200.66 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number 1" "BD2232G-GTR"
+			(at 200.66 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number 1" "755-BD2232G-GTR"
+			(at 200.66 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "08a38c73-9050-4988-9aa8-10d008303a87")
+		)
+		(pin "2"
+			(uuid "94eed6ff-d729-4cb7-bed1-b1922f96e899")
+		)
+		(pin "3"
+			(uuid "6fc89ef0-1305-4023-b018-d007fd1d6a8b")
+		)
+		(pin "4"
+			(uuid "3a765363-dc6b-4851-8a6a-f129e944a82c")
+		)
+		(pin "5"
+			(uuid "bd4dfca9-4982-4461-bbdf-8356d13235f8")
+		)
+		(instances
+			(project "PQ1_TopBoardV9"
+				(path "/2a06ad87-2d68-48f6-bb5c-ce6c81687ed9"
+					(reference "U1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 218.44 135.89 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "edde9f4a-ad49-4cea-bd58-ee48960abd24")
+		(property "Reference" "C2"
+			(at 221.615 134.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1uF"
+			(at 221.615 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 218.44 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 218.44 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 218.44 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier 1" "Mouser"
+			(at 218.44 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer 1" "Murata Electronics"
+			(at 218.44 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number 1" "GRM188R61A105KA61D"
+			(at 218.44 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number 1" "81-GRM39R105K10"
+			(at 218.44 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "404aa886-8fca-4a92-9ced-126ff6848be8")
+		)
+		(pin "2"
+			(uuid "2808f047-7876-4c92-9c68-825a76f874fb")
+		)
+		(instances
+			(project "PQ1_TopBoardV9"
+				(path "/2a06ad87-2d68-48f6-bb5c-ce6c81687ed9"
+					(reference "C2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 187.96 132.08 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "985ea02e-7e9c-4038-9f48-89d67eda211a")
+		(property "Reference" "R3"
+			(at 190.5 130.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7k"
+			(at 190.5 133.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 187.96 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 187.96 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 187.96 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer 1" "Vishay / Dale"
+			(at 187.96 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number 1" "CRCW06034K70FKEA"
+			(at 187.96 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "57907e94-5575-4eae-99c7-2d64ceaef23a")
+		)
+		(pin "2"
+			(uuid "bdf84ec9-1d2a-4b7d-ac50-190b9a4fb196")
+		)
+		(instances
+			(project "PQ1_TopBoardV9"
+				(path "/2a06ad87-2d68-48f6-bb5c-ce6c81687ed9"
+					(reference "R3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "GND_5")
+		(lib_id "power:GND")
+		(at 187.96 124.46 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "97f6cc63-5f68-4784-a155-56eada085b03")
+		(property "Reference" "#PWR03"
+			(at 187.96 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "GND"
+			(at 184.15 124.46 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 187.96 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 187.96 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 187.96 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e36bce68-489d-4e3d-9cf8-13fe69c5b972")
+		)
+		(instances
+			(project "PQ1_TopBoardV9"
+				(path "/2a06ad87-2d68-48f6-bb5c-ce6c81687ed9"
+					(reference "#PWR03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "GND_5")
+		(lib_id "power:GND")
+		(at 187.96 135.89 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4f6cd60b-8fcf-4b91-9a4a-58841b8cf9ff")
+		(property "Reference" "#PWR04"
+			(at 187.96 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 187.96 140.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 187.96 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 187.96 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 187.96 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dce4df60-621e-4a67-a0f5-7e9453f33bb5")
+		)
+		(instances
+			(project "PQ1_TopBoardV9"
+				(path "/2a06ad87-2d68-48f6-bb5c-ce6c81687ed9"
+					(reference "#PWR04")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "GND_5")
+		(lib_id "power:GND")
+		(at 218.44 139.7 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3aee42c2-1d4c-4363-955b-024033f8648e")
+		(property "Reference" "#PWR05"
+			(at 218.44 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 218.44 144.78 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 218.44 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 218.44 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 218.44 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e7c6a223-c677-42ac-959c-5595bc2a2403")
+		)
+		(instances
+			(project "PQ1_TopBoardV9"
+				(path "/2a06ad87-2d68-48f6-bb5c-ce6c81687ed9"
+					(reference "#PWR05")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "BBL-101-G-E:BBL-101-G-E")
+		(at 90.17 124.46 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bf523d22-0cfa-4a32-ad97-0f7f77d898c0")
+		(property "Reference" "J1.9"
+			(at 80.01 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "BBL-101-G-E"
+			(at 80.01 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Custom:BBL-101-Y-X"
+			(at 73.66 219.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Datasheet" "http://suddendocs.samtec.com/prints/bxx-1xx-x-x-x-mkt1.pdf"
+			(at 73.66 319.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Description" "1 Position .100&quot; Low Profile Single Row, Screw Machine Terminal Strip"
+			(at 90.17 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height" "4.52"
+			(at 73.66 519.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Mouser Part Number" "200-BBL101GE"
+			(at 73.66 619.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Samtec/BBL-101-G-E?qs=0lQeLiL1qyb93qyFq3tRuA%3D%3D"
+			(at 73.66 719.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer_Name" "SAMTEC"
+			(at 73.66 819.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer_Part_Number" "BBL-101-G-E"
+			(at 73.66 919.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "1"
+			(uuid "0e6ed9e8-60f1-4721-9409-6ec9f0213c8a")
+		)
+		(instances
+			(project "PQ1_TopBoardV9"
+				(path "/2a06ad87-2d68-48f6-bb5c-ce6c81687ed9"
+					(reference "J1.9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "GND_5")
+		(lib_id "power:GND")
+		(at 90.17 124.46 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0a86f053-70f5-4dbe-a2b1-3a0e6fb9086b")
+		(property "Reference" "#PWR110"
+			(at 90.17 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 90.17 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 90.17 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 90.17 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 90.17 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d71ffb76-cdd5-411b-9157-0e37d25f4807")
+		)
+		(instances
+			(project "PQ1_TopBoardV9"
+				(path "/2a06ad87-2d68-48f6-bb5c-ce6c81687ed9"
+					(reference "#PWR110")
 					(unit 1)
 				)
 			)

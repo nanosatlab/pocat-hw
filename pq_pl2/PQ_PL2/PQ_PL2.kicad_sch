@@ -4,6 +4,12 @@
 	(generator_version "8.0")
 	(uuid "0102ea52-fa36-4e75-937f-4e6cabe2fa6a")
 	(paper "A3")
+	(title_block
+		(title "PL2 L-band receiver schematic")
+		(date "2026-12-23")
+		(rev "2026-12")
+		(company "NanoSat Lab UPC")
+	)
 	(lib_symbols
 		(symbol "-nsl_connector:MS-156C"
 			(exclude_from_sim no)
@@ -3472,6 +3478,106 @@
 	)
 	(wire
 		(pts
+			(xy 349.25 113.03) (xy 359.41 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "93f3b304-618a-4968-ae9b-1e4a439658e1")
+	)
+	(wire
+		(pts
+			(xy 349.25 105.41) (xy 359.41 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ce76ecd-b10b-4ae7-8612-f9c8a7ad0776")
+	)
+	(wire
+		(pts
+			(xy 379.73 90.17) (xy 389.89 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "443301b7-7ad2-4932-a05c-72038217c783")
+	)
+	(wire
+		(pts
+			(xy 369.57 90.17) (xy 379.73 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bebe57d0-cf25-4989-ab84-fd72bb05572a")
+	)
+	(wire
+		(pts
+			(xy 359.41 90.17) (xy 369.57 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d20ea6d9-541e-4014-976f-bae67d9f5cfb")
+	)
+	(wire
+		(pts
+			(xy 349.25 90.17) (xy 359.41 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "118cb345-d4fa-4014-a10c-40a7d2dfd2b7")
+	)
+	(wire
+		(pts
+			(xy 379.73 82.55) (xy 389.89 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "be6be797-6706-48d8-8c97-a95efd001634")
+	)
+	(wire
+		(pts
+			(xy 369.57 82.55) (xy 379.73 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "735e9a59-8c89-42f7-8451-c0445d375924")
+	)
+	(wire
+		(pts
+			(xy 359.41 82.55) (xy 369.57 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a503ab2-6a76-4983-b1fc-f74ca7949416")
+	)
+	(wire
+		(pts
+			(xy 349.25 82.55) (xy 359.41 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b56a3304-d6ea-411c-b432-66436b204b71")
+	)
+	(wire
+		(pts
 			(xy 302.26 129.54) (xy 306.07 129.54)
 		)
 		(stroke
@@ -3812,7 +3918,7 @@
 	)
 	(wire
 		(pts
-			(xy 299.974 215.9) (xy 289.56 215.9)
+			(xy 299.466 215.9) (xy 289.56 215.9)
 		)
 		(stroke
 			(width 0)
@@ -4022,7 +4128,7 @@
 	)
 	(wire
 		(pts
-			(xy 307.594 215.9) (xy 320.04 215.9)
+			(xy 307.086 215.9) (xy 320.04 215.9)
 		)
 		(stroke
 			(width 0)
@@ -5103,6 +5209,18 @@
 		(uuid 1928355d-3696-4e79-8250-05f339009918)
 	)
 	(rectangle
+		(start 340.36 67.31)
+		(end 408.94 134.62)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid d5f2253d-f087-4162-83ce-05ea1b5d3945)
+	)
+	(rectangle
 		(start 274.32 201.93)
 		(end 334.01 231.14)
 		(stroke
@@ -5198,17 +5316,6 @@
 		)
 		(uuid f909100b-99a2-4d07-ad76-fb1daf8095c6)
 	)
-	(text "add stowing &deployment mechanism\n"
-		(exclude_from_sim no)
-		(at 303.53 256.54 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "265f9aaa-6bc9-4e28-97fb-1d69fa1f8479")
-	)
 	(text "VERTICAL CONNECTORS"
 		(exclude_from_sim no)
 		(at 158.75 153.67 0)
@@ -5263,6 +5370,28 @@
 			(justify left bottom)
 		)
 		(uuid "86de7653-1e51-4c50-a7aa-629392235417")
+	)
+	(text "U2: C35 pins 1 and 2, C36 pins 6 and 7, C37 pin 13,\nC38 pin 16, C39 pin 25.   U3: C40 and C41 pin 6.\nEach next to its pin, with its own ground via."
+		(exclude_from_sim no)
+		(at 342.9 130.81 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f67dfc8b-ce25-4cd9-86fa-c67d4fb9e48e")
+	)
+	(text "SUPPLY DECOUPLING"
+		(exclude_from_sim no)
+		(at 341.63 71.12 0)
+		(effects
+			(font
+				(size 1.905 1.905)
+			)
+			(justify left bottom)
+		)
+		(uuid "724712b8-facb-446d-831d-2317a9460ec5")
 	)
 	(text "TUNER\n"
 		(exclude_from_sim no)
@@ -5373,6 +5502,48 @@
 			)
 		)
 	)
+	(global_label "P/L_POWER"
+		(shape input)
+		(at 359.41 105.41 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "fdfaa8c9-a8e3-4c05-b985-fe3f7345a02a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 500.38 946.023 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "P/L_POWER"
+		(shape input)
+		(at 389.89 82.55 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "59d36e4e-e3bf-412b-a33a-b46c91d4beb1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 530.86 923.163 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
 	(global_label "IF+"
 		(shape input)
 		(at 97.79 119.38 180)
@@ -5417,7 +5588,7 @@
 			)
 		)
 	)
-	(global_label "GND"
+	(global_label "SOLAR_Z"
 		(shape input)
 		(at 198.12 185.42 0)
 		(fields_autoplaced yes)
@@ -5438,7 +5609,7 @@
 			)
 		)
 	)
-	(global_label "CHGOFF"
+	(global_label "CHRGOFF"
 		(shape input)
 		(at 259.08 165.1 0)
 		(fields_autoplaced yes)
@@ -5548,7 +5719,7 @@
 			)
 		)
 	)
-	(global_label "SOLAR_Z"
+	(global_label "GND"
 		(shape input)
 		(at 229.87 162.56 0)
 		(fields_autoplaced yes)
@@ -6593,7 +6764,7 @@
 			)
 		)
 	)
-	(global_label "RST_DRIVERS"
+	(global_label "STM32_PA9"
 		(shape input)
 		(at 229.87 170.18 0)
 		(fields_autoplaced yes)
@@ -7038,7 +7209,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER" "LCSC"
+		(property "BOM_SUPPLIER" "Mouser"
 			(at 304.8 118.11 0)
 			(effects
 				(font
@@ -7048,7 +7219,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER PART" "C576799"
+		(property "BOM_SUPPLIER PART" "810-CGA3E3X7S2A473KA"
 			(at 304.8 118.11 0)
 			(effects
 				(font
@@ -7058,7 +7229,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER" "YAGEO"
+		(property "BOM_MANUFACTURER" "TDK"
 			(at 304.8 118.11 0)
 			(effects
 				(font
@@ -7068,7 +7239,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER PART" "CC0603JRNPO0BN100"
+		(property "BOM_MANUFACTURER PART" "CGA3E3X7S2A473K080AE"
 			(at 304.8 118.11 0)
 			(effects
 				(font
@@ -7367,7 +7538,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "BBL-110-Y-X"
+		(property "Value" "BBL-110-G-F"
 			(at 171.45 189.23 0)
 			(effects
 				(font
@@ -7433,7 +7604,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER PART" ""
+		(property "BOM_MANUFACTURER PART" "BBL-110-G-F"
 			(at 161.29 172.72 0)
 			(effects
 				(font
@@ -7461,7 +7632,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part Number 1" "BBL-110-Y-X"
+		(property "Manufacturer Part Number 1" "BBL-110-G-F"
 			(at 161.29 172.72 0)
 			(effects
 				(font
@@ -7470,7 +7641,7 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier Part Number 1" "200-BBL110GF "
+		(property "Supplier Part Number 1" "200-BBL110GF"
 			(at 161.29 172.72 0)
 			(effects
 				(font
@@ -7602,7 +7773,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "BBL-110-Y-X"
+		(property "Value" "BBL-110-G-F"
 			(at 234.95 189.23 0)
 			(effects
 				(font
@@ -7668,7 +7839,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER PART" ""
+		(property "BOM_MANUFACTURER PART" "BBL-110-G-F"
 			(at 224.79 172.72 0)
 			(effects
 				(font
@@ -7696,7 +7867,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part Number 1" "BBL-110-Y-X"
+		(property "Manufacturer Part Number 1" "BBL-110-G-F"
 			(at 224.79 172.72 0)
 			(effects
 				(font
@@ -7705,7 +7876,7 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier Part Number 1" "200-BBL110GF "
+		(property "Supplier Part Number 1" "200-BBL110GF"
 			(at 224.79 172.72 0)
 			(effects
 				(font
@@ -7873,7 +8044,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER" "LCSC"
+		(property "BOM_SUPPLIER" "Mouser"
 			(at 110.49 182.88 0)
 			(effects
 				(font
@@ -7883,7 +8054,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER PART" "C576799"
+		(property "BOM_SUPPLIER PART" "81-GRM1555C1E103GE1D"
 			(at 110.49 182.88 0)
 			(effects
 				(font
@@ -7893,7 +8064,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER" "YAGEO"
+		(property "BOM_MANUFACTURER" "Murata"
 			(at 110.49 182.88 0)
 			(effects
 				(font
@@ -7903,7 +8074,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER PART" "CC0603JRNPO0BN100"
+		(property "BOM_MANUFACTURER PART" "GRM1555C1E103GE01D"
 			(at 110.49 182.88 0)
 			(effects
 				(font
@@ -8068,7 +8239,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER" "LCSC"
+		(property "BOM_SUPPLIER" "Mouser"
 			(at 326.39 182.88 0)
 			(effects
 				(font
@@ -8078,7 +8249,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER PART" "C576799"
+		(property "BOM_SUPPLIER PART" "81-GRM39R105K10"
 			(at 326.39 182.88 0)
 			(effects
 				(font
@@ -8088,7 +8259,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER" "YAGEO"
+		(property "BOM_MANUFACTURER" "Murata Electronics"
 			(at 326.39 182.88 0)
 			(effects
 				(font
@@ -8098,7 +8269,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER PART" "CC0603JRNPO0BN100"
+		(property "BOM_MANUFACTURER PART" "GRM188R61A105KA61D"
 			(at 326.39 182.88 0)
 			(effects
 				(font
@@ -8158,7 +8329,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer 1" "TAIYO YUDEN"
+		(property "Manufacturer 1" "Murata Electronics"
 			(at 326.39 182.88 0)
 			(effects
 				(font
@@ -8167,7 +8338,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part Number 1" "MAASA105CD7105KFCA01"
+		(property "Manufacturer Part Number 1" "GRM188R61A105KA61D"
 			(at 326.39 182.88 0)
 			(effects
 				(font
@@ -8185,7 +8356,7 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier Part Number 1" "963-MAASA105CD7105KF"
+		(property "Supplier Part Number 1" "81-GRM39R105K10"
 			(at 326.39 182.88 0)
 			(effects
 				(font
@@ -8328,7 +8499,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER" "LCSC"
+		(property "BOM_SUPPLIER" "Mouser"
 			(at 276.86 129.54 0)
 			(effects
 				(font
@@ -8338,7 +8509,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER PART" "C576799"
+		(property "BOM_SUPPLIER PART" "80-C0603C122F1GACTU"
 			(at 276.86 129.54 0)
 			(effects
 				(font
@@ -8348,7 +8519,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER" "YAGEO"
+		(property "BOM_MANUFACTURER" "KEMET"
 			(at 276.86 129.54 0)
 			(effects
 				(font
@@ -8358,7 +8529,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER PART" "CC0603JRNPO0BN100"
+		(property "BOM_MANUFACTURER PART" "C0603C122F1GACTU"
 			(at 276.86 129.54 0)
 			(effects
 				(font
@@ -8523,7 +8694,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER" "LCSC"
+		(property "BOM_SUPPLIER" "Mouser"
 			(at 196.85 88.9 0)
 			(effects
 				(font
@@ -8533,7 +8704,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER PART" "C576799"
+		(property "BOM_SUPPLIER PART" "710-885382206005"
 			(at 196.85 88.9 0)
 			(effects
 				(font
@@ -8543,7 +8714,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER" "YAGEO"
+		(property "BOM_MANUFACTURER" "Wurth Elektronik"
 			(at 196.85 88.9 0)
 			(effects
 				(font
@@ -8553,7 +8724,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER PART" "CC0603JRNPO0BN100"
+		(property "BOM_MANUFACTURER PART" "885382206005"
 			(at 196.85 88.9 0)
 			(effects
 				(font
@@ -8784,7 +8955,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER" "LCSC"
+		(property "BOM_SUPPLIER" "Mouser"
 			(at 133.35 119.38 0)
 			(effects
 				(font
@@ -8794,7 +8965,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER PART" "C370259"
+		(property "BOM_SUPPLIER PART" "81-LQW15AN3N9G80D"
 			(at 133.35 119.38 0)
 			(effects
 				(font
@@ -8804,7 +8975,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER" "Sunlord"
+		(property "BOM_MANUFACTURER" "Murata"
 			(at 133.35 119.38 0)
 			(effects
 				(font
@@ -8814,7 +8985,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER PART" "SDFL1005LR10KTF"
+		(property "BOM_MANUFACTURER PART" "LQW15AN3N9G80D"
 			(at 133.35 119.38 0)
 			(effects
 				(font
@@ -8979,7 +9150,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER" "LCSC"
+		(property "BOM_SUPPLIER" "Mouser"
 			(at 293.37 157.48 0)
 			(effects
 				(font
@@ -8989,7 +9160,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER PART" "C576799"
+		(property "BOM_SUPPLIER PART" "81-GRM39R105K10"
 			(at 293.37 157.48 0)
 			(effects
 				(font
@@ -8999,7 +9170,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER" "YAGEO"
+		(property "BOM_MANUFACTURER" "Murata Electronics"
 			(at 293.37 157.48 0)
 			(effects
 				(font
@@ -9009,7 +9180,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER PART" "CC0603JRNPO0BN100"
+		(property "BOM_MANUFACTURER PART" "GRM188R61A105KA61D"
 			(at 293.37 157.48 0)
 			(effects
 				(font
@@ -9069,7 +9240,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer 1" "TAIYO YUDEN"
+		(property "Manufacturer 1" "Murata Electronics"
 			(at 293.37 157.48 0)
 			(effects
 				(font
@@ -9078,7 +9249,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part Number 1" "MAASA105CD7105KFCA01"
+		(property "Manufacturer Part Number 1" "GRM188R61A105KA61D"
 			(at 293.37 157.48 0)
 			(effects
 				(font
@@ -9096,7 +9267,7 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier Part Number 1" "963-MAASA105CD7105KF"
+		(property "Supplier Part Number 1" "81-GRM39R105K10"
 			(at 293.37 157.48 0)
 			(effects
 				(font
@@ -9174,7 +9345,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER" "LCSC"
+		(property "BOM_SUPPLIER" "Mouser"
 			(at 304.8 104.14 0)
 			(effects
 				(font
@@ -9184,7 +9355,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER PART" "C576799"
+		(property "BOM_SUPPLIER PART" "963-MAASU105SB7473KF"
 			(at 304.8 104.14 0)
 			(effects
 				(font
@@ -9194,7 +9365,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER" "YAGEO"
+		(property "BOM_MANUFACTURER" "TAIYO YUDEN"
 			(at 304.8 104.14 0)
 			(effects
 				(font
@@ -9204,7 +9375,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER PART" "CC0603JRNPO0BN100"
+		(property "BOM_MANUFACTURER PART" "MAASU105SB7473KFCA01"
 			(at 304.8 104.14 0)
 			(effects
 				(font
@@ -9369,7 +9540,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer 1" "YAGEO"
+		(property "Manufacturer 1" "Panasonic"
 			(at 313.69 182.88 0)
 			(effects
 				(font
@@ -9378,7 +9549,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part Number 1" "RP0603BRD072KL"
+		(property "Manufacturer Part Number 1" "ERJ-UP3F3603V"
 			(at 313.69 182.88 0)
 			(effects
 				(font
@@ -9396,7 +9567,7 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier Part Number 1" "603-RP0603BRD072KL"
+		(property "Supplier Part Number 1" "667-ERJ-UP3F3603V"
 			(at 313.69 182.88 0)
 			(effects
 				(font
@@ -9548,7 +9719,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER" "LCSC"
+		(property "BOM_SUPPLIER" "Mouser"
 			(at 110.49 190.5 0)
 			(effects
 				(font
@@ -9558,7 +9729,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER PART" "C576799"
+		(property "BOM_SUPPLIER PART" "81-GRM1555C1E103GE1D"
 			(at 110.49 190.5 0)
 			(effects
 				(font
@@ -9568,7 +9739,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER" "YAGEO"
+		(property "BOM_MANUFACTURER" "Murata"
 			(at 110.49 190.5 0)
 			(effects
 				(font
@@ -9578,7 +9749,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER PART" "CC0603JRNPO0BN100"
+		(property "BOM_MANUFACTURER PART" "GRM1555C1E103GE01D"
 			(at 110.49 190.5 0)
 			(effects
 				(font
@@ -9853,7 +10024,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER" "LCSC"
+		(property "BOM_SUPPLIER" "Mouser"
 			(at 300.99 194.31 0)
 			(effects
 				(font
@@ -9863,7 +10034,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER PART" "C576799"
+		(property "BOM_SUPPLIER PART" "710-885382206005"
 			(at 300.99 194.31 0)
 			(effects
 				(font
@@ -9873,7 +10044,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER" "YAGEO"
+		(property "BOM_MANUFACTURER" "Wurth Elektronik"
 			(at 300.99 194.31 0)
 			(effects
 				(font
@@ -9883,7 +10054,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER PART" "CC0603JRNPO0BN100"
+		(property "BOM_MANUFACTURER PART" "885382206005"
 			(at 300.99 194.31 0)
 			(effects
 				(font
@@ -10114,7 +10285,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER" "LCSC"
+		(property "BOM_SUPPLIER" "Mouser"
 			(at 173.99 119.38 0)
 			(effects
 				(font
@@ -10124,7 +10295,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER PART" "C370259"
+		(property "BOM_SUPPLIER PART" "81-LQW15AN3N9G80D"
 			(at 173.99 119.38 0)
 			(effects
 				(font
@@ -10134,7 +10305,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER" "Sunlord"
+		(property "BOM_MANUFACTURER" "Murata"
 			(at 173.99 119.38 0)
 			(effects
 				(font
@@ -10144,7 +10315,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER PART" "SDFL1005LR10KTF"
+		(property "BOM_MANUFACTURER PART" "LQW15AN3N9G80D"
 			(at 173.99 119.38 0)
 			(effects
 				(font
@@ -10309,7 +10480,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER" "LCSC"
+		(property "BOM_SUPPLIER" "Mouser"
 			(at 276.86 138.43 0)
 			(effects
 				(font
@@ -10319,7 +10490,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER PART" "C576799"
+		(property "BOM_SUPPLIER PART" "80-C0603C122F1GACTU"
 			(at 276.86 138.43 0)
 			(effects
 				(font
@@ -10329,7 +10500,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER" "YAGEO"
+		(property "BOM_MANUFACTURER" "KEMET"
 			(at 276.86 138.43 0)
 			(effects
 				(font
@@ -10339,7 +10510,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER PART" "CC0603JRNPO0BN100"
+		(property "BOM_MANUFACTURER PART" "C0603C122F1GACTU"
 			(at 276.86 138.43 0)
 			(effects
 				(font
@@ -10505,7 +10676,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER" "LCSC"
+		(property "BOM_SUPPLIER" "Mouser"
 			(at 95.25 190.5 0)
 			(effects
 				(font
@@ -10515,7 +10686,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER PART" "C576799"
+		(property "BOM_SUPPLIER PART" "80-CBR04C120F2GAC"
 			(at 95.25 190.5 0)
 			(effects
 				(font
@@ -10525,7 +10696,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER" "YAGEO"
+		(property "BOM_MANUFACTURER" "KEMET"
 			(at 95.25 190.5 0)
 			(effects
 				(font
@@ -10535,7 +10706,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER PART" "CC0603JRNPO0BN100"
+		(property "BOM_MANUFACTURER PART" "CBR04C120F2GAC"
 			(at 95.25 190.5 0)
 			(effects
 				(font
@@ -10700,7 +10871,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER" "LCSC"
+		(property "BOM_SUPPLIER" "Mouser"
 			(at 252.73 125.73 0)
 			(effects
 				(font
@@ -10710,7 +10881,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER PART" "C576799"
+		(property "BOM_SUPPLIER PART" "581-06031A271FAT2A"
 			(at 252.73 125.73 0)
 			(effects
 				(font
@@ -10720,7 +10891,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER" "YAGEO"
+		(property "BOM_MANUFACTURER" "KYOCERA AVX"
 			(at 252.73 125.73 0)
 			(effects
 				(font
@@ -10730,7 +10901,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER PART" "CC0603JRNPO0BN100"
+		(property "BOM_MANUFACTURER PART" "06031A271FAT2A"
 			(at 252.73 125.73 0)
 			(effects
 				(font
@@ -11095,7 +11266,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER" "LCSC"
+		(property "BOM_SUPPLIER" "Mouser"
 			(at 173.99 137.16 0)
 			(effects
 				(font
@@ -11105,7 +11276,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER PART" "C370259"
+		(property "BOM_SUPPLIER PART" "81-LQW15AN3N9G80D"
 			(at 173.99 137.16 0)
 			(effects
 				(font
@@ -11115,7 +11286,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER" "Sunlord"
+		(property "BOM_MANUFACTURER" "Murata"
 			(at 173.99 137.16 0)
 			(effects
 				(font
@@ -11125,7 +11296,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER PART" "SDFL1005LR10KTF"
+		(property "BOM_MANUFACTURER PART" "LQW15AN3N9G80D"
 			(at 173.99 137.16 0)
 			(effects
 				(font
@@ -11291,7 +11462,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER" "LCSC"
+		(property "BOM_SUPPLIER" "Mouser"
 			(at 193.04 128.27 0)
 			(effects
 				(font
@@ -11301,7 +11472,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER PART" "C370259"
+		(property "BOM_SUPPLIER PART" "81-LQG15WZ16NG02D"
 			(at 193.04 128.27 0)
 			(effects
 				(font
@@ -11311,7 +11482,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER" "Sunlord"
+		(property "BOM_MANUFACTURER" "Murata"
 			(at 193.04 128.27 0)
 			(effects
 				(font
@@ -11321,7 +11492,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER PART" "SDFL1005LR10KTF"
+		(property "BOM_MANUFACTURER PART" "LQG15WZ16NG02D"
 			(at 193.04 128.27 0)
 			(effects
 				(font
@@ -11587,7 +11758,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER" "LCSC"
+		(property "BOM_SUPPLIER" "Mouser"
 			(at 161.29 137.16 0)
 			(effects
 				(font
@@ -11597,7 +11768,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER PART" "C576799"
+		(property "BOM_SUPPLIER PART" "80-CBR04C139A5GAC"
 			(at 161.29 137.16 0)
 			(effects
 				(font
@@ -11607,7 +11778,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER" "YAGEO"
+		(property "BOM_MANUFACTURER" "KEMET"
 			(at 161.29 137.16 0)
 			(effects
 				(font
@@ -11617,7 +11788,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER PART" "CC0603JRNPO0BN100"
+		(property "BOM_MANUFACTURER PART" "CBR04C139A5GAC"
 			(at 161.29 137.16 0)
 			(effects
 				(font
@@ -11798,7 +11969,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part Number 1" "LT5537"
+		(property "Manufacturer Part Number 1" "LT5537EDDB#TRPBF"
 			(at 125.73 186.69 0)
 			(effects
 				(font
@@ -11807,7 +11978,7 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier Part Number 1" "584-LT5537EDDB#TRPBF "
+		(property "Supplier Part Number 1" "584-LT5537EDDB#TRPBF"
 			(at 125.73 186.69 0)
 			(effects
 				(font
@@ -11915,7 +12086,7 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier Part Number 1" " 71-TNPW0603120KBYEN "
+		(property "Supplier Part Number 1" "71-TNPW0603120KBYEN"
 			(at 245.11 121.92 0)
 			(effects
 				(font
@@ -11933,7 +12104,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part Number 1" "TNPW0603120KBYEN "
+		(property "Manufacturer Part Number 1" "TNPW0603120KBYEN"
 			(at 245.11 121.92 0)
 			(effects
 				(font
@@ -12027,7 +12198,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part Number 1" "LT3048"
+		(property "Manufacturer Part Number 1" "LT3048IDC#TRPBF"
 			(at 293.37 176.53 0)
 			(effects
 				(font
@@ -12036,7 +12207,7 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier Part Number 1" " 584-LT3048IDC#TRPBF "
+		(property "Supplier Part Number 1" "584-LT3048IDC#TRPBF"
 			(at 293.37 176.53 0)
 			(effects
 				(font
@@ -12136,7 +12307,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER" "LCSC"
+		(property "BOM_SUPPLIER" "Mouser"
 			(at 151.13 128.27 0)
 			(effects
 				(font
@@ -12146,7 +12317,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER PART" "C370259"
+		(property "BOM_SUPPLIER PART" "81-LQG15WZ10NG02D"
 			(at 151.13 128.27 0)
 			(effects
 				(font
@@ -12156,7 +12327,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER" "Sunlord"
+		(property "BOM_MANUFACTURER" "Murata"
 			(at 151.13 128.27 0)
 			(effects
 				(font
@@ -12166,7 +12337,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER PART" "SDFL1005LR10KTF"
+		(property "BOM_MANUFACTURER PART" "LQG15WZ10NG02D"
 			(at 151.13 128.27 0)
 			(effects
 				(font
@@ -12461,7 +12632,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER" "LCSC"
+		(property "BOM_SUPPLIER" "Mouser"
 			(at 304.8 96.52 0)
 			(effects
 				(font
@@ -12471,7 +12642,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER PART" "C576799"
+		(property "BOM_SUPPLIER PART" "963-MAASU105SB7473KF"
 			(at 304.8 96.52 0)
 			(effects
 				(font
@@ -12481,7 +12652,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER" "YAGEO"
+		(property "BOM_MANUFACTURER" "TAIYO YUDEN"
 			(at 304.8 96.52 0)
 			(effects
 				(font
@@ -12491,7 +12662,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER PART" "CC0603JRNPO0BN100"
+		(property "BOM_MANUFACTURER PART" "MAASU105SB7473KFCA01"
 			(at 304.8 96.52 0)
 			(effects
 				(font
@@ -12844,7 +13015,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER" "LCSC"
+		(property "BOM_SUPPLIER" "Mouser"
 			(at 269.24 119.38 0)
 			(effects
 				(font
@@ -12854,7 +13025,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER PART" "C576799"
+		(property "BOM_SUPPLIER PART" "810-CGA3E3X7S2A473KA"
 			(at 269.24 119.38 0)
 			(effects
 				(font
@@ -12864,7 +13035,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER" "YAGEO"
+		(property "BOM_MANUFACTURER" "TDK"
 			(at 269.24 119.38 0)
 			(effects
 				(font
@@ -12874,7 +13045,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER PART" "CC0603JRNPO0BN100"
+		(property "BOM_MANUFACTURER PART" "CGA3E3X7S2A473K080AE"
 			(at 269.24 119.38 0)
 			(effects
 				(font
@@ -13040,7 +13211,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER" "LCSC"
+		(property "BOM_SUPPLIER" ""
 			(at 138.43 186.69 0)
 			(effects
 				(font
@@ -13050,7 +13221,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER PART" "C469533"
+		(property "BOM_SUPPLIER PART" ""
 			(at 138.43 186.69 0)
 			(effects
 				(font
@@ -13060,7 +13231,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER" "Murata"
+		(property "BOM_MANUFACTURER" "KYOCERA AVX"
 			(at 138.43 186.69 0)
 			(effects
 				(font
@@ -13070,7 +13241,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER PART" "GRM188C80J106MA73D"
+		(property "BOM_MANUFACTURER PART" "06035C333KAT2A"
 			(at 138.43 186.69 0)
 			(effects
 				(font
@@ -13139,7 +13310,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part Number 1" "0402YC333JAT2A"
+		(property "Manufacturer Part Number 1" "06035C333KAT2A"
 			(at 138.43 186.69 0)
 			(effects
 				(font
@@ -13148,7 +13319,7 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier 1" "Mouser"
+		(property "Supplier 1" ""
 			(at 138.43 186.69 0)
 			(effects
 				(font
@@ -13157,7 +13328,7 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier Part Number 1" "581-0402YC333JAT2A"
+		(property "Supplier Part Number 1" ""
 			(at 138.43 186.69 0)
 			(effects
 				(font
@@ -13236,7 +13407,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER" "LCSC"
+		(property "BOM_SUPPLIER" "Mouser"
 			(at 120.65 137.16 0)
 			(effects
 				(font
@@ -13246,7 +13417,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER PART" "C576799"
+		(property "BOM_SUPPLIER PART" "80-CBR04C139A5GAC"
 			(at 120.65 137.16 0)
 			(effects
 				(font
@@ -13256,7 +13427,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER" "YAGEO"
+		(property "BOM_MANUFACTURER" "KEMET"
 			(at 120.65 137.16 0)
 			(effects
 				(font
@@ -13266,7 +13437,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER PART" "CC0603JRNPO0BN100"
+		(property "BOM_MANUFACTURER PART" "CBR04C139A5GAC"
 			(at 120.65 137.16 0)
 			(effects
 				(font
@@ -13496,7 +13667,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER" "LCSC"
+		(property "BOM_SUPPLIER" ""
 			(at 281.94 157.48 0)
 			(effects
 				(font
@@ -13506,7 +13677,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER PART" "C370259"
+		(property "BOM_SUPPLIER PART" ""
 			(at 281.94 157.48 0)
 			(effects
 				(font
@@ -13516,7 +13687,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER" "Sunlord"
+		(property "BOM_MANUFACTURER" "Taiyo Yuden"
 			(at 281.94 157.48 0)
 			(effects
 				(font
@@ -13526,7 +13697,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER PART" "SDFL1005LR10KTF"
+		(property "BOM_MANUFACTURER PART" "MBKK1608T4R7M"
 			(at 281.94 157.48 0)
 			(effects
 				(font
@@ -13586,7 +13757,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer 1" "TDK"
+		(property "Manufacturer 1" "Taiyo Yuden"
 			(at 281.94 157.48 0)
 			(effects
 				(font
@@ -13595,7 +13766,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part Number 1" "MLF1608A3R3JTD25"
+		(property "Manufacturer Part Number 1" "MBKK1608T4R7M"
 			(at 281.94 157.48 0)
 			(effects
 				(font
@@ -13604,7 +13775,7 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier 1" "Mouser"
+		(property "Supplier 1" ""
 			(at 281.94 157.48 0)
 			(effects
 				(font
@@ -13613,7 +13784,7 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier Part Number 1" "810-MLF1608A3R3JTD25"
+		(property "Supplier Part Number 1" ""
 			(at 281.94 157.48 0)
 			(effects
 				(font
@@ -13692,7 +13863,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER" "LCSC"
+		(property "BOM_SUPPLIER" "Mouser"
 			(at 140.97 128.27 0)
 			(effects
 				(font
@@ -13702,7 +13873,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER PART" "C576799"
+		(property "BOM_SUPPLIER PART" "581-0402ZC501KAT2A"
 			(at 140.97 128.27 0)
 			(effects
 				(font
@@ -13712,7 +13883,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER" "YAGEO"
+		(property "BOM_MANUFACTURER" "KYOCERA AVX"
 			(at 140.97 128.27 0)
 			(effects
 				(font
@@ -13722,7 +13893,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER PART" "CC0603JRNPO0BN100"
+		(property "BOM_MANUFACTURER PART" "0402ZC501KAT2A"
 			(at 140.97 128.27 0)
 			(effects
 				(font
@@ -14026,7 +14197,7 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier Part Number 1" " 603-RP0603BRD0715KL "
+		(property "Supplier Part Number 1" "603-RP0603BRD0715KL"
 			(at 252.73 134.62 0)
 			(effects
 				(font
@@ -14044,7 +14215,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part Number 1" "RP0603BRD0715KL "
+		(property "Manufacturer Part Number 1" "RP0603BRD0715KL"
 			(at 252.73 134.62 0)
 			(effects
 				(font
@@ -14071,7 +14242,6 @@
 	(symbol
 		(lib_id "-nsl_passive:SLCD-61N8")
 		(at 303.53 215.9 0)
-		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -14291,7 +14461,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER" "LCSC"
+		(property "BOM_SUPPLIER" "Mouser"
 			(at 133.35 78.74 0)
 			(effects
 				(font
@@ -14301,7 +14471,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER PART" "C370259"
+		(property "BOM_SUPPLIER PART" "710-7447860210G"
 			(at 133.35 78.74 0)
 			(effects
 				(font
@@ -14311,7 +14481,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER" "Sunlord"
+		(property "BOM_MANUFACTURER" "Wurth Elektronik"
 			(at 133.35 78.74 0)
 			(effects
 				(font
@@ -14321,7 +14491,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER PART" "SDFL1005LR10KTF"
+		(property "BOM_MANUFACTURER PART" "7447860210G"
 			(at 133.35 78.74 0)
 			(effects
 				(font
@@ -14390,7 +14560,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part Number 1" "7447860210G "
+		(property "Manufacturer Part Number 1" "7447860210G"
 			(at 133.35 78.74 0)
 			(effects
 				(font
@@ -14408,7 +14578,7 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier Part Number 1" "710-7447860210G "
+		(property "Supplier Part Number 1" "710-7447860210G"
 			(at 133.35 78.74 0)
 			(effects
 				(font
@@ -14494,7 +14664,7 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier Part Number 1" " 667-ERA-3AEB86R6V "
+		(property "Supplier Part Number 1" "667-ERA-3AEB86R6V"
 			(at 129.54 74.93 0)
 			(effects
 				(font
@@ -14694,7 +14864,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER" "LCSC"
+		(property "BOM_SUPPLIER" "Mouser"
 			(at 237.49 125.73 0)
 			(effects
 				(font
@@ -14704,7 +14874,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER PART" "C576799"
+		(property "BOM_SUPPLIER PART" "581-06031U2R2CAT2A"
 			(at 237.49 125.73 0)
 			(effects
 				(font
@@ -14714,7 +14884,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER" "YAGEO"
+		(property "BOM_MANUFACTURER" "KYOCERA AVX"
 			(at 237.49 125.73 0)
 			(effects
 				(font
@@ -14724,7 +14894,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER PART" "CC0603JRNPO0BN100"
+		(property "BOM_MANUFACTURER PART" "06031U2R2CAT2A"
 			(at 237.49 125.73 0)
 			(effects
 				(font
@@ -14889,7 +15059,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER" "LCSC"
+		(property "BOM_SUPPLIER" "Mouser"
 			(at 299.72 77.47 0)
 			(effects
 				(font
@@ -14899,7 +15069,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER PART" "C576799"
+		(property "BOM_SUPPLIER PART" "810-CGA3E3X7S2A473KA"
 			(at 299.72 77.47 0)
 			(effects
 				(font
@@ -14909,7 +15079,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER" "YAGEO"
+		(property "BOM_MANUFACTURER" "TDK"
 			(at 299.72 77.47 0)
 			(effects
 				(font
@@ -14919,7 +15089,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER PART" "CC0603JRNPO0BN100"
+		(property "BOM_MANUFACTURER PART" "CGA3E3X7S2A473K080AE"
 			(at 299.72 77.47 0)
 			(effects
 				(font
@@ -15085,7 +15255,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER" "LCSC"
+		(property "BOM_SUPPLIER" "Mouser"
 			(at 133.35 137.16 0)
 			(effects
 				(font
@@ -15095,7 +15265,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER PART" "C370259"
+		(property "BOM_SUPPLIER PART" "81-LQW15AN3N9G80D"
 			(at 133.35 137.16 0)
 			(effects
 				(font
@@ -15105,7 +15275,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER" "Sunlord"
+		(property "BOM_MANUFACTURER" "Murata"
 			(at 133.35 137.16 0)
 			(effects
 				(font
@@ -15115,7 +15285,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER PART" "SDFL1005LR10KTF"
+		(property "BOM_MANUFACTURER PART" "LQW15AN3N9G80D"
 			(at 133.35 137.16 0)
 			(effects
 				(font
@@ -15345,7 +15515,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER" "LCSC"
+		(property "BOM_SUPPLIER" "Mouser"
 			(at 99.06 88.9 0)
 			(effects
 				(font
@@ -15355,7 +15525,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER PART" "C576799"
+		(property "BOM_SUPPLIER PART" "710-885382206005"
 			(at 99.06 88.9 0)
 			(effects
 				(font
@@ -15365,7 +15535,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER" "YAGEO"
+		(property "BOM_MANUFACTURER" "Wurth Elektronik"
 			(at 99.06 88.9 0)
 			(effects
 				(font
@@ -15375,7 +15545,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER PART" "CC0603JRNPO0BN100"
+		(property "BOM_MANUFACTURER PART" "885382206005"
 			(at 99.06 88.9 0)
 			(effects
 				(font
@@ -15540,7 +15710,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER" "LCSC"
+		(property "BOM_SUPPLIER" "Mouser"
 			(at 139.7 88.9 0)
 			(effects
 				(font
@@ -15550,7 +15720,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER PART" "C576799"
+		(property "BOM_SUPPLIER PART" "710-885382206005"
 			(at 139.7 88.9 0)
 			(effects
 				(font
@@ -15560,7 +15730,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER" "YAGEO"
+		(property "BOM_MANUFACTURER" "Wurth Elektronik"
 			(at 139.7 88.9 0)
 			(effects
 				(font
@@ -15570,7 +15740,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER PART" "CC0603JRNPO0BN100"
+		(property "BOM_MANUFACTURER PART" "885382206005"
 			(at 139.7 88.9 0)
 			(effects
 				(font
@@ -15735,7 +15905,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer 1" "YAGEO"
+		(property "Manufacturer 1" "Vishay / Dale"
 			(at 313.69 190.5 0)
 			(effects
 				(font
@@ -15744,7 +15914,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part Number 1" "RP0603BRD072KL"
+		(property "Manufacturer Part Number 1" "TNPW0603120KBYEN"
 			(at 313.69 190.5 0)
 			(effects
 				(font
@@ -15762,7 +15932,7 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier Part Number 1" "603-RP0603BRD072KL"
+		(property "Supplier Part Number 1" "71-TNPW0603120KBYEN"
 			(at 313.69 190.5 0)
 			(effects
 				(font
@@ -15811,7 +15981,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "BBL-110-Y-X"
+		(property "Value" "BBL-110-G-F"
 			(at 264.16 189.23 0)
 			(effects
 				(font
@@ -15877,7 +16047,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER PART" ""
+		(property "BOM_MANUFACTURER PART" "BBL-110-G-F"
 			(at 254 172.72 0)
 			(effects
 				(font
@@ -15905,7 +16075,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part Number 1" "BBL-110-Y-X"
+		(property "Manufacturer Part Number 1" "BBL-110-G-F"
 			(at 254 172.72 0)
 			(effects
 				(font
@@ -15914,7 +16084,7 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier Part Number 1" "200-BBL110GF "
+		(property "Supplier Part Number 1" "200-BBL110GF"
 			(at 254 172.72 0)
 			(effects
 				(font
@@ -16082,7 +16252,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER" "LCSC"
+		(property "BOM_SUPPLIER" "Mouser"
 			(at 284.48 138.43 0)
 			(effects
 				(font
@@ -16092,7 +16262,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER" "HRS"
+		(property "BOM_MANUFACTURER" "Hirose"
 			(at 284.48 138.43 0)
 			(effects
 				(font
@@ -16112,7 +16282,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER PART" "C88373"
+		(property "BOM_SUPPLIER PART" "798-U.FL-R-SMT-110"
 			(at 284.48 138.43 0)
 			(effects
 				(font
@@ -16189,7 +16359,7 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier Part Number 1" "798-CFL-R-SMT-190 "
+		(property "Supplier Part Number 1" "798-U.FL-R-SMT-110"
 			(at 284.48 138.43 0)
 			(effects
 				(font
@@ -16268,7 +16438,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER" "LCSC"
+		(property "BOM_SUPPLIER" "Mouser"
 			(at 107.95 128.27 0)
 			(effects
 				(font
@@ -16278,7 +16448,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER PART" "C370259"
+		(property "BOM_SUPPLIER PART" "81-LQG15WZ16NG02D"
 			(at 107.95 128.27 0)
 			(effects
 				(font
@@ -16288,7 +16458,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER" "Sunlord"
+		(property "BOM_MANUFACTURER" "Murata"
 			(at 107.95 128.27 0)
 			(effects
 				(font
@@ -16298,7 +16468,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER PART" "SDFL1005LR10KTF"
+		(property "BOM_MANUFACTURER PART" "LQG15WZ16NG02D"
 			(at 107.95 128.27 0)
 			(effects
 				(font
@@ -16463,7 +16633,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER" "LCSC"
+		(property "BOM_SUPPLIER" "Mouser"
 			(at 257.81 125.73 0)
 			(effects
 				(font
@@ -16473,7 +16643,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER PART" "C576799"
+		(property "BOM_SUPPLIER PART" "80-CBR06C220J5GAUTO"
 			(at 257.81 125.73 0)
 			(effects
 				(font
@@ -16483,7 +16653,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER" "YAGEO"
+		(property "BOM_MANUFACTURER" "KEMET"
 			(at 257.81 125.73 0)
 			(effects
 				(font
@@ -16493,7 +16663,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER PART" "CC0603JRNPO0BN100"
+		(property "BOM_MANUFACTURER PART" "CBR06C220J5GACAUTO"
 			(at 257.81 125.73 0)
 			(effects
 				(font
@@ -16658,7 +16828,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER" "LCSC"
+		(property "BOM_SUPPLIER" "Mouser"
 			(at 250.19 71.12 0)
 			(effects
 				(font
@@ -16668,7 +16838,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER PART" "C576799"
+		(property "BOM_SUPPLIER PART" "710-885382206005"
 			(at 250.19 71.12 0)
 			(effects
 				(font
@@ -16678,7 +16848,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER" "YAGEO"
+		(property "BOM_MANUFACTURER" "Wurth Elektronik"
 			(at 250.19 71.12 0)
 			(effects
 				(font
@@ -16688,7 +16858,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER PART" "CC0603JRNPO0BN100"
+		(property "BOM_MANUFACTURER PART" "885382206005"
 			(at 250.19 71.12 0)
 			(effects
 				(font
@@ -16853,7 +17023,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER" "LCSC"
+		(property "BOM_SUPPLIER" "Mouser"
 			(at 312.42 167.64 0)
 			(effects
 				(font
@@ -16863,7 +17033,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER PART" "C576799"
+		(property "BOM_SUPPLIER PART" "81-GRT188R61E475KE3D"
 			(at 312.42 167.64 0)
 			(effects
 				(font
@@ -16873,7 +17043,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER" "YAGEO"
+		(property "BOM_MANUFACTURER" "Murata Electronics"
 			(at 312.42 167.64 0)
 			(effects
 				(font
@@ -16883,7 +17053,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER PART" "CC0603JRNPO0BN100"
+		(property "BOM_MANUFACTURER PART" "GRT188R61E475KE13D"
 			(at 312.42 167.64 0)
 			(effects
 				(font
@@ -16943,7 +17113,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer 1" "TDK"
+		(property "Manufacturer 1" "Murata Electronics"
 			(at 312.42 167.64 0)
 			(effects
 				(font
@@ -16952,7 +17122,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part Number 1" "C1005X5R1A475K050BC"
+		(property "Manufacturer Part Number 1" "GRT188R61E475KE13D"
 			(at 312.42 167.64 0)
 			(effects
 				(font
@@ -16970,7 +17140,7 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier Part Number 1" "810-C1005X5R1A475KBC"
+		(property "Supplier Part Number 1" "81-GRT188R61E475KE3D"
 			(at 312.42 167.64 0)
 			(effects
 				(font
@@ -17011,7 +17181,7 @@
 				)
 			)
 		)
-		(property "Value" "ECS-TXO-2016MV"
+		(property "Value" "ECS-TXO-2016MV-160-TR"
 			(at 309.88 142.24 0)
 			(effects
 				(font
@@ -17055,7 +17225,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer 1" "ECS"
+		(property "Manufacturer 1" "ECS Inc."
 			(at 295.91 129.54 0)
 			(effects
 				(font
@@ -17064,7 +17234,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part Number 1" "ECS-TXO-2016MV"
+		(property "Manufacturer Part Number 1" "ECS-TXO-2016MV-160-TR"
 			(at 295.91 129.54 0)
 			(effects
 				(font
@@ -17073,7 +17243,7 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier Part Number 1" " 520-TXO-2016MV-160TR "
+		(property "Supplier Part Number 1" "520-TXO-2016MV-160TR"
 			(at 295.91 129.54 0)
 			(effects
 				(font
@@ -17291,7 +17461,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "BBL-110-Y-X"
+		(property "Value" "BBL-110-G-F"
 			(at 203.2 189.23 0)
 			(effects
 				(font
@@ -17357,7 +17527,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER PART" ""
+		(property "BOM_MANUFACTURER PART" "BBL-110-G-F"
 			(at 193.04 172.72 0)
 			(effects
 				(font
@@ -17385,7 +17555,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part Number 1" "BBL-110-Y-X"
+		(property "Manufacturer Part Number 1" "BBL-110-G-F"
 			(at 193.04 172.72 0)
 			(effects
 				(font
@@ -17394,7 +17564,7 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier Part Number 1" "200-BBL110GF "
+		(property "Supplier Part Number 1" "200-BBL110GF"
 			(at 193.04 172.72 0)
 			(effects
 				(font
@@ -17656,7 +17826,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER" "LCSC"
+		(property "BOM_SUPPLIER" "Mouser"
 			(at 311.15 77.47 0)
 			(effects
 				(font
@@ -17666,7 +17836,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER PART" "C576799"
+		(property "BOM_SUPPLIER PART" "810-CGA3E3X7S2A473KA"
 			(at 311.15 77.47 0)
 			(effects
 				(font
@@ -17676,7 +17846,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER" "YAGEO"
+		(property "BOM_MANUFACTURER" "TDK"
 			(at 311.15 77.47 0)
 			(effects
 				(font
@@ -17686,7 +17856,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER PART" "CC0603JRNPO0BN100"
+		(property "BOM_MANUFACTURER PART" "CGA3E3X7S2A473K080AE"
 			(at 311.15 77.47 0)
 			(effects
 				(font
@@ -17852,7 +18022,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER" "LCSC"
+		(property "BOM_SUPPLIER" "Mouser"
 			(at 97.79 128.27 0)
 			(effects
 				(font
@@ -17862,7 +18032,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER PART" "C576799"
+		(property "BOM_SUPPLIER PART" "81-GRT1555C1H301FA2D"
 			(at 97.79 128.27 0)
 			(effects
 				(font
@@ -17872,7 +18042,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER" "YAGEO"
+		(property "BOM_MANUFACTURER" "Murata"
 			(at 97.79 128.27 0)
 			(effects
 				(font
@@ -17882,7 +18052,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER PART" "CC0603JRNPO0BN100"
+		(property "BOM_MANUFACTURER PART" "GRT1555C1H301FA02D"
 			(at 97.79 128.27 0)
 			(effects
 				(font
@@ -18112,7 +18282,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER" "LCSC"
+		(property "BOM_SUPPLIER" "Mouser"
 			(at 304.8 110.49 0)
 			(effects
 				(font
@@ -18122,7 +18292,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER PART" "C576799"
+		(property "BOM_SUPPLIER PART" "810-CGA3E3X7S2A473KA"
 			(at 304.8 110.49 0)
 			(effects
 				(font
@@ -18132,7 +18302,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER" "YAGEO"
+		(property "BOM_MANUFACTURER" "TDK"
 			(at 304.8 110.49 0)
 			(effects
 				(font
@@ -18142,7 +18312,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER PART" "CC0603JRNPO0BN100"
+		(property "BOM_MANUFACTURER PART" "CGA3E3X7S2A473K080AE"
 			(at 304.8 110.49 0)
 			(effects
 				(font
@@ -18307,7 +18477,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER" "LCSC"
+		(property "BOM_SUPPLIER" "Mouser"
 			(at 139.7 177.8 0)
 			(effects
 				(font
@@ -18317,7 +18487,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER PART" "C384257"
+		(property "BOM_SUPPLIER PART" "603-RP0603BRD0733KL"
 			(at 139.7 177.8 0)
 			(effects
 				(font
@@ -18327,7 +18497,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER" "Walsin Tech Corp"
+		(property "BOM_MANUFACTURER" "YAGEO"
 			(at 139.7 177.8 0)
 			(effects
 				(font
@@ -18337,7 +18507,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER PART" "WR06X243 JTL"
+		(property "BOM_MANUFACTURER PART" "RP0603BRD0733KL"
 			(at 139.7 177.8 0)
 			(effects
 				(font
@@ -18502,7 +18672,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER" "LCSC"
+		(property "BOM_SUPPLIER" "Mouser"
 			(at 306.07 133.35 0)
 			(effects
 				(font
@@ -18512,7 +18682,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER PART" "C576799"
+		(property "BOM_SUPPLIER PART" "810-CGA3E3X7S2A473KA"
 			(at 306.07 133.35 0)
 			(effects
 				(font
@@ -18522,7 +18692,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER" "YAGEO"
+		(property "BOM_MANUFACTURER" "TDK"
 			(at 306.07 133.35 0)
 			(effects
 				(font
@@ -18532,7 +18702,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER PART" "CC0603JRNPO0BN100"
+		(property "BOM_MANUFACTURER PART" "CGA3E3X7S2A473K080AE"
 			(at 306.07 133.35 0)
 			(effects
 				(font
@@ -18798,7 +18968,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER" "LCSC"
+		(property "BOM_SUPPLIER" ""
 			(at 143.51 170.18 0)
 			(effects
 				(font
@@ -18808,7 +18978,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER PART" "C469533"
+		(property "BOM_SUPPLIER PART" ""
 			(at 143.51 170.18 0)
 			(effects
 				(font
@@ -18818,7 +18988,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER" "Murata "
+		(property "BOM_MANUFACTURER" "Murata Electronics"
 			(at 143.51 170.18 0)
 			(effects
 				(font
@@ -18828,7 +18998,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER PART" "GRM188C80J106MA73D"
+		(property "BOM_MANUFACTURER PART" "GCM1885C2A270JA16D"
 			(at 143.51 170.18 0)
 			(effects
 				(font
@@ -18888,7 +19058,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer 1" "KEMET"
+		(property "Manufacturer 1" "Murata Electronics"
 			(at 143.51 170.18 0)
 			(effects
 				(font
@@ -18897,7 +19067,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part Number 1" "CBR04C270F2GAC"
+		(property "Manufacturer Part Number 1" "GCM1885C2A270JA16D"
 			(at 143.51 170.18 0)
 			(effects
 				(font
@@ -18906,7 +19076,7 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier 1" "Mouser"
+		(property "Supplier 1" ""
 			(at 143.51 170.18 0)
 			(effects
 				(font
@@ -18915,7 +19085,7 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier Part Number 1" "80-CBR04C270F2GAC"
+		(property "Supplier Part Number 1" ""
 			(at 143.51 170.18 0)
 			(effects
 				(font
@@ -19262,7 +19432,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER" "LCSC"
+		(property "BOM_SUPPLIER" "Mouser"
 			(at 105.41 186.69 0)
 			(effects
 				(font
@@ -19272,7 +19442,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER PART" "C370259"
+		(property "BOM_SUPPLIER PART" "810-MLF1005GR68KT000"
 			(at 105.41 186.69 0)
 			(effects
 				(font
@@ -19282,7 +19452,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER" "Sunlord"
+		(property "BOM_MANUFACTURER" "TDK"
 			(at 105.41 186.69 0)
 			(effects
 				(font
@@ -19292,7 +19462,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER PART" "SDFL1005LR10KTF"
+		(property "BOM_MANUFACTURER PART" "MLF1005GR68KT000"
 			(at 105.41 186.69 0)
 			(effects
 				(font
@@ -19458,7 +19628,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER" "LCSC"
+		(property "BOM_SUPPLIER" "Mouser"
 			(at 120.65 119.38 0)
 			(effects
 				(font
@@ -19468,7 +19638,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER PART" "C576799"
+		(property "BOM_SUPPLIER PART" "80-CBR04C139A5GAC"
 			(at 120.65 119.38 0)
 			(effects
 				(font
@@ -19478,7 +19648,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER" "YAGEO"
+		(property "BOM_MANUFACTURER" "KEMET"
 			(at 120.65 119.38 0)
 			(effects
 				(font
@@ -19488,7 +19658,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER PART" "CC0603JRNPO0BN100"
+		(property "BOM_MANUFACTURER PART" "CBR04C139A5GAC"
 			(at 120.65 119.38 0)
 			(effects
 				(font
@@ -19660,7 +19830,7 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier Part Number 1" "700-MAX2121ETI+ "
+		(property "Supplier Part Number 1" "700-MAX2121ETI+"
 			(at 270.51 95.25 0)
 			(effects
 				(font
@@ -19669,7 +19839,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer 1" "Analog Devices"
+		(property "Manufacturer 1" "Analog Devices / Maxim"
 			(at 270.51 95.25 0)
 			(effects
 				(font
@@ -19678,7 +19848,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part Number 1" "MAX2121"
+		(property "Manufacturer Part Number 1" "MAX2121ETI+"
 			(at 270.51 95.25 0)
 			(effects
 				(font
@@ -19903,7 +20073,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER" "LCSC"
+		(property "BOM_SUPPLIER" "Mouser"
 			(at 95.25 182.88 0)
 			(effects
 				(font
@@ -19913,7 +20083,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER PART" "C576799"
+		(property "BOM_SUPPLIER PART" "80-CBR04C120F2GAC"
 			(at 95.25 182.88 0)
 			(effects
 				(font
@@ -19923,7 +20093,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER" "YAGEO"
+		(property "BOM_MANUFACTURER" "KEMET"
 			(at 95.25 182.88 0)
 			(effects
 				(font
@@ -19933,7 +20103,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER PART" "CC0603JRNPO0BN100"
+		(property "BOM_MANUFACTURER PART" "CBR04C120F2GAC"
 			(at 95.25 182.88 0)
 			(effects
 				(font
@@ -20099,7 +20269,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER" "LCSC"
+		(property "BOM_SUPPLIER" "Mouser"
 			(at 182.88 128.27 0)
 			(effects
 				(font
@@ -20109,7 +20279,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER PART" "C576799"
+		(property "BOM_SUPPLIER PART" "81-GRT1555C1H301FA2D"
 			(at 182.88 128.27 0)
 			(effects
 				(font
@@ -20119,7 +20289,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER" "YAGEO"
+		(property "BOM_MANUFACTURER" "Murata"
 			(at 182.88 128.27 0)
 			(effects
 				(font
@@ -20129,7 +20299,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER PART" "CC0603JRNPO0BN100"
+		(property "BOM_MANUFACTURER PART" "GRT1555C1H301FA02D"
 			(at 182.88 128.27 0)
 			(effects
 				(font
@@ -20368,7 +20538,7 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier Part Number 1" " 71-TNPU060375R0BZEN0 "
+		(property "Supplier Part Number 1" "71-TNPU060375R0BZEN0"
 			(at 318.77 110.49 0)
 			(effects
 				(font
@@ -20386,7 +20556,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part Number 1" " TNPU060375R0BZEN0 "
+		(property "Manufacturer Part Number 1" "TNPU060375R0BZEN0"
 			(at 318.77 110.49 0)
 			(effects
 				(font
@@ -20768,7 +20938,7 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier Part Number 1" " 71-TNPU060375R0BZEN0 "
+		(property "Supplier Part Number 1" "71-TNPU060375R0BZEN0"
 			(at 316.23 118.11 0)
 			(effects
 				(font
@@ -20786,7 +20956,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer Part Number 1" " TNPU060375R0BZEN0 "
+		(property "Manufacturer Part Number 1" "TNPU060375R0BZEN0"
 			(at 316.23 118.11 0)
 			(effects
 				(font
@@ -20965,7 +21135,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER" "LCSC"
+		(property "BOM_SUPPLIER" "Mouser"
 			(at 161.29 119.38 0)
 			(effects
 				(font
@@ -20975,7 +21145,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER PART" "C576799"
+		(property "BOM_SUPPLIER PART" "80-CBR04C139A5GAC"
 			(at 161.29 119.38 0)
 			(effects
 				(font
@@ -20985,7 +21155,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER" "YAGEO"
+		(property "BOM_MANUFACTURER" "KEMET"
 			(at 161.29 119.38 0)
 			(effects
 				(font
@@ -20995,7 +21165,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER PART" "CC0603JRNPO0BN100"
+		(property "BOM_MANUFACTURER PART" "CBR04C139A5GAC"
 			(at 161.29 119.38 0)
 			(effects
 				(font
@@ -21348,7 +21518,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER" "LCSC"
+		(property "BOM_SUPPLIER" "Mouser"
 			(at 135.89 170.18 0)
 			(effects
 				(font
@@ -21358,7 +21528,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER PART" "C384257"
+		(property "BOM_SUPPLIER PART" "603-RP0603BRD0733KL"
 			(at 135.89 170.18 0)
 			(effects
 				(font
@@ -21368,7 +21538,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER" "Walsin Tech Corp"
+		(property "BOM_MANUFACTURER" "YAGEO"
 			(at 135.89 170.18 0)
 			(effects
 				(font
@@ -21378,7 +21548,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER PART" "WR06X243 JTL"
+		(property "BOM_MANUFACTURER PART" "RP0603BRD0733KL"
 			(at 135.89 170.18 0)
 			(effects
 				(font
@@ -21543,7 +21713,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER" "LCSC"
+		(property "BOM_SUPPLIER" "Mouser"
 			(at 88.9 88.9 0)
 			(effects
 				(font
@@ -21553,7 +21723,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_MANUFACTURER" "HRS"
+		(property "BOM_MANUFACTURER" "Hirose"
 			(at 88.9 88.9 0)
 			(effects
 				(font
@@ -21573,7 +21743,7 @@
 				(hide yes)
 			)
 		)
-		(property "BOM_SUPPLIER PART" "C88373"
+		(property "BOM_SUPPLIER PART" "798-U.FL-R-SMT-110"
 			(at 88.9 88.9 0)
 			(effects
 				(font
@@ -21650,7 +21820,7 @@
 				(hide yes)
 			)
 		)
-		(property "Supplier Part Number 1" "798-CFL-R-SMT-190 "
+		(property "Supplier Part Number 1" "798-U.FL-R-SMT-110"
 			(at 88.9 88.9 0)
 			(effects
 				(font
@@ -21669,6 +21839,1501 @@
 			(project "PQ_PL2"
 				(path "/0102ea52-fa36-4e75-937f-4e6cabe2fa6a"
 					(reference "J5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 349.25 86.36 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e8acafa3-71ac-4308-8559-541decceedc2")
+		(property "Reference" "C35"
+			(at 350.15 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "1nF"
+			(at 350.15 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 350.2152 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 349.25 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 349.25 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "BOM_SUPPLIER" "Mouser"
+			(at 349.25 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "BOM_SUPPLIER PART" "710-885382206005"
+			(at 349.25 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "BOM_MANUFACTURER" "Wurth Elektronik"
+			(at 349.25 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "BOM_MANUFACTURER PART" "885382206005"
+			(at 349.25 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "NAMEALIAS" "Capacitance"
+			(at 349.25 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "CONTRIBUTOR" "LCSC"
+			(at 349.25 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "BOM_JLCPCB PART CLASS" "Extended Part"
+			(at 349.25 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "SPICEPRE" "C"
+			(at 349.25 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "SPICESYMBOLNAME" "CC0603JRNPO0BN100"
+			(at 349.25 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer 1" "Wurth Elektronik"
+			(at 349.25 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number 1" "885382206005"
+			(at 349.25 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier 1" "Mouser"
+			(at 349.25 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier Part Number 1" "710-885382206005"
+			(at 349.25 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "8400050b-b58b-40cf-8fb3-cf7394684623")
+		)
+		(pin "2"
+			(uuid "7183b2b5-11f8-40d9-9d20-c8473e3653f5")
+		)
+		(instances
+			(project "PQ_PL2"
+				(path "/0102ea52-fa36-4e75-937f-4e6cabe2fa6a"
+					(reference "C35")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 359.41 86.36 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "6d4d2775-24c7-4945-a7a5-1a254e5ac267")
+		(property "Reference" "C36"
+			(at 360.31 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "1nF"
+			(at 360.31 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 360.3752 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 359.41 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 359.41 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "BOM_SUPPLIER" "Mouser"
+			(at 359.41 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "BOM_SUPPLIER PART" "710-885382206005"
+			(at 359.41 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "BOM_MANUFACTURER" "Wurth Elektronik"
+			(at 359.41 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "BOM_MANUFACTURER PART" "885382206005"
+			(at 359.41 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "NAMEALIAS" "Capacitance"
+			(at 359.41 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "CONTRIBUTOR" "LCSC"
+			(at 359.41 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "BOM_JLCPCB PART CLASS" "Extended Part"
+			(at 359.41 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "SPICEPRE" "C"
+			(at 359.41 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "SPICESYMBOLNAME" "CC0603JRNPO0BN100"
+			(at 359.41 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer 1" "Wurth Elektronik"
+			(at 359.41 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number 1" "885382206005"
+			(at 359.41 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier 1" "Mouser"
+			(at 359.41 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier Part Number 1" "710-885382206005"
+			(at 359.41 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "f0af4bc1-b878-4e6c-b04a-f235a667b52c")
+		)
+		(pin "2"
+			(uuid "43ef0229-29ee-48c7-ab51-524c9763bb95")
+		)
+		(instances
+			(project "PQ_PL2"
+				(path "/0102ea52-fa36-4e75-937f-4e6cabe2fa6a"
+					(reference "C36")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 369.57 86.36 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "82e238bf-b4d2-4a6b-8d92-414995ada124")
+		(property "Reference" "C37"
+			(at 370.47 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "1nF"
+			(at 370.47 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 370.5352 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 369.57 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 369.57 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "BOM_SUPPLIER" "Mouser"
+			(at 369.57 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "BOM_SUPPLIER PART" "710-885382206005"
+			(at 369.57 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "BOM_MANUFACTURER" "Wurth Elektronik"
+			(at 369.57 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "BOM_MANUFACTURER PART" "885382206005"
+			(at 369.57 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "NAMEALIAS" "Capacitance"
+			(at 369.57 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "CONTRIBUTOR" "LCSC"
+			(at 369.57 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "BOM_JLCPCB PART CLASS" "Extended Part"
+			(at 369.57 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "SPICEPRE" "C"
+			(at 369.57 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "SPICESYMBOLNAME" "CC0603JRNPO0BN100"
+			(at 369.57 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer 1" "Wurth Elektronik"
+			(at 369.57 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number 1" "885382206005"
+			(at 369.57 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier 1" "Mouser"
+			(at 369.57 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier Part Number 1" "710-885382206005"
+			(at 369.57 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "e23858d9-1f47-48a1-b395-19e407cf355e")
+		)
+		(pin "2"
+			(uuid "abaa1885-de21-47af-af6f-fd4262479971")
+		)
+		(instances
+			(project "PQ_PL2"
+				(path "/0102ea52-fa36-4e75-937f-4e6cabe2fa6a"
+					(reference "C37")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 379.73 86.36 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "42bc1659-93e9-4244-a363-006150f93d73")
+		(property "Reference" "C38"
+			(at 380.63 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "1nF"
+			(at 380.63 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 380.6952 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 379.73 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 379.73 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "BOM_SUPPLIER" "Mouser"
+			(at 379.73 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "BOM_SUPPLIER PART" "710-885382206005"
+			(at 379.73 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "BOM_MANUFACTURER" "Wurth Elektronik"
+			(at 379.73 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "BOM_MANUFACTURER PART" "885382206005"
+			(at 379.73 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "NAMEALIAS" "Capacitance"
+			(at 379.73 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "CONTRIBUTOR" "LCSC"
+			(at 379.73 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "BOM_JLCPCB PART CLASS" "Extended Part"
+			(at 379.73 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "SPICEPRE" "C"
+			(at 379.73 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "SPICESYMBOLNAME" "CC0603JRNPO0BN100"
+			(at 379.73 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer 1" "Wurth Elektronik"
+			(at 379.73 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number 1" "885382206005"
+			(at 379.73 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier 1" "Mouser"
+			(at 379.73 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier Part Number 1" "710-885382206005"
+			(at 379.73 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "d42bd62e-333e-4959-be71-a13ac16568c4")
+		)
+		(pin "2"
+			(uuid "27cb4ed1-af27-42f5-997a-0512d8a7b744")
+		)
+		(instances
+			(project "PQ_PL2"
+				(path "/0102ea52-fa36-4e75-937f-4e6cabe2fa6a"
+					(reference "C38")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 389.89 86.36 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "1e301a56-d269-491e-8145-7ca799fb3083")
+		(property "Reference" "C39"
+			(at 390.79 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "1nF"
+			(at 390.79 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 390.8552 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 389.89 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 389.89 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "BOM_SUPPLIER" "Mouser"
+			(at 389.89 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "BOM_SUPPLIER PART" "710-885382206005"
+			(at 389.89 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "BOM_MANUFACTURER" "Wurth Elektronik"
+			(at 389.89 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "BOM_MANUFACTURER PART" "885382206005"
+			(at 389.89 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "NAMEALIAS" "Capacitance"
+			(at 389.89 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "CONTRIBUTOR" "LCSC"
+			(at 389.89 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "BOM_JLCPCB PART CLASS" "Extended Part"
+			(at 389.89 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "SPICEPRE" "C"
+			(at 389.89 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "SPICESYMBOLNAME" "CC0603JRNPO0BN100"
+			(at 389.89 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer 1" "Wurth Elektronik"
+			(at 389.89 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number 1" "885382206005"
+			(at 389.89 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier 1" "Mouser"
+			(at 389.89 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier Part Number 1" "710-885382206005"
+			(at 389.89 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "c254a75e-cd8a-4bdd-90ff-a914d02f4059")
+		)
+		(pin "2"
+			(uuid "9b1338b1-518e-4124-835a-c780b70621b9")
+		)
+		(instances
+			(project "PQ_PL2"
+				(path "/0102ea52-fa36-4e75-937f-4e6cabe2fa6a"
+					(reference "C39")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 349.25 109.22 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "055a1795-f123-4bde-9aa8-477013d0c33b")
+		(property "Reference" "C40"
+			(at 350.15 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "100nF"
+			(at 350.15 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 350.2152 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 349.25 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 349.25 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "BOM_SUPPLIER" "Mouser"
+			(at 349.25 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "BOM_SUPPLIER PART" "81-GRM188R72A104KA5J"
+			(at 349.25 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "BOM_MANUFACTURER" "Murata Electronics"
+			(at 349.25 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "BOM_MANUFACTURER PART" "GRM188R72A104KA35J"
+			(at 349.25 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "NAMEALIAS" "Capacitance"
+			(at 349.25 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "CONTRIBUTOR" "LCSC"
+			(at 349.25 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "BOM_JLCPCB PART CLASS" "Extended Part"
+			(at 349.25 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "SPICEPRE" "C"
+			(at 349.25 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "SPICESYMBOLNAME" "CC0603JRNPO0BN100"
+			(at 349.25 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer 1" "Murata Electronics"
+			(at 349.25 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number 1" "GRM188R72A104KA35J"
+			(at 349.25 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier 1" "Mouser"
+			(at 349.25 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier Part Number 1" "81-GRM188R72A104KA5J"
+			(at 349.25 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "9de8162d-d4ef-436a-88ca-5c4d276447fd")
+		)
+		(pin "2"
+			(uuid "16971c0b-abc1-4657-9063-58ee7c0a9bf1")
+		)
+		(instances
+			(project "PQ_PL2"
+				(path "/0102ea52-fa36-4e75-937f-4e6cabe2fa6a"
+					(reference "C40")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 359.41 109.22 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a4d24ffd-8d9a-434e-b04c-48f9acf96ce2")
+		(property "Reference" "C41"
+			(at 360.31 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "1nF"
+			(at 360.31 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 360.3752 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 359.41 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 359.41 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "BOM_SUPPLIER" "Mouser"
+			(at 359.41 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "BOM_SUPPLIER PART" "710-885382206005"
+			(at 359.41 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "BOM_MANUFACTURER" "Wurth Elektronik"
+			(at 359.41 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "BOM_MANUFACTURER PART" "885382206005"
+			(at 359.41 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "NAMEALIAS" "Capacitance"
+			(at 359.41 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "CONTRIBUTOR" "LCSC"
+			(at 359.41 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "BOM_JLCPCB PART CLASS" "Extended Part"
+			(at 359.41 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "SPICEPRE" "C"
+			(at 359.41 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "SPICESYMBOLNAME" "CC0603JRNPO0BN100"
+			(at 359.41 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer 1" "Wurth Elektronik"
+			(at 359.41 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer Part Number 1" "885382206005"
+			(at 359.41 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier 1" "Mouser"
+			(at 359.41 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Supplier Part Number 1" "710-885382206005"
+			(at 359.41 109.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "8c5ce734-6085-49e8-b051-c4840e69fc02")
+		)
+		(pin "2"
+			(uuid "c1606088-d711-42be-b3b8-88b8b1b3ba55")
+		)
+		(instances
+			(project "PQ_PL2"
+				(path "/0102ea52-fa36-4e75-937f-4e6cabe2fa6a"
+					(reference "C41")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 349.25 90.17 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "4d5a348d-3b61-4a3a-bd7f-0e449947ad05")
+		(property "Reference" "#PWR028"
+			(at 349.25 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 353.06 91.44 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 349.25 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 349.25 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 349.25 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "400c2ee5-854a-4663-be41-487e96aab5d4")
+		)
+		(instances
+			(project "PQ_PL2"
+				(path "/0102ea52-fa36-4e75-937f-4e6cabe2fa6a"
+					(reference "#PWR028")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 349.25 113.03 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "abb8d101-9b86-4cee-b869-2947b6692ad2")
+		(property "Reference" "#PWR029"
+			(at 349.25 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 353.06 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 349.25 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 349.25 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 349.25 113.03 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "77f20c52-792b-42e0-ab21-db4237d549e1")
+		)
+		(instances
+			(project "PQ_PL2"
+				(path "/0102ea52-fa36-4e75-937f-4e6cabe2fa6a"
+					(reference "#PWR029")
 					(unit 1)
 				)
 			)

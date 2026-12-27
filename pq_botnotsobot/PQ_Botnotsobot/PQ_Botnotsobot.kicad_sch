@@ -4,6 +4,12 @@
 	(generator_version "10.0")
 	(uuid "81252bb3-cac4-497d-8006-de07d87fabf7")
 	(paper "A4")
+	(title_block
+		(title "Deployer slider plate schematic")
+		(date "2026-12-23")
+		(rev "2026-12")
+		(company "NanoSat Lab UPC")
+	)
 	(lib_symbols
 		(symbol "-nsl_symbols:Silkscreen_Annotation"
 			(exclude_from_sim no)
@@ -510,7 +516,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "Kill Swtiches"
+	(text "Kill switches (soldered on the bottom board, here only their holes)"
 		(exclude_from_sim no)
 		(at 105.41 72.39 0)
 		(effects
@@ -887,7 +893,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "-nsl_symbols:GRSS"
+		(property "Footprint" "symbols-nsl:GRSS"
 			(at 190.5 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -1312,81 +1318,6 @@
 		)
 	)
 	(symbol
-		(lib_id "symbols-nsl:Silkscreen_Annotation")
-		(at 222.25 93.98 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "79208afa-c666-4e49-866a-973486376a4f")
-		(property "Reference" "Annotation7"
-			(at 228.6 86.9949 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Silkscreen_Annotation"
-			(at 228.6 89.5349 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "-nsl_symbols:Bridgemaker"
-			(at 222.25 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 222.25 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 222.25 93.98 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "PQ_Botnotsobot"
-				(path "/81252bb3-cac4-497d-8006-de07d87fabf7"
-					(reference "Annotation7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Mechanical:MountingHole_Pad")
 		(at 161.29 102.87 0)
 		(unit 1)
@@ -1547,7 +1478,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "91551634-bba6-43c2-b923-fafbf8394328")
 		(property "Reference" "J2"
@@ -1623,81 +1554,6 @@
 		)
 	)
 	(symbol
-		(lib_id "-nsl_symbols:Silkscreen_Annotation")
-		(at 222.25 128.27 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ac59d32b-3bdd-446b-90f2-6d9ce1c6a737")
-		(property "Reference" "Annotation10"
-			(at 228.6 121.92 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Silkscreen_Annotation"
-			(at 228.6 124.46 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "-nsl_symbols:NSL"
-			(at 222.25 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 222.25 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 222.25 128.27 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "PQ_Botnotsobot"
-				(path "/81252bb3-cac4-497d-8006-de07d87fabf7"
-					(reference "Annotation10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "miscelaneous-nsl:D2FLA")
 		(at 128.27 81.28 0)
 		(unit 1)
@@ -1705,7 +1561,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "b6d38035-a674-49eb-86f8-3f54cdd9d3db")
 		(property "Reference" "J1"

@@ -5,9 +5,9 @@
 	(uuid "1082e47c-6793-490f-a9df-dc67ec8af93b")
 	(paper "A3")
 	(title_block
-		(title "ADCS subsyetm schematic")
-		(date "01/12/2022")
-		(rev "2.0")
+		(title "ADCS subsystem schematic (H-bridge)")
+		(date "2026-12-24")
+		(rev "2026-12")
 		(company "NanoSat Lab UPC")
 	)
 	(lib_symbols
@@ -5509,14 +5509,18 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "connector-nsl:CES-102-02"
+		(symbol "Connector_Generic:Conn_01x02"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "J"
-				(at 0 3.81 0)
+				(at 0 2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -5525,18 +5529,18 @@
 					)
 				)
 			)
-			(property "Value" ""
+			(property "Value" "Conn_01x02"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
 				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "connector-nsl:CES-102-02"
-				(at -1.27 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -5557,7 +5561,7 @@
 					)
 				)
 			)
-			(property "Description" ""
+			(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5568,10 +5572,32 @@
 					)
 				)
 			)
-			(symbol "CES-102-02_1_1"
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x02_1_1"
 				(rectangle
-					(start -1.27 2.54)
-					(end 1.27 -2.54)
+					(start -1.27 1.27)
+					(end 1.27 -3.81)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -5581,8 +5607,8 @@
 					)
 				)
 				(rectangle
-					(start -1.27 1.397)
-					(end 0 1.143)
+					(start -1.27 0.127)
+					(end 0 -0.127)
 					(stroke
 						(width 0.1524)
 						(type default)
@@ -5592,8 +5618,8 @@
 					)
 				)
 				(rectangle
-					(start -1.27 -1.143)
-					(end 0 -1.397)
+					(start -1.27 -2.413)
+					(end 0 -2.667)
 					(stroke
 						(width 0.1524)
 						(type default)
@@ -5603,9 +5629,9 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 1.27 0)
+					(at -5.08 0 0)
 					(length 3.81)
-					(name ""
+					(name "Pin_1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5621,9 +5647,9 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 -1.27 0)
+					(at -5.08 -2.54 0)
 					(length 3.81)
-					(name ""
+					(name "Pin_2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -8901,7 +8927,18 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "I2C address: 0100b"
+	(text "Pin header, fitted\nfrom above. Its long\npins go down into J1\nof the +Y\nmagnetorquer."
+		(exclude_from_sim no)
+		(at 162.56 55.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "34abcf41-b925-4479-8338-6b906676cb91")
+	)
+	(text "I2C address: 0100b (0x34)"
 		(exclude_from_sim no)
 		(at 335.28 194.31 0)
 		(effects
@@ -8933,6 +8970,17 @@
 			(justify left bottom)
 		)
 		(uuid "16fe649b-c662-4946-b8f7-3037617f544f")
+	)
+	(text "Each H-bridge drives two coils in series. The second coil is\nconnected in reverse, so that the fields of both boards add up."
+		(exclude_from_sim no)
+		(at 46.99 59.69 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d33a3281-2ac1-4ec8-9cef-6e55c9c3a2fd")
 	)
 	(text "I2C address: 1101000"
 		(exclude_from_sim no)
@@ -8967,7 +9015,7 @@
 		)
 		(uuid "58f6e324-e6b6-4187-9861-98faa1a83381")
 	)
-	(text "I2C address: 0000b"
+	(text "I2C address: 0001b (0x31)"
 		(exclude_from_sim no)
 		(at 335.28 69.596 0)
 		(effects
@@ -8989,7 +9037,7 @@
 		)
 		(uuid "88b7c6c7-8f2f-43c9-a62c-aff0e69f33b8")
 	)
-	(text "I2C address: 0001b"
+	(text "I2C address: 0011b (0x33)"
 		(exclude_from_sim no)
 		(at 335.534 131.826 0)
 		(effects
@@ -9021,6 +9069,17 @@
 			(justify left bottom)
 		)
 		(uuid "c5e38461-6ac4-476b-995f-04c997c7e91c")
+	)
+	(text "VREF is above its range (VM - 1.25 V).\nSoftware: IMODE = 00b (no regulation), or\nINT_VREF = 1b (limit = 101 mA with 22k)."
+		(exclude_from_sim no)
+		(at 354.33 24.13 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "bd67789d-acc8-4186-92a3-5d5a496d782f")
 	)
 	(text "Vertical Connectors"
 		(exclude_from_sim no)
@@ -9211,12 +9270,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5bce36af-74f2-46f9-91e4-435bf9aee199")
-	)
-	(junction
-		(at 314.96 50.8)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5e976ffd-c0d7-4372-96d5-6f1df62eccae")
 	)
 	(junction
 		(at 173.99 158.75)
@@ -9535,6 +9588,10 @@
 	(no_connect
 		(at 83.82 147.32)
 		(uuid "f07bcfba-b5ee-45b3-82ac-2cc6e88b975d")
+	)
+	(no_connect
+		(at 326.39 50.8)
+		(uuid "facb1769-b9a3-4ee0-8458-0e153d971bcd")
 	)
 	(wire
 		(pts
@@ -11958,16 +12015,6 @@
 	)
 	(wire
 		(pts
-			(xy 314.96 50.8) (xy 326.39 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cf819452-194a-4b7e-92d6-db5572acd12d")
-	)
-	(wire
-		(pts
 			(xy 361.95 92.71) (xy 363.22 92.71)
 		)
 		(stroke
@@ -12846,7 +12893,7 @@
 		)
 		(uuid "21029361-b698-4d86-ade3-bda9437e6f2f")
 	)
-	(label "-MAG-X"
+	(label "+MAG-X"
 		(at 370.84 50.8 180)
 		(effects
 			(font
@@ -12896,7 +12943,7 @@
 		)
 		(uuid "41bc2b42-474c-4fdd-9b2f-c555848c4b65")
 	)
-	(label "+MAG-Z"
+	(label "-MAG-Z"
 		(at 76.2 62.23 180)
 		(effects
 			(font
@@ -12966,7 +13013,7 @@
 		)
 		(uuid "64d07413-3a6c-45e8-90c2-d83a72561b97")
 	)
-	(label "-MAG-Z"
+	(label "+MAG-Z"
 		(at 370.84 175.26 180)
 		(effects
 			(font
@@ -13126,7 +13173,7 @@
 		)
 		(uuid "a6e42fff-65ce-46e2-8fce-306717993714")
 	)
-	(label "-MAG-Y"
+	(label "+MAG-Y"
 		(at 370.84 113.03 180)
 		(effects
 			(font
@@ -13166,7 +13213,7 @@
 		)
 		(uuid "c9272e1f-3463-4de3-9b03-7c322f7a1aa8")
 	)
-	(label "+MAG-Y"
+	(label "-MAG-Y"
 		(at 101.6 62.23 180)
 		(effects
 			(font
@@ -13196,7 +13243,7 @@
 		)
 		(uuid "db485753-16a4-45f0-b356-6afd4d88cd5c")
 	)
-	(label "+MAG-X"
+	(label "-MAG-X"
 		(at 46.99 62.23 180)
 		(effects
 			(font
@@ -13269,6 +13316,30 @@
 		(uuid "03959094-ec45-4218-a20c-0689364df4c8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 64.0988 29.1306 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "3V3_PERM"
+		(shape input)
+		(at 125.73 172.72 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "592cf359-285b-4195-b1fe-cf3d9fda4fcc")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 125.73 160.9 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16460,7 +16531,7 @@
 				)
 			)
 		)
-		(property "Supplier 1" "Mouser"
+		(property "Supplier 1" ""
 			(at 130.81 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -16482,7 +16553,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number 1" "504449-1507"
+		(property "Manufacturer Part Number 1" "202396-1507"
 			(at 130.81 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -16493,7 +16564,7 @@
 				)
 			)
 		)
-		(property "Supplier Part Number 1" "538-504449-1507"
+		(property "Supplier Part Number 1" ""
 			(at 130.81 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -17704,7 +17775,7 @@
 				)
 			)
 		)
-		(property "Supplier 1" "Mouser"
+		(property "Supplier 1" ""
 			(at 158.75 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -17726,7 +17797,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number 1" "504449-0907"
+		(property "Manufacturer Part Number 1" "202396-0907"
 			(at 158.75 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -17737,7 +17808,7 @@
 				)
 			)
 		)
-		(property "Supplier Part Number 1" "538-504449-0907"
+		(property "Supplier Part Number 1" ""
 			(at 158.75 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -18123,6 +18194,50 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 381 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer 1" "Murata Electronics"
+			(at 381 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number 1" "GRM188R72A104KA35J"
+			(at 381 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier 1" "Mouser"
+			(at 381 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number 1" "81-GRM188R72A104KA5J"
 			(at 381 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -20622,6 +20737,50 @@
 				)
 			)
 		)
+		(property "Manufacturer 1" "Murata Electronics"
+			(at 387.35 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number 1" "GRM188R61A106KAALD"
+			(at 387.35 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier 1" "Mouser"
+			(at 387.35 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number 1" "81-GRM188R61A106KALD"
+			(at 387.35 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "92eab383-0a25-4020-a428-97a1b331f3c9")
 		)
@@ -20983,6 +21142,50 @@
 				)
 			)
 		)
+		(property "Manufacturer 1" "Murata Electronics"
+			(at 387.35 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number 1" "GRM188R61A106KAALD"
+			(at 387.35 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier 1" "Mouser"
+			(at 387.35 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number 1" "81-GRM188R61A106KALD"
+			(at 387.35 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "714a5326-5842-43eb-852c-40b6b0d975e0")
 		)
@@ -21141,7 +21344,7 @@
 				)
 			)
 		)
-		(property "Supplier 1" "Mouser"
+		(property "Supplier 1" ""
 			(at 102.87 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -21163,7 +21366,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number 1" "504449-1007"
+		(property "Manufacturer Part Number 1" "202396-1007"
 			(at 102.87 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -21174,7 +21377,7 @@
 				)
 			)
 		)
-		(property "Supplier Part Number 1" "538-504449-1007"
+		(property "Supplier Part Number 1" ""
 			(at 102.87 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -21820,6 +22023,54 @@
 				(justify bottom)
 			)
 		)
+		(property "Manufacturer 1" "Texas Instruments"
+			(at 344.17 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Manufacturer Part Number 1" "DRV8214RTER"
+			(at 344.17 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Supplier 1" "Mouser"
+			(at 344.17 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Supplier Part Number 1" "595-DRV8214RTER"
+			(at 344.17 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
 		(pin "10"
 			(uuid "758be5c6-b3d0-44a2-82f7-9f6b95f38aa1")
 		)
@@ -22132,6 +22383,50 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 381 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer 1" "Murata Electronics"
+			(at 381 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number 1" "GRM188R72A104KA35J"
+			(at 381 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier 1" "Mouser"
+			(at 381 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number 1" "81-GRM188R72A104KA5J"
 			(at 381 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -22704,6 +22999,50 @@
 				)
 			)
 		)
+		(property "Manufacturer 1" "Murata Electronics"
+			(at 323.85 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number 1" "GRM188R72A104KA35J"
+			(at 323.85 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier 1" "Mouser"
+			(at 323.85 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number 1" "81-GRM188R72A104KA5J"
+			(at 323.85 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "395be987-0999-4a85-9294-e67473be1965")
 		)
@@ -22923,8 +23262,8 @@
 		)
 	)
 	(symbol
-		(lib_id "connector-nsl:CES-102-02")
-		(at 187.325 50.8 180)
+		(lib_id "Connector_Generic:Conn_01x02")
+		(at 187.325 52.07 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -22943,7 +23282,7 @@
 				)
 			)
 		)
-		(property "Value" "CES-102-02-L-S"
+		(property "Value" "MTLW-102-05-G-S-230"
 			(at 187.325 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -22954,7 +23293,7 @@
 				)
 			)
 		)
-		(property "Footprint" "connector-nsl:CES-102-02"
+		(property "Footprint" "ADCS:MTLW-102-05-G-S-230_LongPinsDown"
 			(at 188.595 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -22986,55 +23325,7 @@
 				)
 			)
 		)
-		(property "CONTRIBUTOR" "George-vlad Enache"
-			(at 187.325 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "SPICEPRE" "J"
-			(at 187.325 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "SPICESYMBOLNAME" "CES-110-02-L-S"
-			(at 187.325 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "BOM_MANUFACTURER PART" ""
-			(at 187.325 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Supplier 1" "Mouser"
+		(property "Supplier 1" ""
 			(at 187.325 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -23056,7 +23347,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number 1" "CES-102-02-L-S"
+		(property "Manufacturer Part Number 1" "MTLW-102-05-G-S-230"
 			(at 187.325 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -23067,7 +23358,7 @@
 				)
 			)
 		)
-		(property "Supplier Part Number 1" "200-CES10202LS"
+		(property "Supplier Part Number 1" ""
 			(at 187.325 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -23314,7 +23605,7 @@
 				)
 			)
 		)
-		(property "Supplier 1" "Mouser"
+		(property "Supplier 1" ""
 			(at 46.99 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -23336,7 +23627,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number 1" "504449-1007"
+		(property "Manufacturer Part Number 1" "202396-1007"
 			(at 46.99 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -23347,7 +23638,7 @@
 				)
 			)
 		)
-		(property "Supplier Part Number 1" "538-504449-1007"
+		(property "Supplier Part Number 1" ""
 			(at 46.99 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -24583,6 +24874,54 @@
 				(justify bottom)
 			)
 		)
+		(property "Manufacturer 1" "Texas Instruments"
+			(at 344.17 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Manufacturer Part Number 1" "DRV8214RTER"
+			(at 344.17 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Supplier 1" "Mouser"
+			(at 344.17 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Supplier Part Number 1" "595-DRV8214RTER"
+			(at 344.17 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
 		(pin "10"
 			(uuid "afc578f2-4c78-496b-8f24-d307abdfed55")
 		)
@@ -24788,6 +25127,50 @@
 				)
 			)
 		)
+		(property "Manufacturer 1" "Murata Electronics"
+			(at 323.85 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number 1" "GRM188R72A104KA35J"
+			(at 323.85 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier 1" "Mouser"
+			(at 323.85 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number 1" "81-GRM188R72A104KA5J"
+			(at 323.85 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d59bce4c-364c-4f6d-a067-ba220e4dc68c")
 		)
@@ -24878,7 +25261,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number 1" "AC0603FR-13100RL"
+		(property "Manufacturer Part Number 1" "AC0603FR-0722KL"
 			(at 377.19 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -24900,7 +25283,7 @@
 				)
 			)
 		)
-		(property "Supplier Part Number 1" "603-AC0603FR-13100RL"
+		(property "Supplier Part Number 1" ""
 			(at 377.19 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -25297,6 +25680,50 @@
 				)
 			)
 		)
+		(property "Manufacturer 1" "Murata Electronics"
+			(at 323.85 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number 1" "GRM188R72A104KA35J"
+			(at 323.85 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier 1" "Mouser"
+			(at 323.85 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number 1" "81-GRM188R72A104KA5J"
+			(at 323.85 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "175765ba-e57e-4be0-9d0a-f0efb7adba2d")
 		)
@@ -25386,7 +25813,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number 1" "AC0603FR-13100RL"
+		(property "Manufacturer Part Number 1" "AC0603FR-0722KL"
 			(at 377.19 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -25408,7 +25835,7 @@
 				)
 			)
 		)
-		(property "Supplier Part Number 1" "603-AC0603FR-13100RL"
+		(property "Supplier Part Number 1" ""
 			(at 377.19 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -25499,7 +25926,7 @@
 				)
 			)
 		)
-		(property "Supplier 1" "Mouser"
+		(property "Supplier 1" ""
 			(at 170.18 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -25521,7 +25948,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number 1" "0201YD103KAT4A"
+		(property "Manufacturer Part Number 1" "06035C103KAT2A"
 			(at 170.18 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -25532,7 +25959,7 @@
 				)
 			)
 		)
-		(property "Supplier Part Number 1" "581-0201YD103KAT4A"
+		(property "Supplier Part Number 1" ""
 			(at 170.18 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -25692,6 +26119,50 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 381 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer 1" "Murata Electronics"
+			(at 381 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number 1" "GRM188R72A104KA35J"
+			(at 381 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier 1" "Mouser"
+			(at 381 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number 1" "81-GRM188R72A104KA5J"
 			(at 381 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -26326,7 +26797,7 @@
 				)
 			)
 		)
-		(property "Supplier 1" "Mouser"
+		(property "Supplier 1" ""
 			(at 123.19 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -26337,7 +26808,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 1" "Murata Electronics"
+		(property "Manufacturer 1" "Samsung Electro-Mechanics"
 			(at 123.19 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -26348,7 +26819,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number 1" "GRM188R72A104KA35J"
+		(property "Manufacturer Part Number 1" "CL21A106KAYNNNE"
 			(at 123.19 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -26359,7 +26830,7 @@
 				)
 			)
 		)
-		(property "Supplier Part Number 1" "81-GRM188R72A104KA5J"
+		(property "Supplier Part Number 1" ""
 			(at 123.19 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -26538,7 +27009,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number 1" "AC0603FR-13100RL"
+		(property "Manufacturer Part Number 1" "AC0603FR-0722KL"
 			(at 377.19 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -26560,7 +27031,7 @@
 				)
 			)
 		)
-		(property "Supplier Part Number 1" "603-AC0603FR-13100RL"
+		(property "Supplier Part Number 1" ""
 			(at 377.19 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -27053,6 +27524,54 @@
 				(justify bottom)
 			)
 		)
+		(property "Manufacturer 1" "Texas Instruments"
+			(at 344.17 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Manufacturer Part Number 1" "DRV8214RTER"
+			(at 344.17 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Supplier 1" "Mouser"
+			(at 344.17 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Supplier Part Number 1" "595-DRV8214RTER"
+			(at 344.17 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
 		(pin "10"
 			(uuid "5319c092-4cac-46a3-8eb9-585481f1640d")
 		)
@@ -27256,7 +27775,7 @@
 				)
 			)
 		)
-		(property "Supplier 1" "Mouser"
+		(property "Supplier 1" ""
 			(at 147.32 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -27267,7 +27786,7 @@
 				)
 			)
 		)
-		(property "Manufacturer 1" "Murata Electronics"
+		(property "Manufacturer 1" "Samsung Electro-Mechanics"
 			(at 147.32 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -27278,7 +27797,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number 1" "GRM033R60J225ME15D"
+		(property "Manufacturer Part Number 1" "CL10A225KO8NNNC"
 			(at 147.32 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -27289,7 +27808,7 @@
 				)
 			)
 		)
-		(property "Supplier Part Number 1" "81-GRM033R60J225ME5D"
+		(property "Supplier Part Number 1" ""
 			(at 147.32 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -27622,7 +28141,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number 1" "203556-0307"
+		(property "Manufacturer Part Number 1" "202396-0307"
 			(at 186.69 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -27633,7 +28152,7 @@
 				)
 			)
 		)
-		(property "Supplier 1" "Mouser"
+		(property "Supplier 1" ""
 			(at 186.69 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -27644,7 +28163,7 @@
 				)
 			)
 		)
-		(property "Supplier Part Number 1" "538-203556-0307"
+		(property "Supplier Part Number 1" ""
 			(at 186.69 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -27741,7 +28260,7 @@
 				)
 			)
 		)
-		(property "Supplier 1" "Mouser"
+		(property "Supplier 1" ""
 			(at 19.05 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -27763,7 +28282,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number 1" "504449-1007"
+		(property "Manufacturer Part Number 1" "202396-1007"
 			(at 19.05 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -27774,7 +28293,7 @@
 				)
 			)
 		)
-		(property "Supplier Part Number 1" "538-504449-1007"
+		(property "Supplier Part Number 1" ""
 			(at 19.05 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -27962,6 +28481,50 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 387.35 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer 1" "Murata Electronics"
+			(at 387.35 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number 1" "GRM188R61A106KAALD"
+			(at 387.35 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier 1" "Mouser"
+			(at 387.35 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number 1" "81-GRM188R61A106KALD"
 			(at 387.35 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -28341,7 +28904,7 @@
 				)
 			)
 		)
-		(property "Supplier 1" "Mouser"
+		(property "Supplier 1" ""
 			(at 74.93 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -28363,7 +28926,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number 1" "504449-1007"
+		(property "Manufacturer Part Number 1" "202396-1007"
 			(at 74.93 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -28374,7 +28937,7 @@
 				)
 			)
 		)
-		(property "Supplier Part Number 1" "538-504449-1007"
+		(property "Supplier Part Number 1" ""
 			(at 74.93 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -28779,6 +29342,210 @@
 			(project "PQ_ADCS"
 				(path "/1082e47c-6793-490f-a9df-dc67ec8af93b"
 					(reference "#PWR020")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 125.73 176.53 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e02640ca-257b-4749-bdb2-3e171e0f71cc")
+		(property "Reference" "C21"
+			(at 122.555 175.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "1 uF"
+			(at 122.555 177.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 126.6952 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 125.73 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 125.73 176.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier 1" "Mouser"
+			(at 125.73 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer 1" "Murata Electronics"
+			(at 125.73 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number 1" "GRM188R61A105KA61D"
+			(at 125.73 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number 1" "81-GRM39R105K10"
+			(at 125.73 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d4e6332e-0a48-4b66-8005-d869c924e93d")
+		)
+		(pin "2"
+			(uuid "88948b70-a20c-4348-afea-3abfbcc9e5ff")
+		)
+		(instances
+			(project "PQ_ADCS"
+				(path "/1082e47c-6793-490f-a9df-dc67ec8af93b"
+					(reference "C21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_name "GND_5")
+		(lib_id "power:GND")
+		(at 125.73 180.34 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "78cadbbb-3dee-4791-be63-7a1e8bf64679")
+		(property "Reference" "#PWR129"
+			(at 125.73 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 128.27 181.6099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 125.73 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 125.73 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 125.73 180.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8f6fb12a-819f-4664-8ff4-bcf4b879136c")
+		)
+		(instances
+			(project "PQ_ADCS"
+				(path "/1082e47c-6793-490f-a9df-dc67ec8af93b"
+					(reference "#PWR129")
 					(unit 1)
 				)
 			)
