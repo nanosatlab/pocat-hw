@@ -1,0 +1,255 @@
+(footprint "RESAD1524W60L508D254"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "WHA5R0FET")
+	(tags "Resistor")
+	(property "Reference" "REF**"
+		(at 0.439999 2.5 0)
+		(layer "F.SilkS")
+		(uuid "09cec852-d11b-46e4-ba40-8ab8f81b063c")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Value" "RESAD1524W60L508D254"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "26d7fe12-c5e5-4f8c-b15b-2ad5616eccf8")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" "https://componentsearchengine.com/Datasheets/1/WHA5R0FET.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e9599542-ac37-41d7-812b-106711d07836")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "5 Ohms +/-1% 0.5W, 1/2W Through Hole Resistor Axial Wirewound"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b77682d1-da58-4f2a-9ea1-7aee034a212f")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -3.1 0)
+		(end -2.5 0)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a5ee82ee-25d8-4615-aa11-d90b12b46ddd")
+	)
+	(fp_line
+		(start -2.5 -1.27)
+		(end 2.58 -1.27)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "00e93845-b26e-40ca-94fc-367c5d641ee9")
+	)
+	(fp_line
+		(start -2.5 1.27)
+		(end -2.5 -1.27)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "823a6313-7a2f-4e65-a382-4c61e17c1686")
+	)
+	(fp_line
+		(start 2.58 -1.27)
+		(end 2.58 1.270001)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f61b7e0b-60ac-4a48-b0e9-25609c0dad8c")
+	)
+	(fp_line
+		(start 2.58 0)
+		(end 3.18 0)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "05fb948c-829b-4b1e-ac08-c576d11fb936")
+	)
+	(fp_line
+		(start 2.58 1.270001)
+		(end -2.5 1.27)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a966cd9b-430f-4622-b26a-eef1c7bae352")
+	)
+	(fp_line
+		(start -4.06 -1.5)
+		(end 3.94 -1.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "20d02e4f-0882-4dbd-b349-61d15a397f57")
+	)
+	(fp_line
+		(start -4.06 1.5)
+		(end -4.06 -1.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "3e2442fb-ad1b-4685-92be-1c6bcffbb294")
+	)
+	(fp_line
+		(start 3.94 -1.5)
+		(end 3.94 1.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "835f2cf4-11bc-463b-b6ef-d6776550999b")
+	)
+	(fp_line
+		(start 3.94 1.5)
+		(end -4.06 1.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "1c02e98a-b420-4502-bd0c-abe4b8dba856")
+	)
+	(fp_line
+		(start -3.1 0)
+		(end -2.5 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ab0318c3-5cd8-45b6-a812-bd87c7d9e733")
+	)
+	(fp_line
+		(start -2.5 -1.27)
+		(end 2.58 -1.27)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "972c6bae-3e38-4888-8596-0f9604cd2a5f")
+	)
+	(fp_line
+		(start -2.5 1.27)
+		(end -2.5 -1.27)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f116abaf-153f-40d2-8362-59f7203a6e01")
+	)
+	(fp_line
+		(start 2.58 -1.27)
+		(end 2.58 1.270001)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e235429a-1068-4338-9280-3e74e7187874")
+	)
+	(fp_line
+		(start 2.58 0)
+		(end 3.18 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f3a5dabd-6aec-4bea-874d-854d469b7fd3")
+	)
+	(fp_line
+		(start 2.58 1.270001)
+		(end -2.5 1.27)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "8ac1b943-1f5f-4c04-a68a-9cef942b542f")
+	)
+	(fp_text user "${REFERENCE}"
+		(at -0.06 -2.5 0)
+		(layer "F.Fab")
+		(uuid "fc3c2d26-09b8-45fa-97be-8dc9fb4374bb")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at -3.1 0)
+		(size 1.2 1.2)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "bba1f7c2-bd86-4710-9ac0-1d7b5f2c15a2")
+	)
+	(pad "2" thru_hole circle
+		(at 3.18 0)
+		(size 1.2 1.2)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "4b20fd9b-f46f-4ced-a311-dc3098f6f5b7")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/../3dmodels/WHA5R0FET_P6.28mm.step"
+		(offset
+			(xyz 0.04 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

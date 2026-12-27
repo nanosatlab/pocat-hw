@@ -7,6 +7,12 @@
 		(legacy_teardrops no)
 	)
 	(paper "A5")
+	(title_block
+		(title "Deployer slider plate layout")
+		(date "2026-12-23")
+		(rev "2026-12")
+		(company "NanoSat Lab UPC")
+	)
 	(layers
 		(0 "F.Cu" signal)
 		(2 "B.Cu" signal)
@@ -16510,7 +16516,7 @@
 		)
 		(path "/91551634-bba6-43c2-b923-fafbf8394328")
 		(sheetfile "PQ_Botnotsobot.kicad_sch")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 11.48 8.8)
@@ -16687,7 +16693,7 @@
 			(uuid "9802b495-b667-4c4b-bb39-d9577f09082b")
 		)
 		(embedded_fonts no)
-		(model "${KICAD_NSL_DIR}/miscelaneous-nsl/StepFiles/D2F-L_Left_Angled.STEP"
+		(model "${KIPRJMOD}/../../3dmodels/D2F-L_Left_Angled.step"
 			(hide yes)
 			(offset
 				(xyz -1.5 -3 -0.5)
@@ -16854,7 +16860,7 @@
 		)
 		(path "/b6d38035-a674-49eb-86f8-3f54cdd9d3db")
 		(sheetfile "PQ_Botnotsobot.kicad_sch")
-		(attr through_hole)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 11.48 -2.8)
@@ -17031,7 +17037,7 @@
 			(uuid "26aa41d5-aa54-4333-adae-44a0f19f5022")
 		)
 		(embedded_fonts no)
-		(model "${KICAD_NSL_DIR}/miscelaneous-nsl/StepFiles/D2F-L_Right_Angled.STEP"
+		(model "${KIPRJMOD}/../../3dmodels/D2F-L_Right_Angled.step"
 			(hide yes)
 			(offset
 				(xyz -1.25 2.9 5.5)
@@ -26107,15 +26113,26 @@
 		(uuid "91b93e59-4b85-4678-b8a1-e06b39de2496")
 	)
 	(gr_text "DEPLOYER SLIDER PLATE\n"
-		(at 84.2772 80.8736 90)
+		(at 120.17 79.9 90)
 		(layer "F.SilkS")
 		(uuid "bfd3718f-76d1-4290-8ccc-d762bb9b2b89")
 		(effects
 			(font
-				(size 2.032 2.032)
+				(size 1.9 1.9)
 				(thickness 0.203)
 			)
 			(justify left)
+		)
+	)
+	(gr_text "Rev 2026-12"
+		(at 102.5 83.4 0)
+		(layer "F.SilkS")
+		(uuid "51b695b4-d29f-4629-9c59-d74df5daba72")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.13)
+			)
 		)
 	)
 	(embedded_fonts no)

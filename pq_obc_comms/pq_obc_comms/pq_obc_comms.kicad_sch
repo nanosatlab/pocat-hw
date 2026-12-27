@@ -6,8 +6,9 @@
 	(paper "A4")
 	(title_block
 		(title "OBC&COMMS subsystem schematic")
-		(date "01/12/2022")
-		(rev "2.0")
+		(date "2026-12-23")
+		(rev "2026-12")
+		(company "NanoSat Lab UPC")
 	)
 	(lib_symbols
 		(symbol "-nsl_connector:MS-156C"
@@ -11319,7 +11320,7 @@
 				)
 			)
 		)
-		(property "BOM_SUPPLIER" "LCSC"
+		(property "BOM_SUPPLIER" "Mouser"
 			(at 184.15 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -11331,7 +11332,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "BOM_SUPPLIER PART" "BGS12PL6E6327XTSA1"
+		(property "BOM_SUPPLIER PART" "726-BGS12PL6E6327XTS"
 			(at 184.15 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -11343,7 +11344,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "BOM_MANUFACTURER" "Infineon(英飞凌)"
+		(property "BOM_MANUFACTURER" "Infineon Technologies"
 			(at 184.15 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -11355,7 +11356,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "BOM_MANUFACTURER PART" "BGS12WN6E6327XTSA1"
+		(property "BOM_MANUFACTURER PART" "BGS12PL6E6327XTSA1"
 			(at 184.15 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -11662,7 +11663,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "BOM_MANUFACTURER PART" ""
+		(property "BOM_MANUFACTURER PART" "CRCW040210K0FKED"
 			(at 144.78 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -11674,7 +11675,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Manufacturer 1" "Bourns"
+		(property "Manufacturer 1" "Vishay / Dale"
 			(at 144.78 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -11685,7 +11686,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number 1" "CRCW040220K0FKEDC"
+		(property "Manufacturer Part Number 1" "CRCW040210K0FKED"
 			(at 144.78 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -11696,7 +11697,7 @@
 				)
 			)
 		)
-		(property "Supplier 1" "Mouser"
+		(property "Supplier 1" ""
 			(at 144.78 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -11707,7 +11708,7 @@
 				)
 			)
 		)
-		(property "Supplier Part Number 1" "71-CRCW040220K0FKEDC"
+		(property "Supplier Part Number 1" ""
 			(at 144.78 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -12624,7 +12625,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "Conn_01x10"
+		(property "Value" "CES-110-02-L-S"
 			(at 223.52 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -12678,7 +12679,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number 1" "CES-110-01-T-S"
+		(property "Manufacturer Part Number 1" "CES-110-02-L-S"
 			(at 240.03 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -12700,7 +12701,7 @@
 				)
 			)
 		)
-		(property "Supplier Part Number 1" "200-CES11001TS"
+		(property "Supplier Part Number 1" "200-CES11002LS"
 			(at 240.03 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -13963,7 +13964,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x10"
+		(property "Value" "CES-110-02-L-S"
 			(at 207.01 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -14017,7 +14018,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number 1" "CES-110-01-T-S"
+		(property "Manufacturer Part Number 1" "CES-110-02-L-S"
 			(at 207.01 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -14039,7 +14040,7 @@
 				)
 			)
 		)
-		(property "Supplier Part Number 1" "200-CES11001TS"
+		(property "Supplier Part Number 1" "200-CES11002LS"
 			(at 207.01 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -15125,7 +15126,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "BOM_MANUFACTURER PART" ""
+		(property "BOM_MANUFACTURER PART" "CRCW040210K0FKED"
 			(at 144.78 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -15137,7 +15138,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Manufacturer 1" "Bourns"
+		(property "Manufacturer 1" "Vishay / Dale"
 			(at 144.78 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -15148,7 +15149,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number 1" "CRCW040220K0FKEDC"
+		(property "Manufacturer Part Number 1" "CRCW040210K0FKED"
 			(at 144.78 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -15159,7 +15160,7 @@
 				)
 			)
 		)
-		(property "Supplier 1" "Mouser"
+		(property "Supplier 1" ""
 			(at 144.78 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -15170,7 +15171,7 @@
 				)
 			)
 		)
-		(property "Supplier Part Number 1" "71-CRCW040220K0FKEDC"
+		(property "Supplier Part Number 1" ""
 			(at 144.78 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -18719,7 +18720,7 @@
 				)
 			)
 		)
-		(property "Value" "${SIM.PARAMS}"
+		(property "Value" "RBS1LAM40ATR"
 			(at 160.0199 167.64 90)
 			(hide yes)
 			(show_name no)
@@ -19257,7 +19258,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x10"
+		(property "Value" "CES-110-02-L-S"
 			(at 275.59 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -19311,7 +19312,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number 1" "CES-110-01-T-S"
+		(property "Manufacturer Part Number 1" "CES-110-02-L-S"
 			(at 275.59 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -19333,7 +19334,7 @@
 				)
 			)
 		)
-		(property "Supplier Part Number 1" "200-CES11001TS"
+		(property "Supplier Part Number 1" "200-CES11002LS"
 			(at 275.59 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -19899,7 +19900,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "BOM_MANUFACTURER PART" ""
+		(property "BOM_MANUFACTURER PART" "CRCW040210K0FKED"
 			(at 144.78 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -19911,7 +19912,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Manufacturer 1" "Bourns"
+		(property "Manufacturer 1" "Vishay / Dale"
 			(at 144.78 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -19922,7 +19923,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number 1" "CRCW040220K0FKEDC"
+		(property "Manufacturer Part Number 1" "CRCW040210K0FKED"
 			(at 144.78 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -19933,7 +19934,7 @@
 				)
 			)
 		)
-		(property "Supplier 1" "Mouser"
+		(property "Supplier 1" ""
 			(at 144.78 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -19944,7 +19945,7 @@
 				)
 			)
 		)
-		(property "Supplier Part Number 1" "71-CRCW040220K0FKEDC"
+		(property "Supplier Part Number 1" ""
 			(at 144.78 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -20959,7 +20960,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "BOM_MANUFACTURER PART" ""
+		(property "BOM_MANUFACTURER PART" "CRCW040210K0FKED"
 			(at 144.78 127 0)
 			(hide yes)
 			(show_name no)
@@ -20971,7 +20972,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Manufacturer 1" "Bourns"
+		(property "Manufacturer 1" "Vishay / Dale"
 			(at 144.78 127 0)
 			(hide yes)
 			(show_name no)
@@ -20982,7 +20983,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number 1" "CRCW040220K0FKEDC"
+		(property "Manufacturer Part Number 1" "CRCW040210K0FKED"
 			(at 144.78 127 0)
 			(hide yes)
 			(show_name no)
@@ -20993,7 +20994,7 @@
 				)
 			)
 		)
-		(property "Supplier 1" "Mouser"
+		(property "Supplier 1" ""
 			(at 144.78 127 0)
 			(hide yes)
 			(show_name no)
@@ -21004,7 +21005,7 @@
 				)
 			)
 		)
-		(property "Supplier Part Number 1" "71-CRCW040220K0FKEDC"
+		(property "Supplier Part Number 1" ""
 			(at 144.78 127 0)
 			(hide yes)
 			(show_name no)
@@ -22550,7 +22551,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x10"
+		(property "Value" "CES-110-02-L-S"
 			(at 256.54 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -22604,7 +22605,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number 1" "CES-110-01-T-S"
+		(property "Manufacturer Part Number 1" "CES-110-02-L-S"
 			(at 240.03 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -22626,7 +22627,7 @@
 				)
 			)
 		)
-		(property "Supplier Part Number 1" "200-CES11001TS"
+		(property "Supplier Part Number 1" "200-CES11002LS"
 			(at 240.03 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -25393,7 +25394,7 @@
 				)
 			)
 		)
-		(property "Value" "${SIM.PARAMS}"
+		(property "Value" "RBS1LAM40ATR"
 			(at 160.0199 162.56 90)
 			(hide yes)
 			(show_name no)
@@ -25656,7 +25657,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "BOM_MANUFACTURER PART" ""
+		(property "BOM_MANUFACTURER PART" "CRCW040210K0FKED"
 			(at 38.1 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -25668,7 +25669,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Manufacturer 1" "Bourns"
+		(property "Manufacturer 1" "Vishay / Dale"
 			(at 38.1 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -25679,7 +25680,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number 1" "CRCW040220K0FKEDC"
+		(property "Manufacturer Part Number 1" "CRCW040210K0FKED"
 			(at 38.1 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -25690,7 +25691,7 @@
 				)
 			)
 		)
-		(property "Supplier 1" "Mouser"
+		(property "Supplier 1" ""
 			(at 38.1 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -25701,7 +25702,7 @@
 				)
 			)
 		)
-		(property "Supplier Part Number 1" "71-CRCW040220K0FKEDC"
+		(property "Supplier Part Number 1" ""
 			(at 38.1 95.25 0)
 			(hide yes)
 			(show_name no)

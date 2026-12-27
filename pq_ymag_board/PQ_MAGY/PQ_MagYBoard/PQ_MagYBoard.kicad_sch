@@ -4,6 +4,12 @@
 	(generator_version "10.0")
 	(uuid "69ef6fcb-01e8-4c0b-998b-22cdfd5dc558")
 	(paper "A4")
+	(title_block
+		(title "Y magnetorquer schematic")
+		(date "2026-12-23")
+		(rev "2026-12")
+		(company "NanoSat Lab UPC")
+	)
 	(lib_symbols
 		(symbol "-nsl_symbols:Silkscreen_Annotation"
 			(exclude_from_sim no)
@@ -89,21 +95,21 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:LED"
+		(symbol "Device:NetTie_2"
 			(pin_numbers
 				(hide yes)
 			)
 			(pin_names
-				(offset 1.016)
+				(offset 0)
 				(hide yes)
 			)
 			(exclude_from_sim no)
-			(in_bom yes)
+			(in_bom no)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at 0 2.54 0)
+			(property "Reference" "NT"
+				(at 0 1.27 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -112,8 +118,8 @@
 					)
 				)
 			)
-			(property "Value" "LED"
-				(at 0 -2.54 0)
+			(property "Value" "NetTie_2"
+				(at 0 -1.27 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -144,7 +150,7 @@
 					)
 				)
 			)
-			(property "Description" "Light emitting diode"
+			(property "Description" "Net tie, 2 pins"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -155,7 +161,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "LED diode"
+			(property "ki_keywords" "net tie short"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -166,7 +172,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "LED* LED_SMD:* LED_THT:*"
+			(property "ki_fp_filters" "Net*Tie*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -177,60 +183,12 @@
 					)
 				)
 			)
-			(symbol "LED_0_1"
-				(polyline
-					(pts
-						(xy -3.048 -0.762) (xy -4.572 -2.286) (xy -3.81 -2.286) (xy -4.572 -2.286) (xy -4.572 -1.524)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.778 -0.762) (xy -3.302 -2.286) (xy -2.54 -2.286) (xy -3.302 -2.286) (xy -3.302 -1.524)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
+			(symbol "NetTie_2_0_1"
 				(polyline
 					(pts
 						(xy -1.27 0) (xy 1.27 0)
 					)
 					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 -1.27) (xy -1.27 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
-					)
-					(stroke
 						(width 0.254)
 						(type default)
 					)
@@ -239,11 +197,11 @@
 					)
 				)
 			)
-			(symbol "LED_1_1"
+			(symbol "NetTie_2_1_1"
 				(pin passive line
-					(at -3.81 0 0)
+					(at -2.54 0 0)
 					(length 2.54)
-					(name "K"
+					(name "1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -259,9 +217,9 @@
 					)
 				)
 				(pin passive line
-					(at 3.81 0 180)
+					(at 2.54 0 180)
 					(length 2.54)
-					(name "A"
+					(name "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -826,7 +784,7 @@
 	)
 	(wire
 		(pts
-			(xy 184.15 81.28) (xy 177.8 81.28)
+			(xy 184.15 81.28) (xy 176.53 81.28)
 		)
 		(stroke
 			(width 0)
@@ -886,7 +844,7 @@
 	)
 	(wire
 		(pts
-			(xy 165.1 81.28) (xy 170.18 81.28)
+			(xy 165.1 81.28) (xy 171.45 81.28)
 		)
 		(stroke
 			(width 0)
@@ -985,19 +943,19 @@
 		(uuid "d4d301cc-ca01-4903-8aff-04490a8ada0b")
 	)
 	(symbol
-		(lib_id "Device:LED")
-		(at 173.99 81.28 180)
+		(lib_id "Device:NetTie_2")
+		(at 173.99 81.28 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "1610e1ca-e210-4450-8fd7-879d07c872dd")
-		(property "Reference" "D1"
-			(at 175.5775 73.66 0)
+		(uuid "0d5a33c4-0bcd-4088-a77a-350b1d6194cf")
+		(property "Reference" "NT1"
+			(at 173.99 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1006,8 +964,8 @@
 				)
 			)
 		)
-		(property "Value" "LED"
-			(at 175.5775 76.2 0)
+		(property "Value" "NetTie_2"
+			(at 173.99 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1016,7 +974,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "Footprint" "NetTie:NetTie-2_SMD_Pad0.5mm"
 			(at 173.99 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -1038,8 +996,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Net tie, 2 pins"
 			(at 173.99 81.28 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1049,15 +1008,15 @@
 			)
 		)
 		(pin "2"
-			(uuid "61263566-8940-4bb2-8caf-07b92b479cf2")
+			(uuid "dd79baeb-5a1c-4fd5-8ec7-73c1e96ad367")
 		)
 		(pin "1"
-			(uuid "4d130361-ff75-484a-b24f-6ee3fbe8ef87")
+			(uuid "abbb8ad8-d854-41d0-8d53-ac5b31ecb91a")
 		)
 		(instances
 			(project "PQ_MagYBoard"
 				(path "/69ef6fcb-01e8-4c0b-998b-22cdfd5dc558"
-					(reference "D1")
+					(reference "NT1")
 					(unit 1)
 				)
 			)
@@ -1161,7 +1120,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "snail"
+		(property "Value" "pocat lektron"
 			(at 100.33 155.575 0)
 			(show_name no)
 			(do_not_autoplace no)

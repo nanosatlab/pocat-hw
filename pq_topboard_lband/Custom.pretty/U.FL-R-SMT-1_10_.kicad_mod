@@ -152,15 +152,15 @@
 		(uuid "58322b15-af89-43cc-bfec-5b2d26711f37")
 	)
 	(embedded_fonts no)
-	(model "U.FL-R-SMT-1_10_.stp"
+	(model "${KICAD9_3DMODEL_DIR}/Connector_Coaxial.3dshapes/U.FL_Hirose_U.FL-R-SMT-1_Vertical.step"
 		(offset
-			(xyz 0 0.04999999999 0)
+			(xyz 0 0 0)
 		)
 		(scale
 			(xyz 1 1 1)
 		)
 		(rotate
-			(xyz 0 0 0)
+			(xyz 0 0 90)
 		)
 	)
 )

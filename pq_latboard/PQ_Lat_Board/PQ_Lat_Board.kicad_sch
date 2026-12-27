@@ -4,6 +4,12 @@
 	(generator_version "10.0")
 	(uuid "4da848d5-e65a-4ace-88f8-d9d6d6b9afa2")
 	(paper "A4")
+	(title_block
+		(title "Lateral board schematic")
+		(date "2026-12-23")
+		(rev "2026-12")
+		(company "NanoSat Lab UPC")
+	)
 	(lib_symbols
 		(symbol "-nsl_symbols:Silkscreen_Annotation"
 			(exclude_from_sim no)
@@ -859,21 +865,21 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:LED"
+		(symbol "Device:NetTie_2"
 			(pin_numbers
 				(hide yes)
 			)
 			(pin_names
-				(offset 1.016)
+				(offset 0)
 				(hide yes)
 			)
 			(exclude_from_sim no)
-			(in_bom yes)
+			(in_bom no)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at 0 2.54 0)
+			(property "Reference" "NT"
+				(at 0 1.27 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -882,8 +888,8 @@
 					)
 				)
 			)
-			(property "Value" "LED"
-				(at 0 -2.54 0)
+			(property "Value" "NetTie_2"
+				(at 0 -1.27 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -914,7 +920,7 @@
 					)
 				)
 			)
-			(property "Description" "Light emitting diode"
+			(property "Description" "Net tie, 2 pins"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -925,7 +931,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "LED diode"
+			(property "ki_keywords" "net tie short"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -936,7 +942,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "LED* LED_SMD:* LED_THT:*"
+			(property "ki_fp_filters" "Net*Tie*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -947,60 +953,12 @@
 					)
 				)
 			)
-			(symbol "LED_0_1"
-				(polyline
-					(pts
-						(xy -3.048 -0.762) (xy -4.572 -2.286) (xy -3.81 -2.286) (xy -4.572 -2.286) (xy -4.572 -1.524)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.778 -0.762) (xy -3.302 -2.286) (xy -2.54 -2.286) (xy -3.302 -2.286) (xy -3.302 -1.524)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
+			(symbol "NetTie_2_0_1"
 				(polyline
 					(pts
 						(xy -1.27 0) (xy 1.27 0)
 					)
 					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.27 -1.27) (xy -1.27 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
-					)
-					(stroke
 						(width 0.254)
 						(type default)
 					)
@@ -1009,11 +967,11 @@
 					)
 				)
 			)
-			(symbol "LED_1_1"
+			(symbol "NetTie_2_1_1"
 				(pin passive line
-					(at -3.81 0 0)
+					(at -2.54 0 0)
 					(length 2.54)
-					(name "K"
+					(name "1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1029,9 +987,9 @@
 					)
 				)
 				(pin passive line
-					(at 3.81 0 180)
+					(at 2.54 0 180)
 					(length 2.54)
-					(name "A"
+					(name "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3086,6 +3044,28 @@
 		)
 		(uuid "0fd5c787-4ffc-439e-bee0-5565c3311f52")
 	)
+	(text "TCN75A addresses in the satellite.\nFit only the three resistors of each line:\n0x48  lateral board 1: GA0, GA1, GA2\n0x49  lateral board 2: VA0, GA1, GA2\n0x4A  lateral board 3: GA0, VA1, GA2\n0x4B  lateral board with antenna: VA0, VA1, GA2\n0x4C  top board: GA0, GA1, VA2\n0x4D  bottom board: VA0, GA1, VA2"
+		(exclude_from_sim no)
+		(at 180.34 147.32 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "49c11d4d-4718-4d37-892b-a4dfae3e92ad")
+	)
+	(text "Drawn for board 1 (0x48).\nBoards 2 and 3: table below."
+		(exclude_from_sim no)
+		(at 181.61 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "d260dc0f-42a9-418c-9535-63a8dfa079d0")
+	)
 	(text "Mounting holes\n"
 		(exclude_from_sim no)
 		(at 50.8 114.3 0)
@@ -3631,7 +3611,7 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 67.31) (xy 135.89 67.31)
+			(xy 130.81 67.31) (xy 137.16 67.31)
 		)
 		(stroke
 			(width 0)
@@ -3721,7 +3701,7 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 67.31) (xy 146.05 67.31)
+			(xy 142.24 67.31) (xy 146.05 67.31)
 		)
 		(stroke
 			(width 0)
@@ -4357,7 +4337,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "BOM_SUPPLIER PART" "71-CRCW0805J-5K"
+		(property "BOM_SUPPLIER PART" ""
 			(at 210.82 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -4417,7 +4397,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "BOM_MANUFACTURER PART" "CRCW08055K00JNTA"
+		(property "BOM_MANUFACTURER PART" "CRCW08050000Z0EA"
 			(at 210.82 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -4441,7 +4421,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "BOM_LINK" "https://www.mouser.es/ProductDetail/Vishay-Dale/CRCW08055K00JNTA?qs=%2Fha2pyFadui6t5gBae62ocFJ46SNue422n5luvT1xmc7fnXInubqKA%3D%3D"
+		(property "BOM_LINK" ""
 			(at 210.82 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -4464,7 +4444,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number 1" "CRCW08055K00JNTA"
+		(property "Manufacturer Part Number 1" "CRCW08050000Z0EA"
 			(at 210.82 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -4486,7 +4466,7 @@
 				)
 			)
 		)
-		(property "Supplier Part Number 1" "71-CRCW0805J-5K"
+		(property "Supplier Part Number 1" ""
 			(at 210.82 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -4942,7 +4922,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "BOM_SUPPLIER PART" "71-CRCW0805J-5K"
+		(property "BOM_SUPPLIER PART" ""
 			(at 219.71 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -5002,7 +4982,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "BOM_MANUFACTURER PART" "CRCW08055K00JNTA"
+		(property "BOM_MANUFACTURER PART" "CRCW08050000Z0EA"
 			(at 219.71 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -5026,7 +5006,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "BOM_LINK" "https://www.mouser.es/ProductDetail/Vishay-Dale/CRCW08055K00JNTA?qs=%2Fha2pyFadui6t5gBae62ocFJ46SNue422n5luvT1xmc7fnXInubqKA%3D%3D"
+		(property "BOM_LINK" ""
 			(at 219.71 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -5049,7 +5029,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number 1" "CRCW08055K00JNTA"
+		(property "Manufacturer Part Number 1" "CRCW08050000Z0EA"
 			(at 219.71 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -5071,7 +5051,7 @@
 				)
 			)
 		)
-		(property "Supplier Part Number 1" "71-CRCW0805J-5K"
+		(property "Supplier Part Number 1" ""
 			(at 219.71 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -5914,7 +5894,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "6db93e79-88e4-4060-bd3d-6814bc4afa72")
 		(property "Reference" "VA0"
 			(at 235.585 106.68 90)
@@ -5982,7 +5962,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "BOM_SUPPLIER PART" "71-CRCW0805J-5K"
+		(property "BOM_SUPPLIER PART" ""
 			(at 232.41 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -6042,7 +6022,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "BOM_MANUFACTURER PART" "CRCW08055K00JNTA"
+		(property "BOM_MANUFACTURER PART" "CRCW08050000Z0EA"
 			(at 232.41 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -6066,7 +6046,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "BOM_LINK" "https://www.mouser.es/ProductDetail/Vishay-Dale/CRCW08055K00JNTA?qs=%2Fha2pyFadui6t5gBae62ocFJ46SNue422n5luvT1xmc7fnXInubqKA%3D%3D"
+		(property "BOM_LINK" ""
 			(at 232.41 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -6089,7 +6069,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number 1" "CRCW08055K00JNTA"
+		(property "Manufacturer Part Number 1" "CRCW08050000Z0EA"
 			(at 232.41 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -6111,7 +6091,7 @@
 				)
 			)
 		)
-		(property "Supplier Part Number 1" "71-CRCW0805J-5K"
+		(property "Supplier Part Number 1" ""
 			(at 232.41 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -6338,19 +6318,19 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:LED")
-		(at 139.7 67.31 180)
+		(lib_id "Device:NetTie_2")
+		(at 139.7 67.31 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "83cf20c0-4ddc-49fb-8fe6-29b3fbe49fc4")
-		(property "Reference" "D2"
-			(at 141.2875 59.69 0)
+		(uuid "a7b2c347-e3b3-4b43-851a-e2d1fb554c3b")
+		(property "Reference" "NT1"
+			(at 139.7 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6359,8 +6339,8 @@
 				)
 			)
 		)
-		(property "Value" "LED"
-			(at 141.2875 62.23 0)
+		(property "Value" "NetTie_2"
+			(at 139.7 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6369,7 +6349,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_0402_1005Metric"
+		(property "Footprint" "NetTie:NetTie-2_SMD_Pad0.5mm"
 			(at 139.7 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -6391,8 +6371,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Net tie, 2 pins"
 			(at 139.7 67.31 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6401,16 +6382,16 @@
 				)
 			)
 		)
-		(pin "1"
-			(uuid "2622139f-afe0-4d2f-9db4-84fc99496560")
-		)
 		(pin "2"
-			(uuid "a88b37fc-2bb5-4d22-a900-591b45adfcc4")
+			(uuid "e1d5c4ab-b5f6-496f-9e77-e3319c03a63b")
+		)
+		(pin "1"
+			(uuid "902af0fb-07ed-4e8b-8ef8-fad7fd9e87d0")
 		)
 		(instances
 			(project "PQ_Lat_Board"
 				(path "/4da848d5-e65a-4ace-88f8-d9d6d6b9afa2"
-					(reference "D2")
+					(reference "NT1")
 					(unit 1)
 				)
 			)
@@ -6578,7 +6559,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "9e4c16b7-02e0-4e88-a2f3-03ed487edfb5")
 		(property "Reference" "VA1"
 			(at 235.585 111.76 90)
@@ -6646,7 +6627,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "BOM_SUPPLIER PART" "71-CRCW0805J-5K"
+		(property "BOM_SUPPLIER PART" ""
 			(at 232.41 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -6706,7 +6687,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "BOM_MANUFACTURER PART" "CRCW08055K00JNTA"
+		(property "BOM_MANUFACTURER PART" "CRCW08050000Z0EA"
 			(at 232.41 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -6730,7 +6711,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "BOM_LINK" "https://www.mouser.es/ProductDetail/Vishay-Dale/CRCW08055K00JNTA?qs=%2Fha2pyFadui6t5gBae62ocFJ46SNue422n5luvT1xmc7fnXInubqKA%3D%3D"
+		(property "BOM_LINK" ""
 			(at 232.41 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -6753,7 +6734,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number 1" "CRCW08055K00JNTA"
+		(property "Manufacturer Part Number 1" "CRCW08050000Z0EA"
 			(at 232.41 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -6775,7 +6756,7 @@
 				)
 			)
 		)
-		(property "Supplier Part Number 1" "71-CRCW0805J-5K"
+		(property "Supplier Part Number 1" ""
 			(at 232.41 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -6964,7 +6945,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number 1" "GRM188R72A104KA35J"
+		(property "Manufacturer Part Number 1" "GRM188R61A105KA61D"
 			(at 229.87 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -6975,7 +6956,7 @@
 				)
 			)
 		)
-		(property "Supplier Part Number 1" "81-GRM188R72A104KA5J"
+		(property "Supplier Part Number 1" "81-GRM39R105K10"
 			(at 229.87 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -7145,6 +7126,50 @@
 				)
 			)
 		)
+		(property "Manufacturer 1" "Hirose"
+			(at 80.01 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number 1" "U.FL-R-SMT-1(10)"
+			(at 80.01 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier 1" "Mouser"
+			(at 80.01 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number 1" "798-U.FL-R-SMT-110"
+			(at 80.01 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "84c79011-d061-4757-b71f-a39c618639e9")
 		)
@@ -7244,7 +7269,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "b60cb362-53a2-4315-b792-42cdbfe50c59")
 		(property "Reference" "VA2"
 			(at 235.585 116.84 90)
@@ -7312,7 +7337,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "BOM_SUPPLIER PART" "71-CRCW0805J-5K"
+		(property "BOM_SUPPLIER PART" ""
 			(at 232.41 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -7372,7 +7397,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "BOM_MANUFACTURER PART" "CRCW08055K00JNTA"
+		(property "BOM_MANUFACTURER PART" "CRCW08050000Z0EA"
 			(at 232.41 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -7396,7 +7421,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "BOM_LINK" "https://www.mouser.es/ProductDetail/Vishay-Dale/CRCW08055K00JNTA?qs=%2Fha2pyFadui6t5gBae62ocFJ46SNue422n5luvT1xmc7fnXInubqKA%3D%3D"
+		(property "BOM_LINK" ""
 			(at 232.41 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -7419,7 +7444,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number 1" "CRCW08055K00JNTA"
+		(property "Manufacturer Part Number 1" "CRCW08050000Z0EA"
 			(at 232.41 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -7441,7 +7466,7 @@
 				)
 			)
 		)
-		(property "Supplier Part Number 1" "71-CRCW0805J-5K"
+		(property "Supplier Part Number 1" ""
 			(at 232.41 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -7929,7 +7954,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "BOM_SUPPLIER PART" "71-CRCW0805J-5K"
+		(property "BOM_SUPPLIER PART" ""
 			(at 226.06 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -7989,7 +8014,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "BOM_MANUFACTURER PART" "CRCW08055K00JNTA"
+		(property "BOM_MANUFACTURER PART" "CRCW08050000Z0EA"
 			(at 226.06 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -8013,7 +8038,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "BOM_LINK" "https://www.mouser.es/ProductDetail/Vishay-Dale/CRCW08055K00JNTA?qs=%2Fha2pyFadui6t5gBae62ocFJ46SNue422n5luvT1xmc7fnXInubqKA%3D%3D"
+		(property "BOM_LINK" ""
 			(at 226.06 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -8036,7 +8061,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number 1" "CRCW08055K00JNTA"
+		(property "Manufacturer Part Number 1" "CRCW08050000Z0EA"
 			(at 226.06 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -8058,7 +8083,7 @@
 				)
 			)
 		)
-		(property "Supplier Part Number 1" "71-CRCW0805J-5K"
+		(property "Supplier Part Number 1" ""
 			(at 226.06 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -8283,7 +8308,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number 1" "PicoBlade_53261"
+		(property "Manufacturer Part Number 1" "53261-1071"
 			(at 139.7 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -8305,7 +8330,7 @@
 				)
 			)
 		)
-		(property "Supplier Part Number 1" "538-53261-7006"
+		(property "Supplier Part Number 1" "538-53261-1071"
 			(at 139.7 129.54 0)
 			(hide yes)
 			(show_name no)

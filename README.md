@@ -16,14 +16,18 @@ ground software live elsewhere, as does the PL3 payload hardware
 
 | Path | What it is |
 |---|---|
+| `docs/` | Design review reports. Latest: [December 2026](docs/HW_REVISION_2026-12.md) |
+| `3dmodels/` | 3D models of parts that are not in the KiCad library, used by all boards |
 | `pq_eps/` | Electrical Power Subsystem |
 | `pq_obc_comms/` | On-Board Computer + COMMS transceiver |
 | `pq_adcs/` | Attitude Determination and Control System |
-| `pq_pl1/` | Payload 1 interface board |
+| `pq_pl1/` | Payload 1 — camera |
 | `pq_pl2/` | Payload 2 — L-band receiver |
-| `pq_topboard/` | +Z face board |
-| `pq_botboard/` | −Z face board |
-| `pq_latboard/` | Lateral (side) face board |
+| `pq_topboard/` | Top face board (+Y) |
+| `pq_topboard_lband/` | Top face board, version with the L-band antenna release |
+| `pq_botboard/` | Bottom face board (−Y) |
+| `pq_latboard/` | Lateral face board (±X and ±Z) |
+| `pq_latboard_deploy/` | Lateral face board, version with the COMMS antenna release |
 | `pq_ymag_board/` | +Y magnetorquer board |
 | `pq_botnotsobot/` | Deployment-switch / slider board |
 | `pq_egse/` | EGSE — electrical ground support equipment breakout |
@@ -34,6 +38,9 @@ Each KiCad project directory typically contains the `.kicad_sch` / `.kicad_pcb` 
 triplet, an exported `.step` for mechanical integration, and a `production/` folder with the IPC
 netlist and (where fabricated) Gerbers. Directories suffixed `_old` are superseded revisions kept
 for traceability; `pq_pl2/Imports/` holds the original Altium design that PL2 was migrated from.
+
+Axis names follow the nets and the connector labels on the ADCS board: the boards are stacked along Y,
+and the four lateral boards face ±X and ±Z.
 
 ---
 
@@ -54,11 +61,11 @@ ADCS and payloads. Battery is a single Li-ion **LP14430** cell.
 
 **`pq_obc_comms` — On-Board Computer & COMMS** · 4-layer, 1.6 mm
 
-**STM32L476RGT6** microcontroller with a 32 MHz TCXO and a 32.768 kHz RTC crystal, paired with a
-**SX1262** sub-GHz LoRa transceiver. RF front end uses a **BGS12PL6** antenna switch out to U.FL
+**STM32L476RGT6** microcontroller with a 12 MHz crystal and a 32.768 kHz RTC crystal, paired with a
+**SX1262** sub-GHz LoRa transceiver (32 MHz crystal). RF front end uses a **BGS12PL6** antenna switch out to U.FL
 and MS-156C test connectors. The STM32CubeMX pin configuration lives alongside the project in
-`STM32L476RG_config/STM32L476RG_config.ioc`, and an interactive BOM is generated at
-`pq_obc_comms/bom/ibom.html`.
+`STM32L476RG_config/STM32L476RG_config.ioc`, and an interactive BOM (May 2026,
+export it again before assembling a newer board) is in `pq_obc_comms/bom/ibom.html`.
 
 **`pq_adcs` — Attitude Determination & Control** · 6-layer, 1.6 mm
 
@@ -73,23 +80,29 @@ Two revisions are tracked:
 
 **`pq_pl2` — L-band receiver payload** · 4-layer, 1.58 mm
 
-Full receive chain: **BFCG162W** LNA → **LEE2-6+** gain stage → **MAX2121** direct-conversion
-tuner, with an **LT5537** RF power detector for level monitoring and an **LT3048** ultra-low-noise
-LDO feeding the RF section. Clocked by an **ECS-TXO-2016MV** TCXO; MS-156C and U.FL connectors
-provide antenna and test access.
+Full receive chain: **LEE2-6+** amplifier → **BFCG-162W+** band-pass filter → **MAX2121**
+direct-conversion tuner, with an **LT5537** RF power detector for level monitoring. An **LT3048** boost
+converter with a low-noise regulator makes the 5 V for the amplifier. Clocked by a 16 MHz
+**ECS-TXO-2016MV** TCXO; MS-156C and U.FL connectors provide antenna and test access.
 
-**`pq_pl1` — Payload 1 interface** · 2-layer, 1.6 mm
+**`pq_pl1` — Payload 1, camera** · 2-layer, 1.6 mm
 
-Passive interface/adapter board exposing the stack connector to the PL1 experiment.
+Adapter that connects a **PTC06** serial camera module to the stack (supply and UART).
 
 ### Face and structural boards
 
 **`pq_topboard` / `pq_botboard` / `pq_latboard`** · 2-, 6- and 6-layer respectively
 
-These form the outer faces of the cube. They mount **SLCD-61N8** solar cells and **TCN75A**
-digital temperature sensors, and route the harness into the stack. The bottom board additionally
-carries **TPS7A7001/7002** LDOs, and the lateral board brings out coaxial connectors for the
-deployable antenna. Face boards are 2 mm thick because they are structural.
+These form the outer faces of the satellite. All of them mount **SLCD-61N8** photodiodes (sun sensors) and a
+**TCN75A** digital temperature sensor, and route the harness into the stack. The bottom and lateral boards
+also carry a **Lighttricity S3040** solar cell and a magnetorquer coil in their inner layers, and are 2 mm thick
+because they are structural. The top boards are 1.6 mm thick. The bottom board holds the battery, the **D2F-L**
+kill switches and a **TPS7A7002** regulator to charge the battery through the umbilical, and the lateral
+board has the coaxial connector for the COMMS antenna.
+
+Two boards have a second version with burn resistors that release an antenna: `pq_latboard_deploy` (COMMS)
+and `pq_topboard_lband` (L-band). Each board has its own temperature sensor address; the table is in every
+schematic.
 
 **`pq_ymag_board`** · 6-layer, 2 mm, 45 × 45 mm
 
@@ -97,8 +110,8 @@ deployable antenna. Face boards are 2 mm thick because they are structural.
 
 **`pq_botnotsobot`** · 2-layer, 1.6 mm, 64 × 58 mm
 
-Slider board carrying the **D2FLA** deployment/kill switches that hold the satellite inert inside
-the deployer.
+Slider plate that mounts under the bottom board and runs in the rails of the deployer. It has no circuit:
+the kill switches are soldered to the bottom board and pass through this plate.
 
 **`pq_egse`** · 6-layer
 
@@ -138,7 +151,7 @@ Of note:
 
 ## Working with this repository
 
-**Tools.** KiCad 7 or newer is required; the EPS and ADCS H-Bridge projects have been saved with a
+**Tools.** Use KiCad 10. All boards except the top board, PL1, PL2 and the EGSE have been saved with a
 more recent file format (`20260206`) than the rest of the stack, so opening them in an older KiCad
 will fail. Mechanical files are SolidWorks, with STEP exports provided for anyone without it.
 

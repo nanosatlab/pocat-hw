@@ -928,4 +928,15 @@
 		(uuid "d11beae8-96ce-4bc7-afd2-292bfd8b1f85")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/DRV8214RTER/DRV8214RTER.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 0)
+		)
+	)
 )
